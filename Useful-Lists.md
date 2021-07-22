@@ -94,7 +94,7 @@
 |15|Tikal|2P Only|
 |16|Chaos|2P Only|
 
-# Chao Areas
+# ChaoAreas
 |ID|Description|Module name|
 |-|-|-|
 |0|Lobby|
