@@ -1,11 +1,13 @@
-# What are Tasks?
+# Voice AFS list
 
-Test
+This huge table contains documentation for every AHX file found in event_adx_e_adx.afs.
+
+Use CTRL + F to search for specific lines, or type common lines in the find bar that would match where a line would be used. For example, type "ugly" to find Shadow's "Get out, you ugly prototype!" line for clearing the Biolizard boss fight.
 
 | #    | Character   | Dialogue                                                                             | Notes                     |
 |------|-------------|--------------------------------------------------------------------------------------|----------------------------
 | 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
 
 
-Some workers can store pointers to workers of other types. There are also unique workers for some specific things - for example, Egg Hornet's jet fumes have a dedicated worker that stores texture animation data and current animation frame, Egg Viper has its own worker, Adventure Field NPCs have their workers per level etc. However, the most commonly used worker is `taskwk`. The structure is set up as follows:
+You reached the end 🗿
 ```
