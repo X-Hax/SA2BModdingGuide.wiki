@@ -2,7 +2,7 @@
 
 Sup bitches I'm now adding to this ;) Thank you Sora-san for inviting me to this!
 ```
-Example Text
+Example Text:
 
 | Name          | Character                 | Description                                                                         | Notes                 |
 |---------------|--------------------------|--------------------------------------------------------------------------------------|-----------------------|
