@@ -4,7 +4,7 @@ Test
 
 | #          | Character                 | Dialogue                                                                          |
 |---------------|--------------------------|--------------------------------------------------------------------------------------|
-| 0000        | EntityData1/DataPtr1     | The most common worker. Used to store position, rotation, scale, timers etc.         |
+| 0000        | Pilot     | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.         |
 | motionwk      | EntityData2/DataPtr2     | Stores values such as speed, acceleration, friction, angular velocity etc.           |
 | forcewk       | ObjUnknownA/UnknownA_ptr | Stores a callback function pointer, angular velocity and X/Y/Z speed.                |
 | anywk         | ObjUnknownB/UnknownB_ptr | A general purpose worker that stores 16 bytes of data.                               |
