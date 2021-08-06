@@ -2,7 +2,7 @@
 
 Test
 
-| #          | Character                 | Dialogue                                                                          |
+| #          | Character                 | Dialogue                                                                          | Notes
 |---------------|--------------------------|--------------------------------------------------------------------------------------|
 | 0000        | Pilot     | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.         |
 | motionwk      | EntityData2/DataPtr2     | Stores values such as speed, acceleration, friction, angular velocity etc.           |
