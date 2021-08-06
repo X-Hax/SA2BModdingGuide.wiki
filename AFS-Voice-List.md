@@ -2,7 +2,7 @@
 
 Test
 
-| Name          | Old name                 | Description                                                                          |
+| #          | Character                 | Dialogue                                                                          |
 |---------------|--------------------------|--------------------------------------------------------------------------------------|
 | 0000        | EntityData1/DataPtr1     | The most common worker. Used to store position, rotation, scale, timers etc.         |
 | motionwk      | EntityData2/DataPtr2     | Stores values such as speed, acceleration, friction, angular velocity etc.           |
