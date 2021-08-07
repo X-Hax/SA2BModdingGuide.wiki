@@ -44,4 +44,3 @@ Use CTRL + F to search for specific lines, or type common lines in the find bar 
 
 -----------------------------------------
 You reached the end 🗿
-```
