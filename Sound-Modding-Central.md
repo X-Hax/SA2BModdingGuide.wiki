@@ -9,7 +9,7 @@ This section of the SA2 Wiki contains all the sound-related documentation for th
 
 ## File Formats
 
-* AFS - Contains all the cutscene voices, expressions, menus, ranks, death quotes, idles, all of Omochao's useful help
-* CSB - Cue Sheet Binary. This contains all the character grunts, character and stage SFX and UI sounds
 * ADX - Music files
+* AFS - Contains all the cutscene voices, expressions, menus, ranks, death quotes, idles, all of Omochao's useful help
 * AHX - Used for the files in the AFS archive
+* CSB - Cue Sheet Binary. This contains all the character grunts, character and stage SFX and UI sounds
