@@ -2,7 +2,7 @@
 
 This guide aims at explaining the different methods available to mod Sonic Adventure 2 using [MainMemory](https://github.com/MainMemory)'s [SA2 Mod Loader](https://github.com/sonicretro/sa2-mod-loader), a powerful tool that offers different ways to edit the game.
 
-This Github wiki has been setup by Kell, and added to, and edited by several other modders to allow modding more widely available to newcomers, and modders alike.
+This Github wiki has been setup by Kell, and added to, and edited by several other modders to allow modding to be more widely available to newcomers, and modders alike.
 
 ## Prerequisites for all tutorials
 * Sonic Adventure 2 (on Steam)
