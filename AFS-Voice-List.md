@@ -14,14 +14,38 @@ Use CTRL + F to search for specific lines, or type common lines in the find bar 
 | 0004 | Pilot       | The hedgehog is gone! He's taken out everyone aboard and...what in the world?!?   |
 | 0005 | Pilot       | Freeze! What do you think you're doing?! Get that hedgehog!!   |
 | 0006 | Radio       | What's wrong?!? Come in, over!!   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
-| 0002 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0007 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0008 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0009 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0010 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0011 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0012 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0013 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0014 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0015 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0016 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0017 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0018 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0019 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0020 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0021 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0022 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0023 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0024 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0025 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0026 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0027 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0028 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0029 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0030 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0031 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0032 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0033 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0034 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0035 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0036 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0037 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
+| 0038 | Pilot       | That's a ten-four. Cargo secured on board and - What?!?   |
 
 
 
