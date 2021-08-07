@@ -3,7 +3,7 @@
 This table lists every ADX file in the ADX folder, located in Sonic Adventure 2\resource\gd_PC\ADX.
 Use CTRL + F to search for specific tracks or stages, like "City Escape".
 
-NOTE: BOSS_03 is used in one cutscene before Final Rush, when Eggman traps Sonic in a capsule and sends him down crashing to Earth.
+NOTE: BOSS_03 is also used in one cutscene before Final Rush, when Eggman traps Sonic in a capsule and sends him down crashing to Earth.
 
 | ADX          | OST Track Name                                       | Description                   |
 |--------------|------------------------------------------------------|--------------------------------
