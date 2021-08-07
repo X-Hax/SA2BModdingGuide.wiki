@@ -9,8 +9,9 @@
 ***
 
 **[[Sound Modding Central]]**
+* **[[ADX Music List]]**
 * **[[AFS Voice List]]**
-* **[[CSB Archive List]]**
+* **[[CSB Sound Effects List]]**
 
 **[[Texture Modding]]**
 * **[[Texture Archive List]]**
