@@ -6,6 +6,11 @@ This Github wiki has been setup by Kell, and added to, and edited by several oth
 
 Currently, this wiki is a new-born, and so most of the content seen on the Retro SCHG wiki is not available here. This wiki will eventually replace the SCHG pages due to the site being unreliable for modding purposes (i.e.: game documentation, etc).
 
+## Discord Links
+If you wish to join the server for SA modding, click right [here](https://discord.gg/gqJCF47)!
+
+For focusing specifically on Sonic Adventure 2, join this server [here](https://discord.gg/bfM4UFmB33)!
+
 ## Prerequisites for all tutorials
 * Sonic Adventure 2 (on Steam)
 * SA2 Mod Loader: Latest versions will always be available via this link [here](http://mm.reimuhakurei.net/sa2mods/SA2ModLoader.7z).
