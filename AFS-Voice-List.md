@@ -8,7 +8,16 @@ Use CTRL + F to search for specific lines, or type common lines in the find bar 
 | #    | Character   | Dialogue                                                                             | Notes                     |
 |------|-------------|--------------------------------------------------------------------------------------|----------------------------
 | 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
+| 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
+| 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
+| 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
+| 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
+| 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
+| 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |Cutscene Intro Sonic
 
 
+
+
+-----------------------------------------
 You reached the end 🗿
 ```
