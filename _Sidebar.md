@@ -8,7 +8,7 @@
 
 ***
 
-**[[Sound Modding]]**
+**[[Sound Modding Central]]**
 * **[[AFS Voice List]]**
 * **[[CSB Archive List]]**
 
