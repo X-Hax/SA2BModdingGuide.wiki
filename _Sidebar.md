@@ -14,7 +14,7 @@
 * **[[CSB Sound Effects List]]**
 
 **[[Texture Modding]]**
-* **[[Texture Archive List]]**
+* **[[PRS Texture Archive List]]**
 * **[[Texture Tips & Tricks]]**
 
 **[[Model Modding]]**
