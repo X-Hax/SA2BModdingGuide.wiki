@@ -4,6 +4,8 @@ This guide aims at explaining the different methods available to mod Sonic Adven
 
 This Github wiki has been setup by Kell, and added to, and edited by several other modders to allow modding to be more widely available to newcomers, and modders alike.
 
+Currently, this wiki is a new-born, and so most of the content seen on the Retro SCHG wiki is not available here. This wiki will eventually replace the SCHG pages due to the site being unreliable for modding purposes (i.e.: game documentation, etc).
+
 ## Prerequisites for all tutorials
 * Sonic Adventure 2 (on Steam)
 * SA2 Mod Loader: Latest versions will always be available via this link [here](http://mm.reimuhakurei.net/sa2mods/SA2ModLoader.7z).
