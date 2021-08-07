@@ -5,7 +5,7 @@ This section of the SA2 Wiki contains all the sound-related documentation for th
 ## Tools
 
 * [SonicAudioTools](https://github.com/blueskythlikesclouds/SonicAudioTools) (by Skyth). Use CSB Builder to open and edit the CSB archives.
-* [CriWare Dreamcast Audio SDK](https://gamebanana.com/tools/6491) (archived by -[DEXTERITY]-). Packed with a convert and a player for ADX, AHX, WAV and AIFF files. Use signed PCM WAV formats to convert to Cri's formats or it will not work!
+* [CriWare Dreamcast Audio SDK](https://gamebanana.com/tools/6491). Packed with a convert and a player for ADX, AHX, WAV and AIFF files. Use signed PCM WAV formats to convert to Cri's formats or it will not work!
 
 ## File Formats
 
