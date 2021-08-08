@@ -5,6 +5,13 @@ Despite ADX being in the filename, SA2 does NOT support the ADX format in this a
 
 Use CTRL + F to search for specific lines, or type common lines in the find bar that would match where a line would be used. For example, type "ugly" to find Shadow's "Get out, you ugly prototype!" line for clearing the Biolizard boss fight.
 
+The English voice files are located in the EVENT_ADX_E.AFS archive, while the Japanese voices are stored in the EVENT_ADX.AFS archive. Both files are in all versions of the game, and the voice files are saved in the .ahx format. They can be played back in any media player that supports the VGMStream codec or CRI ADX tools.
+On the Dreamcast version, these archives are stored in the SONIC2 folder.
+The GameCube version places these files in the root of the disc.
+The PC version stores the files in the resource\gd_PC folder.
+The GameCube and 2012 re-releases contain the same voice data, while the Dreamcast version lacks many of the multiplayer sounds.
+-----------------------------------------
+
 | #    | Character   | Dialogue                                                                             | Notes                     |
 |------|-------------|--------------------------------------------------------------------------------------|----------------------------
 | 0000 | Pilot       | Sigma Alpha 2, heading due south over the city. We're on route, everything's a go.   |
