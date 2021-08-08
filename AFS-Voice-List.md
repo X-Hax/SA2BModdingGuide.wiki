@@ -10,6 +10,7 @@ On the Dreamcast version, these archives are stored in the SONIC2 folder.
 The GameCube version places these files in the root of the disc.
 The PC version stores the files in the resource\gd_PC folder.
 The GameCube and 2012 re-releases contain the same voice data, while the Dreamcast version lacks many of the multiplayer sounds.
+
 -----------------------------------------
 
 | #    | Character   | Dialogue                                                                             | Notes                     |
