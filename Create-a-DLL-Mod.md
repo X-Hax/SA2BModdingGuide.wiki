@@ -26,15 +26,15 @@ Now we need to create an empty dll.
 ![Example of step 3](https://user-images.githubusercontent.com/32032763/85239537-7015d700-b434-11ea-9e0c-6c5817cb415b.jpg)
 
 Navigate to the location you've chose for the project.
-* The folder where the `.sln` file is is called the **Project folder**.
-* The subfolder containing the `.vcxproj` files is called the **Solution folder**.
+* The folder where the `.sln` file is is called the **solution folder**.
+* The subfolder containing the `.vcxproj` files is called the **project folder**.
 
 ## 3. Set up the mod loader includes
 
 The Mod Loader includes contain the location of a lot of SA2 functions and variables.
 
 1. Open the `programming` folder that is shipped with the [Mod Loader](http://mm.reimuhakurei.net/sa2mods/SA2ModLoader.7z).
-2. Copy all files in that folder into your *Solution folder*.
+2. Copy all files in that folder into your *project folder*.
 3. In Visual Studio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SA2ModLoader.h"`.
 4. Build the solution ("Build" in the top panel -> "Build Solution") to check if it works.
 
