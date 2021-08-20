@@ -113,3 +113,13 @@ Contains idles, lightdash, somersault, homing attacks, rails and trick animation
 | 97      |Somersault to forward flip
 | 98      |Somersault punch begin
 | 99      |Somersault punch
+| 100     |Homing lunge (unused?)
+| 101     |Homing Attack Trick 1
+| 102     |Homing Attack Trick 2
+| 103     |Homing Attack Trick 3 (used for the somersault jump with stick input too)
+| 104     |Grinding R (standing and leaning left)
+| 104     |Grinding R (standing and leaning left)
+| 104     |Grinding R (standing and leaning left)
+| 104     |Grinding R (standing and leaning left)
+| 104     |Grinding R (standing and leaning left)
+| 104     |Grinding R (standing and leaning left)
