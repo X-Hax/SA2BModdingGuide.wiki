@@ -78,11 +78,17 @@ Common animations are used universally for every character, apart from Eggman. N
 | 67      |Begin falling from jump
 | 68      |Falling
 | 69      |Begin failing to pick up a heavy object (only used for the test object SAMPLE L)
-| 70      |Falling
-| 71      |Falling
-| 72      |Falling
-| 72      |Falling
-| 72      |Falling
-| 72      |Falling
-| 72      |Falling
-| 72      |Falling                      
+| 70      |Failing to pick up a heavy object (only used for the test object SAMPLE L)
+| 71      |End failing to pick up a heavy object (only used for the test object SAMPLE L)
+| 72      |Whistle
+| 73      |Throwing Chao into machine
+| 74      |Dash Ramp launch
+| 75      |Pulley hang
+| 76      |Rocket grab
+| 77      |Rocket hang
+| 78      |Pet Chao
+| 79      |Begin knockdown
+| 80      |Begin knockdown
+| 80      |Begin knockdown
+| 80      |Begin knockdown
+| 80      |Begin knockdown                       
