@@ -48,4 +48,18 @@ Common animations are used universally for every character, apart from Eggman. N
 | 37      |Standing on downward slope with object
 | 38      |Walking with object
 | 39      |Standing?
-| 40      |Pulling                     
+| 40      |Pulling
+| 41      |Shaking tree 
+| 42      |Shaking object 
+| 43      |Grabbing tree 
+| 44      |Holding tree 
+| 45      |Springing with object
+| 46      |Spring-to-falling with object
+| 47      |Falling with object 
+| 48      |Landing with object
+| 49      |Throwing object
+| 50      |Copy of 49
+| 50      |Copy of 49 
+| 50      |Copy of 49 
+| 50      |Copy of 49 
+| 50      |Copy of 49                      
