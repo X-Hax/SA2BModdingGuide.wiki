@@ -118,8 +118,19 @@ Contains idles, lightdash, somersault, homing attacks, rails and trick animation
 | 102     |Homing Attack Trick 2
 | 103     |Homing Attack Trick 3 (used for the somersault jump with stick input too)
 | 104     |Grinding R (standing and leaning left)
-| 104     |Grinding R (standing and leaning left)
-| 104     |Grinding R (standing and leaning left)
-| 104     |Grinding R (standing and leaning left)
-| 104     |Grinding R (standing and leaning left)
-| 104     |Grinding R (standing and leaning left)
+| 105     |Grinding R (standing and leaning right)
+| 106     |Grinding R (crouching and leaning left)
+| 107     |Grinding R (crouching and leaning right)
+| 108     |Grinding L (lean left)
+| 109     |Grinding L (lean right)
+| 110     |Grinding L (crouching, lean left)
+| 111     |Grinding L (crouching, lean right)
+| 112     |Losing balance Grind R (lean left)
+| 113     |Losing balance Grind R (lean right)
+| 114     |Grind trick (Awesome!))
+| 115     |Grind trick (Cool!)
+| 116     |Grind trick (Nice!)
+| 117     |Ramp trick
+| 118     |2P Special Attack
+| 119     |2P Intro 2
+| 120     |2P Intro 1
