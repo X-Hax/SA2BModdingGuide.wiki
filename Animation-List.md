@@ -39,4 +39,13 @@ Common animations are used universally for every character, apart from Eggman. N
 | 28      |Skidding on an upwards slope
 | 29      |Skidding on an downwards slope
 | 30      |Spinning (used by the ball models)
-                     
+| 31      |Pick up object
+| 32      |Running with object
+| 33      |Braking with object
+| 34      |Turning around with object
+| 35      |Standing with object
+| 36      |Standing on upward slope with object
+| 37      |Standing on downward slope with object
+| 38      |Walking with object
+| 39      |Standing?
+| 40      |Pulling                     
