@@ -3,7 +3,11 @@
 This table lists all the animations found in the .PRS archives in Sonic Adventure 2\resource\gd_PC.
 Stage animations are found through splitting the game using Project Manager in SA Tools\tools. These are on a separate page so this page does not become clogged with information.
 
-## Common Animations [plcommtn.prs]
+# Table of Contents
+1. [Common Animations](#CommonAnimations)
+2. [Sonic Animations](#SonictheHedehog)
+
+## Common Animations <a name="introduction"></a>
 Common animations are used universally for every character, apart from Eggman. Not all animations are used for all characters. Some animations are in other character PRS archives for their respective character.
 
 | ID          | Description                                       
