@@ -68,4 +68,21 @@ Common animations are used universally for every character, apart from Eggman. N
 | 57      |Begin drowning
 | 58      |Drowning
 | 59      |Death by enemy
-| 60      |Standing?                      
+| 60      |Standing?
+| 61      |Balancing on edge
+| 62      |Grabbing ledge
+| 63      |Climb up ledge
+| 64      |Flip up ledge
+| 65      |Jump to spin
+| 66      |Jump spin
+| 67      |Begin falling from jump
+| 68      |Falling
+| 69      |Begin failing to pick up a heavy object (only used for the test object SAMPLE L)
+| 70      |Falling
+| 71      |Falling
+| 72      |Falling
+| 72      |Falling
+| 72      |Falling
+| 72      |Falling
+| 72      |Falling
+| 72      |Falling                      
