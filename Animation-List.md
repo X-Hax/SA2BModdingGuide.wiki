@@ -4,10 +4,12 @@ This table lists all the animations found in the .PRS archives in Sonic Adventur
 Stage animations are found through splitting the game using Project Manager in SA Tools\tools. These are on a separate page so this page does not become clogged with information.
 
 ## Common Animations [plcommtn.prs]
+Common animations are used universally for every character, apart from Eggman. Not all animations are used for all characters. Some animations are in other character PRS archives for their respective character.
+
 | ID          | Description                                       
 |--------------|------------------------------------------------------
 | 0       |Standing (Sonic. Used for rolling out of the spindash due to SA2 lacking a spindash transition)            
-| 1       |Alternate Standing (used for standing still with a lightdash charge, and landing sometimes)
+| 1       |Alternate standing (used for standing still with a lightdash charge, and landing sometimes)
 | 2       |Standing?
 | 3       |Standing? 
 | 4       |Standing on an upwards slope
@@ -16,4 +18,25 @@ Stage animations are found through splitting the game using Project Manager in S
 | 7       |Fast walk (Sonic, Knuckles, Metal Sonic)
 | 8       |Jogging (Sonic, Knuckles)
 | 9       |Running (Sonic, Knuckles)
-| 10      |Sprinting (Sonic)                        
+| 10      |Sprinting (Sonic)
+| 11      |Spinning
+| 12      |Copy of 11
+| 13      |Springing
+| 14      |Spring to fall transition
+| 15      |Falling
+| 16      |Landing
+| 17      |Landing high
+| 18      |Braking
+| 19      |Begin pushing
+| 20      |Pushing
+| 21      |Hurt
+| 22      |Standing?
+| 23      |Floating
+| 24      |Wall slam/Ghost surprise
+| 25      |Wall slam recovery
+| 26      |Standing?
+| 27      |Turning around after braking
+| 28      |Skidding on an upwards slope
+| 29      |Skidding on an downwards slope
+| 30      |Spinning (used by the ball models)
+                     
