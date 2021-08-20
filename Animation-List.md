@@ -59,7 +59,13 @@ Common animations are used universally for every character, apart from Eggman. N
 | 48      |Landing with object
 | 49      |Throwing object
 | 50      |Copy of 49
-| 50      |Copy of 49 
-| 50      |Copy of 49 
-| 50      |Copy of 49 
-| 50      |Copy of 49                      
+| 51      |Throwing object in midair
+| 52      |Copy of 51 
+| 53      |Put object down 
+| 54      |Stage clear (Sonic)
+| 55      |Captured by ghost/slime
+| 56      |Breathe air bubble
+| 57      |Begin drowning
+| 58      |Drowning
+| 59      |Death by enemy
+| 60      |Standing?                      
