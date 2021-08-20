@@ -88,7 +88,28 @@ Common animations are used universally for every character, apart from Eggman. N
 | 77      |Rocket hang
 | 78      |Pet Chao
 | 79      |Begin knockdown
-| 80      |Begin knockdown
-| 80      |Begin knockdown
-| 80      |Begin knockdown
-| 80      |Begin knockdown                       
+| 80      |Knocked down
+| 81      |Recovery from knockdown
+| 82      |Mystic Melody
+| 83      |Looking at Mystic Melody shrine
+| 84      |Looking at Mystic Melody shrine
+| 85      |Sonic losing pose
+
+## Sonic the Hedgehog [sonicmtn.prs]
+Contains idles, lightdash, somersault, homing attacks, rails and trick animations.
+
+| ID          | Description                                       
+|--------------|------------------------------------------------------
+| 87      |Lightdash            
+| 88      |Idle 1
+| 89      |Idle 2
+| 90      |Somersault start
+| 91      |Somersault start
+| 92      |Somersault uncurl
+| 93      |Somersault slide
+| 94      |Somersault cancel
+| 95      |Somersault jump back (no stick input and press jump when somersaulting)
+| 96      |Somersault start
+| 97      |Somersault to forward flip
+| 98      |Somersault punch begin
+| 99      |Somersault punch
