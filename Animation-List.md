@@ -99,7 +99,7 @@ Common animations are used universally for every character, apart from Eggman. N
 | 84      |Looking at Mystic Melody shrine
 | 85      |Sonic losing pose
 
-## Sonic the Hedgehog [sonicmtn.prs]
+## Sonic the Hedgehog <a name="introduction"></a>
 Contains idles, lightdash, somersault, homing attacks, rails and trick animations.
 
 | ID          | Description                                       
