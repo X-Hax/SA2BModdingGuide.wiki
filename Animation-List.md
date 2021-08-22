@@ -34,7 +34,7 @@ Common animations are used universally for every character, apart from Eggman. N
 | 19      |Begin pushing
 | 20      |Pushing
 | 21      |Hurt
-| 22      |Standing?
+| 22      |Hurt to stand recovery
 | 23      |Floating
 | 24      |Wall slam/Ghost surprise
 | 25      |Wall slam recovery
