@@ -1,18 +1,49 @@
 # Character Model Packs
-|ID|Description|Notes|
+
+
+SA Tools Hub extracts all of these packs and places their contents in the `(Project Name)\figure\bin\` folder path.
+|Name|Description|Notes|
 |-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
+|amymdl|Amy||
+|bknuckmdl|Knuckles' Multiplayer Costume||
+|brougemdl|Rouge's Multiplayer Costume||
+|bwalkmdl|Big|DC Only|
+|chaos0mdl|Chaos Zero||
+|cwalkmdl|Chao Walker||
+|dwalkmdl|Dark Chao Walker|SA2B Only|
+|eggmdl|Eggman||
+|ewalk2mdl|Mech Eggman's Dark Tank Costume|SA2B Only|
+|ewalk1mdl|Mech Eggman's Army Camo Costume|Only used on DC|
+|ewalkmdl|Mech Eggman||
+|hewalkmdl|Mech Eggman's Halloween Costume|DC Only|
+|hknuckmdl|Knuckles' Halloween Costume|DC Only|
+|hrougemdl|Rouge's Halloween Costume|DC Only|
+|hshadowmdl|Shadow's Halloween Costume|DC Only|
+|hsonicmdl|Sonic's Halloween Costume|DC Only|
+|htwalkmdl|Mech Tails' Halloween Costume|DC Only|
+|metalsonicmdl|Metal Sonic||
+|milesmdl|Tails||
+|psoshadowmdl|Shadow's Multiplayer Costume|DC Only|
+|psosonicmdl|Sonic's Multiplayer Costume|DC Only|
+|rougemdl|Rouge||
+|shadow1mdl|Shadow's Multiplayer Costume|SA2B Only|
+|sonic1mdl|Sonic's Multiplayer Costume|SA2B Only|
+|sonicmdl|Sonic||
+|sshadowmdl|Super Shadow||
+|ssonicmdl|Super Sonic||
+|teriosmdl|Shadow||
+|ticalmdl|Tikal||
+|twalk1mdl|Mech Tails' Multiplayer Costume||
+|twalkmdl|Mech Tails||
+|xewalkmdl|Mech Eggman's Christmas Costume|DC Only|
+|xknuckmdl|Knuckles' Christmas Costume|DC Only|
+|xrougemdl|Rouge's Christmas Costume|DC Only|
+|xshadowmdl|Shadow's Christmas Costume|DC Only|
+|xsonicmdl|Sonic's Christmas Costume|DC Only|
+|xtwalkmdl|Mech Tails' Christmas Costume|DC Only|
 
 # Main Character Model IDs
 The following lists denote each character's model data as it appears within their specified MDL packs. Due to differences in the way drop shadows work between the Dreamcast release and the Battle versions, all characters use the lowest-poly model for drop shadows in Battle, while the Dreamcast version uses modifier volumes that are included within both the character's model packs and the game's code.
-
-SA Tools Hub extracts all of these packs and places their contents in the `(Project Name)\figure\bin\` folder path.
 ## Sonic Model IDs
 |ID|Description|Notes|
 |-|-|-|
@@ -143,10 +174,29 @@ SA Tools Hub extracts all of these packs and places their contents in the `(Proj
 |116|LoD Left Hand||
 |117|LoD Right Arm||
 |118|LoD Left Arm||
-|119|LoD Right Hand||
-|120|LoD Left Hand||
-|121|LoD Right Arm||
-|122|LoD Left Arm||
+|119|LoD Right Foot Heel||
+|120|LoD Left Foot Heel||
+|121|LoD Right Hand||
+|122|LoD Left Hand||
+|123|LoD2 Model Root||
+|124|LoD2 Model Root 2||
+|125|LoD2 Model Root 3||
+|126|LoD2 Head (Complete)||
+|127|LoD2 Right Eye||
+|128|LoD2 Left Eye||
+|129|LoD2 Head (Complete)||
+|130|LoD2 Right Foot Toe||
+|131|LoD2 Left Foot Toe||
+|132|LoD2 Right Foot Heel||
+|133|LoD2 Left Foot Heel||
+|134|LoD2 Right Hand||
+|135|LoD2 Left Hand||
+|136|LoD2 Right Arm||
+|137|LoD2 Left Arm||
+|138|LoD2 Right Foot Heel||
+|139|LoD2 Left Foot Heel||
+|140|LoD2 Right Hand||
+|141|LoD2 Left Hand||
 
 
 # Multiplayer Character Model IDs
