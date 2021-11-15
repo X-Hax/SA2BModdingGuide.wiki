@@ -600,7 +600,7 @@ The following lists denote each character's model data as it appears within thei
 |454|Left Foot||
 |455|Power Laser (Top Layer)||
 |456|Power Laser (Bottom Layer)||
-|457|Power Laser (Top Layer Thrust||
+|457|Power Laser (Top Layer Thrust)||
 |458|Rocket Launcher||
 |459|Rockets||
 |460|Cockpit Window||
@@ -626,7 +626,7 @@ The following lists denote each character's model data as it appears within thei
 |477|Left Foot||
 |478|Power Laser (Top Layer)||
 |479|Power Laser (Bottom Layer)||
-|480|Power Laser (Top Layer Thrust||
+|480|Power Laser (Top Layer Thrust)||
 |481|Rocket Launcher||
 |482|Rockets||
 
