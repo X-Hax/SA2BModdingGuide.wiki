@@ -198,6 +198,155 @@ The following lists denote each character's model data as it appears within thei
 |140|LoD2 Right Hand||
 |141|LoD2 Left Hand||
 
+## Knuckles Model IDs
+|ID|Description|Notes|
+|-|-|-|
+|142|Model Root||
+|143|Model Root 2||
+|144|Model Root 3||
+|145|Head (Complete)||
+|146|Right Eye||
+|147|Left Eye||
+|148|Head Modifier|DC Only|
+|149|Head (Complete)||
+|150|Right Foot||
+|151|Left Foot||
+|152|Right Hand||
+|153|Left Hand||
+|154|Right Arm||
+|155|Left Arm||
+|156|Head (Without Muzzle)||
+|157|Muzzle||
+|158|Right Hand||
+|159|Left Hand||
+|160|Head (Without Muzzle)||
+|161|Sunglasses||
+|162|Shovel Claw (Right)||
+|163|Shovel Claw (Left)||
+|164|Hammer Glove (Right)||
+|165|Hammer Glove (Left)||
+|166|Head (Gliding)||
+|167|Torso||
+|168|Air Necklace||
+|169|LoD Model||
+|170|Drill Claw Afterimage||
+
+## Rouge Model IDs
+|ID|Description|Notes|
+|-|-|-|
+|171|Model Root||
+|172|Model Root 2||
+|173|Model Root 3||
+|174|Torso||
+|175|Head (Complete)||
+|176|Right Eye||
+|177|Left Eye||
+|178|Head Modifier|DC Only|
+|179|Head (Complete)||
+|180|Right Foot||
+|181|Left Foot||
+|182|Right Hand||
+|183|Left Hand||
+|184|Right Arm||
+|185|Left Arm||
+|186|Head (Without Muzzle)||
+|187|Muzzle||
+|188|Right Hand||
+|189|Left Hand||
+|190|Wings||
+|191|Torso||
+|192|Heart Plate (Right Foot)||
+|193|Right Foot||
+|194|Right Foot||
+|195|Iron Boots (Right)||
+|196|Heart Plate (Left Foot)||
+|197|Left Foot||
+|198|Left Foot||
+|199|Iron Boots (Left)||
+|200|Right Foot||
+|201|Pick Nails (Right)||
+|202|Left Foot||
+|203|Pick Nails (Left)||
+|204|Head (Without Muzzle)||
+|205|Treasure Scope||
+|206|LoD Model||
+|207|Drill Dive Afterimage||
+
+## Tails Model IDs
+|ID|Description|Notes|
+|-|-|-|
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+
+## Eggman Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Mech Eggman Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Mech Tails Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Super Sonic Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Super Shadow Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
 
 # Multiplayer Character Model IDs
 ## Amy Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Metal Sonic Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Chao Walker Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Dark Chao Walker Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Tikal Model IDs
+|ID|Description|Notes|
+|-|-|-|
+
+## Chaos Zero Model IDs
+|ID|Description|Notes|
+|-|-|-|
