@@ -275,56 +275,250 @@ The following lists denote each character's model data as it appears within thei
 ## Tails Model IDs
 |ID|Description|Notes|
 |-|-|-|
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
+|208|Model Root||
+|209|Model Root 2||
+|210|Model Root 3||
+|211|Head (Complete)||
+|212|Right Eye||
+|213|Left Eye||
+|214|Head Modifier|DC Only|
+|215|Head (Complete)||
+|216|Right Foot||
+|217|Left Foot||
+|218|Right Hand||
+|219|Left Hand||
+|220|Right Arm||
+|221|Left Arm||
+|222|Tails (Walking)||
+|223|Tail Node|Positioning for Tails' tails|
+|224|Head (Without Muzzle)||
+|225|Muzzle||
+|226|Right Hand||
+|227|Left Hand||
+|228|Tails (Flying)||
+|229|Tails (Idle)||
+|528|Shadow Model|SA2B Only|
+|529|Shadow Model Tail Node|Positioning for Tails' tails on his drop shadow, SA2B Only|
 
 ## Eggman Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|230|Model Root||
+|231|Model Root 2||
+|232|Model Root 3||
+|233|Head||
+|236|Body Modifier|DC Only|
+|237|Head||
+|238|Right Foot||
+|239|Left Foot||
+|240|Right Hand||
+|241|Left Hand||
+|242|Right Arm||
+|243|Left Arm||
+|244|Head||
+|246|Right Hand||
+|247|Left Hand||
+|527|Shadow Model|SA2B Only|
 
 ## Mech Eggman Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|248|Model Root||
+|249|Model Root 2||
+|250|Pilot Root||
+|251|Model Root 3||
+|252|Foot Modifier|DC Only|
+|253|Right Foot||
+|254|Left Foot||
+|255|Body Modifier|DC only|
+|256|Mech Accessory Node|Positioning for blaster attachments, Node 11|
+|257|Missile Blaster Barrel Node|Positioning for homing missile shots|
+|258|Missile Blaster||
+|259|Laser Blaster Barrel Node|Positioning for homing missile shots|
+|260|Laser Blaster||
+|261|Model Root 3||
+|262|Large Cannon Barrel Node|Positioning for Large Cannon Shot|
+|263|Large Cannon||
+|264|Model Root 3||
+|265|Vulkan Cannon Barrel Node|Positioning for Vulkan Shot|
+|266|Vulkan Cannon||
+|267|Vulkan Shot||
+|268|Boxing Glove (Complete)||
+|269|Boxing Glove (Without Mechanism)||
+|270|Model Root 2||
+|271|Mech Accessory Node 2|Positioning for Lock-on Laser, Node 13|
+|272|Large Cannon Shot||
+|273|Right Calf||
+|274|Jet Engine (Right)||
+|275|Left Calf||
+|276|Jet Engine (Left)||
+|277|Model Root 2||
+|278|Protection Armor||
+|279|Large Cannon Shot (exhaust)||
+|280|Large Cannon Shot (exhaust)||
+|281|Large Cannon Shot (exhaust)||
+|282|Large Cannon Shot (exhaust)||
+|283|Jet Engine thrust||
+|284|Cockpit Monitor||
+|285|Headlight||
+|286|Brake Lights||
+|287|Power Laser Cannon||
+|288|Power Laser (Top Layer)||
+|289|Power Laser (Bottom Layer)||
+|290|Power Laser (Top Layer Thrust)||
+|291|Rocket Launcher||
+|292|Rockets||
+|462|Cockpit Window|SA2B Only|
+|463|Shadow Model|SA2B Only|
 
 ## Mech Tails Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|267|Vulkan Shot||
+|293|Model Root||
+|294|Model Root 2||
+|295|Pilot Root||
+|296|Model Root 3||
+|297|Foot Modifier|DC Only|
+|298|Right Foot||
+|299|Left Foot||
+|300|Body Modifier|DC Only|
+|301|Body Modifier|DC Only|
+|302|Model Root 3||
+|303|Missile Blaster Barrel Node|Positioning for homing missile shots|
+|304|Missile Blaster||
+|305|Laser Blaster Barrel Node|Positioning for homing missile shots|
+|306|Laser Blaster||
+|307|Model Root 3||
+|308|Bazooka Barrel Node|Positioning for Bazooka Shot|
+|309|Bazooka||
+|310|Model Root 3||
+|311|Vulkan Cannon Barrel Node|Positioning for Vulkan Shot|
+|312|Vulkan Cannon||
+|313|Propeller Punch (Complete)||
+|314|Propeller Punch||
+|315|Model Root 2||
+|316|Mech Accessory Node|Positioning for Lock-on Laser, Node 4|
+|317|Booster thrust||
+|318|RIght Calf||
+|319|Booster (Right)||
+|320|Left Calf||
+|321|Booster (Left)||
+|322|Power Laser (Top Layer)||
+|323|Power Laser (Bottom Layer)||
+|324|Power Laser (Top Layer Thrust)||
+|325|Rocket Launcher||
+|326|Rockets||
+|327|Bazooka Shot||
+|464|Shadow Model|SA2B Only|
 
 ## Super Sonic Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|0|Sonic Model Root||
+|1|Sonic Model Root 2||
+|2|Sonic Model Root 3||
+|3|Sonic Head (Complete)||
+|4|Sonic Right Eye||
+|5|Sonic Left Eye||
+|7|Head Modifier|DC Only|
+|8|Sonic Head (Complete)||
+|9|Sonic Right Foot Toe||
+|10|Sonic Left Foot Toe||
+|11|Sonic Right Foot Heel||
+|12|Sonic Left Foot Heel||
+|15|Sonic Right Hand||
+|16|Sonic Left Hand||
+|17|Sonic Right Arm||
+|18|Sonic Left Arm||
+|21|Sonic Head (Without Muzzle)||
+|22|Sonic Muzzle||
+|23|Sonic Right Hand||
+|24|Sonic Left Hand||
+|328|Super Sonic Model Root||
+|329|Super Sonic Model Root 2||
+|330|Super Sonic Model Root 3||
+|331|Super Sonic Head (Complete)||
+|332|Super Sonic Right Eye||
+|333|Super Sonic Left Eye||
+|335|Head Modifier|DC Only|
+|336|Super Sonic Head (Complete)||
+|337|Super Sonic Right Foot Toe||
+|338|Super Sonic Left Foot Toe||
+|339|Super Sonic Right Foot Heel||
+|340|Super Sonic Left Foot Heel||
+|343|Super Sonic Right Hand||
+|344|Super Sonic Left Hand||
+|345|Super Sonic Right Arm||
+|346|Super Sonic Left Arm||
+|349|Super Sonic Head (Without Muzzle)||
+|350|Super Sonic Muzzle||
+|351|Super Sonic Right Hand||
+|352|Super Sonic Left Hand||
 
 ## Super Shadow Model IDs
 |ID|Description|Notes|
 |-|-|-|
-
+|65|Shadow Model Root||
+|66|Shadow Model Root 2||
+|67|Shadow Model Root 3||
+|68|Shadow Head (Complete)||
+|69|Shadow Right Eye||
+|70|Shadow Left Eye||
+|72|Head Modifier|DC Only|
+|73|Shadow Head (Complete)||
+|74|Shadow Right Foot Toe||
+|75|Shadow Left Foot Toe||
+|76|Shadow Right Foot Heel||
+|77|Shadow Left Foot Heel||
+|80|Shadow Right Hand||
+|81|Shadow Left Hand||
+|82|Shadow Right Arm||
+|83|Shadow Left Arm||
+|86|Shadow Head (Without Muzzle)||
+|87|Shadow Muzzle||
+|88|Shadow Right Hand||
+|89|Shadow Left Hand||
+|90|Shadow Right Foot Heel||
+|91|Shadow Left Foot Heel||
+|92|Skating Thrust (Left Toe, Narrow)||
+|93|Skating Thrust (Left Toe, Wide)||
+|94|Skating Thrust (Left Heel, Wide)||
+|95|Skating Thrust (Left Heel, Narrow)||
+|96|Skating Thrust (Right Toe, Narrow)||
+|97|Skating Thrust (Right Toe, Wide)||
+|98|Skating Thrust (Right Heel, Wide)||
+|99|Skating Thrust (Right Heel, Narrow)||
+|355|Super Shadow Model Root||
+|356|Super Shadow Model Root 2||
+|357|Super Shadow Model Root 3||
+|358|Super Shadow Head (Complete)||
+|359|Super Shadow Right Eye||
+|360|Super Shadow Left Eye||
+|362|Head Modifier|DC Only|
+|363|Super Shadow Head (Complete)||
+|364|Super Shadow Right Foot Toe||
+|365|Super Shadow Left Foot Toe||
+|366|Super Shadow Right Foot Heel||
+|367|Super Shadow Left Foot Heel||
+|370|Super Shadow Right Hand||
+|371|Super Shadow Left Hand||
+|372|Super Shadow Right Arm||
+|373|Super Shadow Left Arm||
+|376|Super Shadow Head (Without Muzzle)||
+|377|Super Shadow Muzzle||
+|378|Super Shadow Right Hand||
+|379|Super Shadow Left Hand||
+|380|Super Shadow Right Foot Heel||
+|381|Super Shadow Left Foot Heel||
+|382|Skating Thrust (Left Toe, Narrow)||
+|383|Skating Thrust (Left Toe, Wide)||
+|384|Skating Thrust (Left Heel, Wide)||
+|385|Skating Thrust (Left Heel, Narrow)||
+|386|Skating Thrust (Right Toe, Narrow)||
+|387|Skating Thrust (Right Toe, Wide)||
+|388|Skating Thrust (Right Heel, Wide)||
+|389|Skating Thrust (Right Heel, Narrow)||
 
 # Multiplayer Character Model IDs
 ## Amy Model IDs
