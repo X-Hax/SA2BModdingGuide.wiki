@@ -62,16 +62,16 @@ The following lists denote each character's model data as it appears within thei
 |12|Left Foot Heel||
 |13|Light Shoes (Right)||
 |14|Light Shoes (Left)||
-|15|Right Hand||
-|16|Left Hand||
+|15|Right Hand Parent Node||
+|16|Left Hand Parent Node||
 |17|Right Arm||
 |18|Left Arm||
 |19|Ball Aura||
 |20|Dash Trail||
 |21|Head (Without Muzzle)||
 |22|Muzzle||
-|23|Right Hand||
-|24|Left Hand||
+|23|Right Hand Parent Node||
+|24|Left Hand Parent Node||
 |25|Flame Ring||
 |26|Bounce Bracelet||
 |27|Magic Gloves||
@@ -89,12 +89,12 @@ The following lists denote each character's model data as it appears within thei
 |39|LoD Left Foot Toe||
 |40|LoD Right Foot Heel||
 |41|LoD Left Foot Heel||
-|42|LoD Right Hand||
-|43|LoD Left Hand||
+|42|LoD Right Hand Parent Node||
+|43|LoD Left Hand Parent Node||
 |44|LoD Right Arm||
 |45|LoD Left Arm||
-|46|LoD Right Hand||
-|47|LoD Left Hand||
+|46|LoD Right Hand Parent Node||
+|47|LoD Left Hand Parent Node||
 |48|LoD2 Model Root||
 |49|LoD2 Model Root 2||
 |50|LoD2 Model Root 3||
@@ -106,12 +106,12 @@ The following lists denote each character's model data as it appears within thei
 |56|LoD2 Left Foot Toe||
 |57|LoD2 Right Foot Heel||
 |58|LoD2 Left Foot Heel||
-|59|LoD2 Right Hand||
-|60|LoD2 Left Hand||
+|59|LoD2 Right Hand Parent Node||
+|60|LoD2 Left Hand Parent Node||
 |61|LoD2 Right Arm||
 |62|LoD2 Left Arm||
-|63|LoD2 Right Hand||
-|64|LoD2 Left Hand||
+|63|LoD2 Right Hand Parent Node||
+|64|LoD2 Left Hand Parent Node||
 |391|Head (Without Muzzle)|PSO/Holiday Sonic costumes only|
 |392|Head (Without Muzzle)|PSO/Holiday Sonic costumes only|
 |393|LoD2 Head (Without Muzzle)|PSO/Holiday Sonic costumes only|
@@ -135,16 +135,16 @@ The following lists denote each character's model data as it appears within thei
 |77|Left Foot Heel||
 |78|Air Shoes (Right)||
 |79|Air Shoes (Left)||
-|80|Right Hand||
-|81|Left Hand||
+|80|Right Hand Parent Node||
+|81|Left Hand Parent Node||
 |82|Right Arm||
 |83|Left Arm||
 |84|Ball Aura||
 |85|Dash Trail||
 |86|Head (Without Muzzle)||
 |87|Muzzle||
-|88|Right Hand||
-|89|Left Hand||
+|88|Right Hand Parent Node||
+|89|Left Hand Parent Node||
 |90|Right Foot Heel||
 |91|Left Foot Heel||
 |92|Skating Thrust (Left Toe, Narrow)||
@@ -170,14 +170,14 @@ The following lists denote each character's model data as it appears within thei
 |112|LoD Left Foot Toe||
 |113|LoD Right Foot Heel||
 |114|LoD Left Foot Heel||
-|115|LoD Right Hand||
-|116|LoD Left Hand||
+|115|LoD Right Hand Parent Node||
+|116|LoD Left Hand Parent Node||
 |117|LoD Right Arm||
 |118|LoD Left Arm||
 |119|LoD Right Foot Heel||
 |120|LoD Left Foot Heel||
-|121|LoD Right Hand||
-|122|LoD Left Hand||
+|121|LoD Right Hand Parent Node||
+|122|LoD Left Hand Parent Node||
 |123|LoD2 Model Root||
 |124|LoD2 Model Root 2||
 |125|LoD2 Model Root 3||
@@ -189,14 +189,14 @@ The following lists denote each character's model data as it appears within thei
 |131|LoD2 Left Foot Toe||
 |132|LoD2 Right Foot Heel||
 |133|LoD2 Left Foot Heel||
-|134|LoD2 Right Hand||
-|135|LoD2 Left Hand||
+|134|LoD2 Right Hand Parent Node||
+|135|LoD2 Left Hand Parent Node||
 |136|LoD2 Right Arm||
 |137|LoD2 Left Arm||
 |138|LoD2 Right Foot Heel||
 |139|LoD2 Left Foot Heel||
-|140|LoD2 Right Hand||
-|141|LoD2 Left Hand||
+|140|LoD2 Right Hand Parent Node||
+|141|LoD2 Left Hand Parent Node||
 
 ## Knuckles Model IDs
 |ID|Description|Notes|
@@ -209,16 +209,16 @@ The following lists denote each character's model data as it appears within thei
 |147|Left Eye||
 |148|Head Modifier|DC Only|
 |149|Head (Complete)||
-|150|Right Foot||
-|151|Left Foot||
+|150|Right Foot Toe||
+|151|Left Foot Toe||
 |152|Right Hand||
 |153|Left Hand||
 |154|Right Arm||
 |155|Left Arm||
 |156|Head (Without Muzzle)||
 |157|Muzzle||
-|158|Right Hand||
-|159|Left Hand||
+|158|Right Hand Parent Node||
+|159|Left Hand Parent Node||
 |160|Head (Without Muzzle)||
 |161|Sunglasses||
 |162|Shovel Claw (Right)||
@@ -243,29 +243,29 @@ The following lists denote each character's model data as it appears within thei
 |177|Left Eye||
 |178|Head Modifier|DC Only|
 |179|Head (Complete)||
-|180|Right Foot||
-|181|Left Foot||
-|182|Right Hand||
-|183|Left Hand||
+|180|Right Foot Toe||
+|181|Left Foot Toe||
+|182|Right Hand Parent Node||
+|183|Left Hand Parent Node||
 |184|Right Arm||
 |185|Left Arm||
 |186|Head (Without Muzzle)||
 |187|Muzzle||
-|188|Right Hand||
-|189|Left Hand||
+|188|Right Hand Parent Node||
+|189|Left Hand Parent Node||
 |190|Wings||
 |191|Torso||
 |192|Heart Plate (Right Foot)||
-|193|Right Foot||
-|194|Right Foot||
+|193|Right Foot Toe||
+|194|Right Foot Toe||
 |195|Iron Boots (Right)||
 |196|Heart Plate (Left Foot)||
-|197|Left Foot||
-|198|Left Foot||
+|197|Left Foot Toe||
+|198|Left Foot Toe||
 |199|Iron Boots (Left)||
-|200|Right Foot||
+|200|Right Foot Heel||
 |201|Pick Nails (Right)||
-|202|Left Foot||
+|202|Left Foot Heel||
 |203|Pick Nails (Left)||
 |204|Head (Without Muzzle)||
 |205|Treasure Scope||
@@ -283,18 +283,18 @@ The following lists denote each character's model data as it appears within thei
 |213|Left Eye||
 |214|Head Modifier|DC Only|
 |215|Head (Complete)||
-|216|Right Foot||
-|217|Left Foot||
-|218|Right Hand||
-|219|Left Hand||
+|216|Right Foot Toe||
+|217|Left Foot Toe||
+|218|Right Hand Parent Node||
+|219|Left Hand Parent Node||
 |220|Right Arm||
 |221|Left Arm||
 |222|Tails (Walking)||
 |223|Tail Node|Positioning for Tails' tails|
 |224|Head (Without Muzzle)||
 |225|Muzzle||
-|226|Right Hand||
-|227|Left Hand||
+|226|Right Hand Parent Node||
+|227|Left Hand Parent Node||
 |228|Tails (Flying)||
 |229|Tails (Idle)||
 |528|Shadow Model|SA2B Only|
@@ -309,15 +309,15 @@ The following lists denote each character's model data as it appears within thei
 |233|Head||
 |236|Body Modifier|DC Only|
 |237|Head||
-|238|Right Foot||
-|239|Left Foot||
-|240|Right Hand||
-|241|Left Hand||
+|238|Right Foot Toe||
+|239|Left Foot Toe||
+|240|Right Hand Parent Node||
+|241|Left Hand Parent Node||
 |242|Right Arm||
 |243|Left Arm||
 |244|Head||
-|246|Right Hand||
-|247|Left Hand||
+|246|Right Hand Parent Node||
+|247|Left Hand Parent Node||
 |527|Shadow Model|SA2B Only|
 
 ## Mech Eggman Model IDs
@@ -542,14 +542,14 @@ The following lists denote each character's model data as it appears within thei
 |405|Left Foot Toe||
 |406|Right Foot Heel||
 |407|Left Foot Heel||
-|410|Right Hand||
-|411|Left Hand||
+|410|Right Hand Parent Node||
+|411|Left Hand Parent Node||
 |412|Right Arm||
 |413|Left Arm||
 |414|Head (Without Muzzle)||
 |415|Muzzle||
-|416|Right Hand||
-|417|Left Hand||
+|416|Right Hand Parent Node||
+|417|Left Hand Parent Node||
 |505|Amy Flash Heart||
 |506|Piko-Piko Hammer||
 
@@ -567,16 +567,16 @@ The following lists denote each character's model data as it appears within thei
 |427|Left Foot Toe||
 |428|Right Foot Heel||
 |429|Left Foot Heel||
-|432|Right Hand||
-|433|Left Hand||
+|432|Right Hand Parent Node||
+|433|Left Hand Parent Node||
 |434|Right Arm||
 |435|Left Arm||
 |436|Ball Aura||
 |437|Dash Trail||
 |438|Head (Without Muzzle)||
 |439|Muzzle||
-|440|Right Hand||
-|441|Left Hand||
+|440|Right Hand Parent Node||
+|441|Left Hand Parent Node||
 |530|Black Shield (Metal Sonic's Glow)||
 |531|Black Shield||
 
@@ -640,16 +640,16 @@ The following lists denote each character's model data as it appears within thei
 |487|Right Eye||
 |488|Left Eye||
 |489|Head (Complete)||
-|490|Right Foot||
-|491|Left Foot||
+|490|Right Foot Toe||
+|491|Left Foot Toe||
 |492|Right Hand||
 |493|Left Hand||
 |494|Right Arm||
 |495|Left Arm||
 |496|Head (Without Muzzle)||
 |497|Muzzle||
-|498|Right Hand||
-|499|Left Hand||
+|498|Right Hand Parent Node||
+|499|Left Hand Parent Node||
 |500|Head (Without Muzzle)||
 |501|Head (Gliding)||
 |502|Torso||
@@ -666,14 +666,14 @@ The following lists denote each character's model data as it appears within thei
 |512|Right Eye||
 |513|Left Eye||
 |514|Head (Complete)||
-|515|Right Foot||
-|516|Left Foot||
-|517|Right Hand||
-|518|Left Hand||
+|515|Right Foot Toe||
+|516|Left Foot Toe||
+|517|Right Hand Parent Node||
+|518|Left Hand Parent Node||
 |519|Right Arm||
 |520|Left Arm||
 |522|Brain||
-|523|Right Hand||
-|524|Left Hand||
+|523|Right Hand Parent Node||
+|524|Left Hand Parent Node||
 |525|Body Glow||
 |526|Puddle Form||
