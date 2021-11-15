@@ -427,14 +427,14 @@ The following lists denote each character's model data as it appears within thei
 |10|Sonic Left Foot Toe||
 |11|Sonic Right Foot Heel||
 |12|Sonic Left Foot Heel||
-|15|Sonic Right Hand||
-|16|Sonic Left Hand||
+|15|Sonic Right Hand Parent Node||
+|16|Sonic Left Hand Parent Node||
 |17|Sonic Right Arm||
 |18|Sonic Left Arm||
 |21|Sonic Head (Without Muzzle)||
 |22|Sonic Muzzle||
-|23|Sonic Right Hand||
-|24|Sonic Left Hand||
+|23|Sonic Right Hand Parent Node||
+|24|Sonic Left Hand Parent Node||
 |328|Super Sonic Model Root||
 |329|Super Sonic Model Root 2||
 |330|Super Sonic Model Root 3||
@@ -447,14 +447,14 @@ The following lists denote each character's model data as it appears within thei
 |338|Super Sonic Left Foot Toe||
 |339|Super Sonic Right Foot Heel||
 |340|Super Sonic Left Foot Heel||
-|343|Super Sonic Right Hand||
-|344|Super Sonic Left Hand||
+|343|Super Sonic Right Hand Parent Node||
+|344|Super Sonic Left Hand Parent Node||
 |345|Super Sonic Right Arm||
 |346|Super Sonic Left Arm||
 |349|Super Sonic Head (Without Muzzle)||
 |350|Super Sonic Muzzle||
-|351|Super Sonic Right Hand||
-|352|Super Sonic Left Hand||
+|351|Super Sonic Right Hand Parent Node||
+|352|Super Sonic Left Hand Parent Node||
 
 ## Super Shadow Model IDs
 |ID|Description|Notes|
@@ -471,14 +471,14 @@ The following lists denote each character's model data as it appears within thei
 |75|Shadow Left Foot Toe||
 |76|Shadow Right Foot Heel||
 |77|Shadow Left Foot Heel||
-|80|Shadow Right Hand||
-|81|Shadow Left Hand||
+|80|Shadow Right Hand Parent Node||
+|81|Shadow Left Hand Parent Node||
 |82|Shadow Right Arm||
 |83|Shadow Left Arm||
 |86|Shadow Head (Without Muzzle)||
 |87|Shadow Muzzle||
-|88|Shadow Right Hand||
-|89|Shadow Left Hand||
+|88|Shadow Right Hand Parent Node||
+|89|Shadow Left Hand Parent Node||
 |90|Shadow Right Foot Heel||
 |91|Shadow Left Foot Heel||
 |92|Skating Thrust (Left Toe, Narrow)||
@@ -501,14 +501,14 @@ The following lists denote each character's model data as it appears within thei
 |365|Super Shadow Left Foot Toe||
 |366|Super Shadow Right Foot Heel||
 |367|Super Shadow Left Foot Heel||
-|370|Super Shadow Right Hand||
-|371|Super Shadow Left Hand||
+|370|Super Shadow Right Hand Parent Node||
+|371|Super Shadow Left Hand Parent Node||
 |372|Super Shadow Right Arm||
 |373|Super Shadow Left Arm||
 |376|Super Shadow Head (Without Muzzle)||
 |377|Super Shadow Muzzle||
-|378|Super Shadow Right Hand||
-|379|Super Shadow Left Hand||
+|378|Super Shadow Right Hand Parent Node||
+|379|Super Shadow Left Hand Parent Node||
 |380|Super Shadow Right Foot Heel||
 |381|Super Shadow Left Foot Heel||
 |382|Skating Thrust (Left Toe, Narrow)||
