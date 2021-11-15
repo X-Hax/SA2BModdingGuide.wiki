@@ -583,25 +583,97 @@ The following lists denote each character's model data as it appears within thei
 ## Chao Walker Model IDs
 |ID|Description|Notes|
 |-|-|-|
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
-|-|-||
+|267|Vulkan Shot||
+|283|Jet Engine thrust||
+|442|Model Root||
+|443|Model Root 2||
+|444|Model Root 3||
+|445|Right Toe||
+|446|Left Toe||
+|447|Floating Ball|Positioning for homing missile shots|
+|448|Mech's Right Eye Node|Positioning for Vulkan Shot|
+|449|Mech's Left Eye Node|Positioning for Lock-on Laser|
+|450|Model Root||
+|451|Omochao (Complete)||
+|452|Omochao||
+|453|Right Foot||
+|454|Left Foot||
+|455|Power Laser (Top Layer)||
+|456|Power Laser (Bottom Layer)||
+|457|Power Laser (Top Layer Thrust||
+|458|Rocket Launcher||
+|459|Rockets||
+|460|Cockpit Window||
 
 ## Dark Chao Walker Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|267|Vulkan Shot||
+|283|Jet Engine thrust||
+|461|Cockpit Window||
+|465|Model Root||
+|466|Model Root 2||
+|467|Model Root 3||
+|468|Right Toe||
+|469|Left Toe||
+|470|Floating Ball|Positioning for homing missile shots|
+|471|Mech's Right Eye Node|Positioning for Vulkan Shot|
+|472|Mech's Left Eye Node|Positioning for Lock-on Laser|
+|473|Model Root||
+|474|Dark Omochao (Complete)||
+|475|Dark Omochao||
+|476|Right Foot||
+|477|Left Foot||
+|478|Power Laser (Top Layer)||
+|479|Power Laser (Bottom Layer)||
+|480|Power Laser (Top Layer Thrust||
+|481|Rocket Launcher||
+|482|Rockets||
 
 ## Tikal Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|483|Model Root||
+|484|Model Root 2||
+|485|Model Root 3||
+|486|Head (Complete)||
+|487|Right Eye||
+|488|Left Eye||
+|489|Head (Complete)||
+|490|Right Foot||
+|491|Left Foot||
+|492|Right Hand||
+|493|Left Hand||
+|494|Right Arm||
+|495|Left Arm||
+|496|Head (Without Muzzle)||
+|497|Muzzle||
+|498|Right Hand||
+|499|Left Hand||
+|500|Head (Without Muzzle)||
+|501|Head (Gliding)||
+|502|Torso||
+|503|Model Root||
 
 ## Chaos Zero Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|507|Model Root||
+|508|Model Root 2||
+|509|Model Root 3||
+|510|Torso||
+|511|Head (Complete)||
+|512|Right Eye||
+|513|Left Eye||
+|514|Head (Complete)||
+|515|Right Foot||
+|516|Left Foot||
+|517|Right Hand||
+|518|Left Hand||
+|519|Right Arm||
+|520|Left Arm||
+|522|Brain||
+|523|Right Hand||
+|524|Left Hand||
+|525|Body Glow||
+|526|Puddle Form||
