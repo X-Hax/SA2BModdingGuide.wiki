@@ -521,17 +521,78 @@ The following lists denote each character's model data as it appears within thei
 |389|Skating Thrust (Right Heel, Narrow)||
 
 # Multiplayer Character Model IDs
+* In the Dreamcast version, all of the multiplayer characters occupy the model slots for their respective main game counterparts (Amy uses Sonic's model structure, for example). The following pertains only to the updated models seen in SA2B unless otherwise specified.
+* Big's model uses Mech Eggman's model numbers, except he lacks all upgrades (barring the permanently-attached Jet Engine parts) and the Boxing Glove is replaced with Froggy
 ## Amy Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|19|Ball Aura||
+|20|Dash Trail||
+|391|Head (Without Muzzle)|DC Only|
+|393|Head (Without Muzzle)|DC Only|
+|395|Model Root||
+|396|Model Root 2||
+|397|Model Root 3||
+|398|Head (Complete)||
+|399|Right Eye||
+|400|Left Eye||
+|401|Jumpball||
+|403|Head (Complete)||
+|404|Right Foot Toe||
+|405|Left Foot Toe||
+|406|Right Foot Heel||
+|407|Left Foot Heel||
+|410|Right Hand||
+|411|Left Hand||
+|412|Right Arm||
+|413|Left Arm||
+|414|Head (Without Muzzle)||
+|415|Muzzle||
+|416|Right Hand||
+|417|Left Hand||
+|505|Amy Flash Heart||
+|506|Piko-Piko Hammer||
 
 ## Metal Sonic Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|418|Model Root||
+|419|Model Root 2||
+|420|Model Root 3||
+|421|Head (Complete)||
+|422|Right Eye||
+|423|Left Eye||
+|425|Head (Complete)||
+|426|Right Foot Toe||
+|427|Left Foot Toe||
+|428|Right Foot Heel||
+|429|Left Foot Heel||
+|432|Right Hand||
+|433|Left Hand||
+|434|Right Arm||
+|435|Left Arm||
+|436|Ball Aura||
+|437|Dash Trail||
+|438|Head (Without Muzzle)||
+|439|Muzzle||
+|440|Right Hand||
+|441|Left Hand||
+|530|Black Shield (Metal Sonic's Glow)||
+|531|Black Shield||
 
 ## Chao Walker Model IDs
 |ID|Description|Notes|
 |-|-|-|
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
+|-|-||
 
 ## Dark Chao Walker Model IDs
 |ID|Description|Notes|
