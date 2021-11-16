@@ -550,6 +550,7 @@ The following lists denote each character's model data as it appears within thei
 |415|Muzzle||
 |416|Right Hand Parent Node||
 |417|Left Hand Parent Node||
+|504|Storming Heart||
 |505|Amy Flash Heart||
 |506|Piko-Piko Hammer||
 
