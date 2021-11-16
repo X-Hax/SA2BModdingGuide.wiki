@@ -77,7 +77,7 @@ When the Tools Hub extracts landtable data, it places the files within the level
 |objLandTableBossBigBogy|King Boom Boo||
 |objLandTableBossBigFoot|F-6t BIG FOOT||
 |objLandTableBossFlyingDog|R-1/A FLYING DOG||
-|objLandTableBossHotShot|B-3x HOT SHOT||
+|objLandTableBossGuard0|B-3x HOT SHOT||
 |objLandTableBossGolem|Egg Golem (Sonic)||
 |objLandTableBossGolemE|Egg Golem (Eggman)||
 |objLandTableBossLast1|Biolizard||
