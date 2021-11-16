@@ -1,3 +1,4 @@
+When the Tools Hub extracts landtable data, it places the files within the level's folder. All landtables were given internal names, which is what was used for the new extraction process. The following is a list of all landtable names present within the game, along with their contents.
 |Name|Description|Notes|
 |-|-|-|
 |objLandTable0000|Basic Test|SA2B Only|
