@@ -327,11 +327,11 @@ The following lists denote each character's model data as it appears within thei
 |249|Model Root 2||
 |250|Pilot Root||
 |251|Model Root 3||
-|252|Foot Modifier|DC Only|
+|252|Body Modifier|DC Only|
 |253|Right Foot||
 |254|Left Foot||
-|255|Body Modifier|DC only|
-|256|Mech Accessory Node|Positioning for blaster attachments, Node 11|
+|255|Foot Modifier|DC only|
+|256|Mech Accessory Node|Positioning for weapon/armor attachments, Node 11 in SA2B or Node 13 on DC|
 |257|Missile Blaster Barrel Node|Positioning for homing missile shots|
 |258|Missile Blaster||
 |259|Laser Blaster Barrel Node|Positioning for homing missile shots|
@@ -346,7 +346,7 @@ The following lists denote each character's model data as it appears within thei
 |268|Boxing Glove (Complete)||
 |269|Boxing Glove (Without Mechanism)||
 |270|Model Root 2||
-|271|Mech Accessory Node 2|Positioning for Lock-on Laser, Node 13|
+|271|Mech Accessory Node 2|Positioning for Lock-on Laser, Node 13 in SA2B or Node 12 on DC|
 |272|Large Cannon Shot||
 |273|Right Calf||
 |274|Jet Engine (Right)||
@@ -379,11 +379,11 @@ The following lists denote each character's model data as it appears within thei
 |294|Model Root 2||
 |295|Pilot Root||
 |296|Model Root 3||
-|297|Foot Modifier|DC Only|
+|297|Body Modifier|DC Only|
 |298|Right Foot||
 |299|Left Foot||
-|300|Body Modifier|DC Only|
-|301|Body Modifier|DC Only|
+|300|Foot Modifier|DC Only|
+|301|Foot Modifier|DC Only|
 |302|Model Root 3||
 |303|Missile Blaster Barrel Node|Positioning for homing missile shots|
 |304|Missile Blaster||
