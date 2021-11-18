@@ -1,6 +1,4 @@
 # Character Model Packs
-
-
 SA Tools Hub extracts all of these packs and places their contents in the `(Project Name)\figure\bin\` folder path.
 |Name|Description|Notes|
 |-|-|-|
