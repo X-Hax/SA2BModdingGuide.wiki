@@ -54,11 +54,11 @@ Files pertaining to the events are stored within the EVENT folder of the game's 
 |E0120|Eggman Reworks His Plan||
 |E0121|Sky Rail Story Cutscene|Mini-Event, only played in Story Mode|
 |E0122|Shadow Spots the Heroes Approaching the Pyramid Base||
-|E0123|Eggman Fails to Ambush Sonic and Friends inside the Base||
+|E0123|Eggman Fails to Ambush Sonic and Friends Inside the Base||
 |E0124|Rouge Learns the Truth About Project Shadow||
 |ME0125|Knuckles vs. Rouge Cutscene|Mini-Event, Rouge's version|
 |E0126|Knuckles vs. Rouge Aftermath|Almost identical to E0024|
-|E0127|Eggman's Final Plan to Conquer the World||
+|E0127|Eggman's Final Plan to Crush the Heroes||
 |E0128|Eggman Sets a Diabolical Trap for Sonic||
 |E0129|Mystery of Shadow the Hedgehog||
 |E0130|Shadow Challenges Sonic to One Final Duel||
