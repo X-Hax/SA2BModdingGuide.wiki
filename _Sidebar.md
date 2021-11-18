@@ -10,6 +10,8 @@
 
 **[[Useful Lists]]**
 * **[[List of Character Model IDs]]**
+* **[[List of Character Actions]]**
+* **[[List of Texture Archives]]**
 * **[[LandTable List]]**
 
 **[[Sound Modding Central]]**
@@ -18,10 +20,10 @@
 * **[[CSB Sound Effects List]]**
 
 **[[Texture Modding]]**
-* **[[PAK/PRS Texture Archive List]]**
 * **[[Texture Tips & Tricks]]**
 
 **[[Model Modding]]**
+* **[[Character Model Structures]]**
 * **[[Animation List]]**
 
 **[[Level Modding]]**
