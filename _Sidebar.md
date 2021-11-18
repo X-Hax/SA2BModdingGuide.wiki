@@ -9,6 +9,8 @@
 ***
 
 **[[Useful Lists]]**
+* **[[List of Character Model IDs]]**
+* **[[LandTable List]]**
 
 **[[Sound Modding Central]]**
 * **[[ADX Music List]]**
@@ -20,9 +22,7 @@
 * **[[Texture Tips & Tricks]]**
 
 **[[Model Modding]]**
-* **[[Model List]]**
 * **[[Animation List]]**
 
 **[[Level Modding]]**
 * **[[Level Modding Tutorial]]**
-* **[[LandTable List]]**
