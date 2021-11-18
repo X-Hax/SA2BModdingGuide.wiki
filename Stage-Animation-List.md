@@ -19,7 +19,7 @@ TIP: If you have already edited an animation and want to bring it to other stage
 | ID          | Description                                       
 |--------------|------------------------------------------------------
 | 86       |Looking at Ancient Light upgrade       
-| 185      |Grab vine to hang transition
+| 185      |Vine grab to hang transition
 | 186       |Vine hang loop 
 | 187       |Bungee flail loop 
 | 188       |Bungee dive loop (hold A) 
