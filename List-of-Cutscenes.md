@@ -18,12 +18,12 @@ Files pertaining to the events are stored within the EVENT folder of the game's 
 |ME0012|Unused|Sonic appears onscreen, moves his head, fingers, and mouth, all with a stationary camera angle. Most likely used to test Sonic's animations during the mini-event cutscenes|
 |ME0013|Aquatic Mine Story Cutscene|Mini-Event, only played in Story Mode|
 |E0014|Where's Eggman?||
-|E0015|Sonic and Tails Intercept Eggman's Threat||
+|E0015|Sonic and Tails Intercept Eggman's Threatening Video Call||
 |E0016|Sonic and Friends Locate Eggman's Pyramid Base||
 |E0017|Knuckles Begins Looking for the Gate Keys||
 |ME0018|King Boom Boo Cutscene|Mini-Event|
-|E0019|Eggman Ambushes Sonic and Friends inside the Base||
-|E0021|Tails Explains his Plan to Destroy the Eclipse Cannon||
+|E0019|Eggman Ambushes Sonic and Friends Inside the Base||
+|E0021|Tails Explains His Plan to Destroy the Eclipse Cannon||
 |E0022|Sonic Receives a Call for Ransom from Eggman||
 |ME0023|Knuckles vs. Rouge Cutscene|Mini-Event, Knuckles' version|
 |E0024|Knuckles vs. Rouge Aftermath||
