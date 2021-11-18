@@ -3,15 +3,15 @@ For animations such as swimming, the Dreamcast version has these stored in each 
 TIP: If you have already edited an animation and want to bring it to other stages which have a copy of the animation you edited, you can paste your edited JSON file, change the animation name to the copy's, then convert the animation.
 
 # Table of Contents
-1. [Common Animations](#CommonAnimations)
-2. [Sonic Animations](#SonictheHedehog)
+1. [City Escape](#CityEscape)
+2. [Green Forest](#GreenForest)
 
 ## City Escape <a name="introduction"></a>
 [Project name]\stg13_cityescape\Character Animations.
 
 | ID          | Description                                       
 |--------------|------------------------------------------------------
-| 0       |Standing (Sonic. Used for rolling out of the spindash due to SA2 lacking a spindash transition)          
+| 0       |Temp         
 
 ## Green Forest <a name="introduction"></a>
 [Project name]\stg03_greenforest\Character Animations.
@@ -19,8 +19,11 @@ TIP: If you have already edited an animation and want to bring it to other stage
 | ID          | Description                                       
 |--------------|------------------------------------------------------
 | 86       |Looking at Ancient Light upgrade       
-| 86       |Looking at Ancient Light upgrade  
-| 86       |Looking at Ancient Light upgrade  
-| 86       |Looking at Ancient Light upgrade  
-| 86       |Looking at Ancient Light upgrade  
-| 86       |Looking at Ancient Light upgrade  
+| 185      |Grab vine 
+| 186       |Vine hang loop 
+| 187       |Bungee flail loop 
+| 188       |Bungee dive loop (hold A) 
+| 189       |Bungee start to flail transition
+| 194 & 195 |Bungee flail to roll transition
+| 196 & 197 |Roll pose  
+| 198       |Roll to fall transition
