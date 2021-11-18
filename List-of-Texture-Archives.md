@@ -1,5 +1,5 @@
 # Texture Archives
-The following is a list of all the textures in Sonic Adventure 2.
+The following is a list of all the texture packs in Sonic Adventure 2.
 
 For the Dreamcast version, the texture packages are stored within the SONIC2 folder on the disc, usually compressed into PRS files. Note that some texture packs - namely, those related to Kart Racing - are saved as PVM files.<br />
 For the GameCube version, the texture packages are stored in the root of the disc, but the textures are saved as GVR files within the PRS archives.<br />
