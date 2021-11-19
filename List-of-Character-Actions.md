@@ -1,5 +1,13 @@
 The lists on this page denote the various actions that each of the character classes can perform in Sonic Adventure 2. While they all share actions denoted in the "Common Actions" section, not all characters can perform all actions through normal means.
 
+1. [Common](#common-actions)
+1. [Speed-Type](#speed-type-actions)
+1. [Hunting-Type](#hunting-type-actions)
+1. [Mech-Type](#mech-type-actions)
+1. [Tails](#tails-actions)
+1. [Eggman](#eggman-actions)
+1. [Super Sonic/Shadow](#super-sonicshadow-actions)
+
 # Common Actions
 All characters pull their actions from the entries in this list, though some of the actions are exclusive to speed-types.
 |ID|Description|Notes|
