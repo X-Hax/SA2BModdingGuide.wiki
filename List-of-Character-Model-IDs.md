@@ -345,22 +345,22 @@ The following lists denote each character's model data as it appears within thei
 |253|Right Foot||
 |254|Left Foot||
 |255|Foot Modifier|DC only|
-|256|Mech Accessory Node|Positioning for weapon/armor attachments, Node 11 in SA2B or Node 13 on DC|
+|256|Mech Accessory Node|Positioning for weapon attachments, Node 11 in SA2B or Node 13 on DC|
 |257|Missile Blaster Barrel Node|Positioning for homing missile shots|
 |258|Missile Blaster||
 |259|Laser Blaster Barrel Node|Positioning for homing missile shots|
 |260|Laser Blaster||
-|261|Model Root 3||
+|261|Mech Accessory Node 2|Positioning for cannon attachments, Node 12 in SA2B or Node 11 on DC|
 |262|Large Cannon Barrel Node|Positioning for Large Cannon Shot|
 |263|Large Cannon||
-|264|Model Root 3||
+|264|Mech Accessory Node 2||
 |265|Vulkan Cannon Barrel Node|Positioning for Vulkan Shot|
 |266|Vulkan Cannon||
 |267|Vulkan Shot||
 |268|Boxing Glove (Complete)||
 |269|Boxing Glove (Without Mechanism)||
 |270|Model Root 2||
-|271|Mech Accessory Node 2|Positioning for Lock-on Laser, Node 13 in SA2B or Node 12 on DC|
+|271|Mech Accessory Node 3|Positioning for Lock-on Laser, Node 13 in SA2B or Node 12 on DC|
 |272|Large Cannon Shot||
 |273|Right Calf||
 |274|Jet Engine (Right)||
