@@ -11,6 +11,7 @@
 **[[Useful Lists]]**
 * **[[File Formats]]**
 * **[[List of Character Model IDs]]**
+* **[[List of Character Animation IDs]]**
 * **[[List of Character Actions]]**
 * **[[List of Texture Archives]]**
 * **[[List of Cutscenes]]**
