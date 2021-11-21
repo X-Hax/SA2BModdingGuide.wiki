@@ -16,7 +16,7 @@ Italics indicate that the program is part of the [SA Tools](https://github.com/s
 |MPB|Dreamcast single soundbank|_MLTExtract_|
 |CSB|Soundbank archive (2012 Port only)||
 |PAK|Generic archive (Mainly used for edited texture archives, but can also contain other file formats)|_PAKTool_|
-|REL|GameCube binaries containing most of the general codebase and stage data|_SA Tools Hub_, _Split_, _SAMDL_|
+|REL|GameCube binaries containing most of the general codebase and stage data for the GameCube version|_SA Tools Hub_, _Split_, _SAMDL_|
 |DLL|Binary containing stage data and assets related to Chao, Kart Racing, and 2P Battle screens|_SA Tools Hub_, _Split_, _SAMDL_|
 
 **BIN files**
