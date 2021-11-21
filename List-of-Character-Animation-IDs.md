@@ -207,65 +207,65 @@
 |202||202|0|3|202|0.125|0.5||
 
 ## Shadow
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Knuckles
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Rouge
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Mech Eggman
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Mech Tails
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Tails
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Eggman
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Super Sonic
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Super Shadow
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 # Multiplayer Character Animation IDs
 
 ## Amy
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Metal Sonic
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Tikal
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Chaos Zero
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Chao Walker
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 ## Dark Chao Walker
-|ID|Description|Animation number in binary|Assigned Model ID|Property|Next Animation|Transition Speed|Animation Speed|Notes|
+|ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 
 # Animation Properties
