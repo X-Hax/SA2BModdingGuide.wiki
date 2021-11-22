@@ -1,5 +1,5 @@
 This page lists the data present in each character's animation lists. These lists will focus primarily on the data present within SA2B.<br />
-As the length of every list is quite large, they have been split into categories for ease-of access. This page will serve as a main hub for general animation information.<br />
+As the length of every list is quite large, they have been split into categories for ease of access. This page will serve as a main hub for general animation information.<br />
 <br />
 In the Dreamcast version, Amy is the only multiplayer character to have an animation list of her own. All other multiplayer characters copy the same lists used by their main game counterparts in that version.
 # Table of Contents
