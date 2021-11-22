@@ -1,7 +1,9 @@
-1. [Knuckles](#knuckles)
-2. [Rouge](#rouge)
-3. [Tikal](#tikal)
-4. [Chaos Zero](#chaos-zero)
+[Go back to List of Character Animation IDs page](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Character-Animation-IDs)
+# Table of Contents
+* [Knuckles](#knuckles)
+* [Rouge](#rouge)
+* [Tikal](#tikal)
+* [Chaos Zero](#chaos-zero)
 
 # Knuckles
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
