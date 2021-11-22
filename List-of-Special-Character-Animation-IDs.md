@@ -1,3 +1,5 @@
+[Go back to List of Character Animation IDs page](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Character-Animation-IDs)
+# Table of Contents
 * [Tails](#tails)
 * [Eggman](#eggman)
 * [Super Sonic](#super-sonic)
