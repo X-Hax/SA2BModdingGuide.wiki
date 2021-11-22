@@ -1,7 +1,9 @@
-1. [Mech Eggman](#mech-eggman)
-2. [Mech Tails](#mech-tails)
-3. [Chao Walker](#chao-walker)
-4. [Dark Chao Walker](#dark-chao-walker)
+[Go back to List of Character Animation IDs page](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Character-Animation-IDs)
+# Table of Contents
+* [Mech Eggman](#mech-eggman)
+* [Mech Tails](#mech-tails)
+* [Chao Walker](#chao-walker)
+* [Dark Chao Walker](#dark-chao-walker)
 
 # Mech Eggman
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
