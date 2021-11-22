@@ -91,8 +91,8 @@
 |80|Knockdown|80|0|5|81|0.25|0.5||
 |81|Recover from knockdown|81|0|4|0|0.25|0.5||
 |82|Mystic Melody|82|0|9|0|0.25|0.5||
-|83|Look at Mystic Melody Shrine|83|0|4|0|0.0625|0.15||
-|84|Look at Mystic Melody Shrine|84|0|4|0|0.0625|0.15||
+|83|Look at Mystic Melody Shrine|83|0|4|0|0.0625|0.15|Used when the Mystic Melody has already been activated|
+|84|Look at Mystic Melody Shrine|84|0|4|0|0.0625|0.15|Used when examining the shrine without Mystic Melody|
 |85|Losing pose|85|0|6|85|0.25|0.5||
 |86|Looking at Level-Up Item|86|0|3|86|1|0.2||
 |87|Light Dash|87|0|3|87|1|0.5||
