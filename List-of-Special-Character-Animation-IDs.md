@@ -1,7 +1,7 @@
-1. [Tails](#tails)
-2. [Eggman](#eggman)
-3. [Super Sonic](#super-sonic)
-4. [Super Shadow](#super-shadow)
+* [Tails](#tails)
+* [Eggman](#eggman)
+* [Super Sonic](#super-sonic)
+* [Super Shadow](#super-shadow)
 
 # Tails
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
