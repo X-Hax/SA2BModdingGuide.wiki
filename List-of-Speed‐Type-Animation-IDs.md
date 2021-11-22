@@ -1,7 +1,7 @@
-1. [Sonic](#sonic)
-2. [Shadow](#shadow)
-3. [Amy](#amy)
-4. [Metal Sonic](#metal-sonic)
+* [Sonic](#sonic)
+* [Shadow](#shadow)
+* [Amy](#amy)
+* [Metal Sonic](#metal-sonic)
 
 # Sonic
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
