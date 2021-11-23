@@ -87,9 +87,9 @@
 |76|Grab rocket|76|0|6|76|0.25|0.3||
 |77|Hang from rocket|77|0|3|77|0.25|0.8||
 |78|Pet|78|0|3|78|0.125|0.2||
-|79|Begin knockdown|79|0|9|35|0.25|0.5||
-|80|Knockdown|80|0|5|81|0.25|0.5||
-|81|Recover from knockdown|81|0|4|0|0.25|0.5||
+|79|Begin scared|79|0|9|35|0.25|0.5||
+|80|Scared|80|0|5|81|0.25|0.5||
+|81|Recover from being scared|81|0|4|0|0.25|0.5||
 |82|Mystic Melody|82|0|9|0|0.25|0.5||
 |83|Look at Mystic Melody Shrine|83|0|4|0|0.0625|0.15|Used when the Mystic Melody has already been activated|
 |84|Look at Mystic Melody Shrine|84|0|4|0|0.0625|0.15|Used when examining the shrine without Mystic Melody|
