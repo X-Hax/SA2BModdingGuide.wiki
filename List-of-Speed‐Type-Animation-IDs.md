@@ -57,10 +57,10 @@
 |46|Spring transition with object|46|0|4|47|0.5|0.1||
 |47|Falling with object|47|0|3|47|0.5|0.3||
 |48|Land with object|48|0|4|35|1|0.04||
-|49|Throw object|49|0|4|0|0.5|0.3||
-|50|Throw object|50|0|4|0|0.5|0.3||
-|51|Throw object in midair|51|0|4|15|0.5|0.3||
-|52|Throw object in midair|52|0|4|15|0.5|0.3||
+|49|Throw object|49|0|4|0|0.5|0.3|Targets nearby objects/enemies|
+|50|Throw object|50|0|4|0|0.5|0.3|No nearby targets|
+|51|Throw object in midair|51|0|4|15|0.5|0.3|Targets nearby objects/enemies|
+|52|Throw object in midair|52|0|4|15|0.5|0.3|No nearby targets|
 |53|Put object down|53|0|7|0|1|0.2||
 |54|Victory pose|54|0|6|54|1|0.5||
 |55|Captured|55|0|3|55|0.125|0.3||
@@ -77,9 +77,9 @@
 |66|Jump spin|66|0|3|66|0.25|1||
 |67|Begin falling from jump|67|0|4|68|0.125|0.4||
 |68|Fall from jump|68|0|3|68|0.125|0.4||
-|69|Begin picking up heavy object|69|0|4|70|0.25|0.1||
-|70|Fail to pick up heavy object|70|0|3|70|1|0.2||
-|71|End picking up heavy object|71|0|9|0|0.125|0.2||
+|69|Begin picking up heavy object|69|0|4|70|0.25|0.1|Only used with the SAMPLE L debug object|
+|70|Fail to pick up heavy object|70|0|3|70|1|0.2|Only used with the SAMPLE L debug object|
+|71|End picking up heavy object|71|0|9|0|0.125|0.2|Only used with the SAMPLE L debug object|
 |72|Whistle|72|0|6|72|0.25|0.2||
 |73|Throw Chao into machine|73|0|4|0|0.25|0.3||
 |74|Launch from dash panel|74|0|3|74|0.25|0.4||
