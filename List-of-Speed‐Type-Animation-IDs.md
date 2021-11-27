@@ -54,7 +54,7 @@
 |43|Grab tree|43|0|4|44|0.5|0.2||
 |44|Hold tree|44|0|3|44|0.5|0.1||
 |45|Spring with object|45|0|3|45|0.5|0.1||
-|46|Spring transition with object|46|0|4|47|0.5|0.1||
+|46|Midair transition with object|46|0|4|47|0.5|0.1||
 |47|Falling with object|47|0|3|47|0.5|0.3||
 |48|Land with object|48|0|4|35|1|0.04||
 |49|Throw object|49|0|4|0|0.5|0.3|Targets nearby objects/enemies|
