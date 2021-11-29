@@ -85,6 +85,6 @@ Files pertaining to the events are stored within the EVENT folder of the game's 
 |E0429|Dark Story Trailer|Video file|
 |E0430|Last Episode Trailer|Video file|
 |E0524|Sonic and Friends go to Space|Video file, Dark version|
-|E0532|Hero Story Intro|Video file|
+|E0532|Hero Story Trailer|Video file|
 |E0602|Gerald's Revenge|Video file|
 |E0609|The ARK is Neutralized|Video file|
