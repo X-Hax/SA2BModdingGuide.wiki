@@ -1,0 +1,50 @@
+# Mini-Event Scenes
+Scenes that are labeled as MEXXXX.PRS in the event files are cutscenes that occur within a game state, such as before certain boss fights like Big Foot and Flying Dog. The contents of these files are not as robust as those of the main cutscenes, often only containing animation and shape motion data for the designated characters. As these scenes rely on the player models, specific parts of their body are omitted and replaced with cutscene-specific variants for the duration of the scene, with the exception of Mech Eggman as he only requires animation data. The contents of these files can be broken down as follows:
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|An indicator of the characters in the scene. Can be 01 (Sonic), 02 (Shadow), 03 (Sonic and Shadow), 10 (Knuckles), 20 (Rouge), 30 (Knuckles and Rouge), 80 (Mech Eggman)|
+|4|Pointer|Camera information|
+|8|Pointer|Sonic's pointer array|
+|C|Pointer|Shadow's pointer array|
+|10|Pointer|Mechless Tails' pointer array|
+|14|Pointer|Mechless Eggman's pointer array|
+|18|Pointer|Knuckles' pointer array|
+|1C|Pointer|Rouge's pointer array|
+|20|Pointer|Mech Tails' pointer array|
+|24|Pointer|Mech Eggman's pointer array|
+
+For Sonic, Shadow, and Knuckles' player models, any models attached to nodes 42 (Left Hand), 47 (Mouth), 49 (Head), and 61 (Right Hand) will be omitted for the duration of the scene. Rouge only omits models attached to nodes 47 and 49.
+
+The order for each character's pointer array always begins with the player model's animations, followed by the model -> animation -> shape motion data sets for each cutscene model. The head's data goes first, followed by the mouth, then the left hand, and finally the right hand.<br />
+
+The DC base pointer for these scenes is 0xCB00000<br />
+The base pointer for these scenes in SA2B is 0x816DFE60
+
+## MEXXXX_0-5 Information
+|Suffix|Language|
+|-|-|
+|0|Japanese|
+|1|English|
+|2|French|
+|3|Spanish|
+|4|German|
+|5|Italian (2012 port only)|
+
+Much like the _1 to _J files for the main event cutscenes, MEXXXX_0 to _5 dictates audio and subtitle information for the mini-event scenes. These files are uncompressed. 
+
+The start of the file contains subtitle timings and their duration. Each data set is 8 bytes in size and is tied to the order in which subtitles are loaded.
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the subtitle is set to appear|
+|4|UINT32|Number of frames in which the subtitle remains onscreen after it has been loaded|
+
+Information starting at 0x100 contains timings for each language. Each chunk is 76 bytes in size. Note that voice clip entries are dependent on the scene, so the "first" entry of ME0001 isn't the same as the one found in ME0007, for example.
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the instruction is set to begin|
+|4|Byte|Screen control. 1 is a normal fade-in, while 2 maintains the screen fade tint until the mini-event is finished.|
+|5|UINT16|Sound effect ID that is to be loaded, if applicable. FF FF is considered a null value. Usually written as ?? FF.|
+|7|Byte|Null (00)|
+|8|UINT16|Number of voice clip that is to be loaded, if applicable, in multiples of 10. Valid entries are written as 00 ??, while FF FF is a null value.|
+|A|Byte|BGM control. Setting this value to 2D (45) will cause the level's music to play at the frame specified.|
