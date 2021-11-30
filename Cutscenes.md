@@ -1,0 +1,134 @@
+# Cutscenes
+Depending on the version of SA2, the data for the event cutscenes can differ. EXXXX.PRS is the main file, while the _0 to _J files contain miscellaneous resources, such as audio timings and lighting/screen fade information. In the Dreamcast version, the models and animation data for a scene are all contained within the main file, while in SA2B, the animation data was split off into an uncompressed file labeled exxxxmotion.bin. With two exceptions in the DC version - those being E0203 and E0210 - the event files can only be interpreted by the game if the main file is compressed.<br />
+<br />
+Currently, the main cutscenes can be previewed using SA2 Event Viewer and their contents can be extracted with the use of splitEvent. Editing the contents and rebuilding with buildEvent is mostly functional, but some changes can cause issues.
+
+# Main File Information
+The base pointer for the DC version is 0xC600000<br />
+The base pointer for SA2B is 0x8125FE60
+|Offset|Type|Description|
+|-|-|-|
+|0|Pointer|Cutscene asset arrays|
+|4|Pointer|Texture list|
+|8|UINT32|Scene count|
+|C|Pointer|Texture sizes|
+|10|Pointer|ARK character reflection control|
+|14|Pointer|Spinning disc slices in ARK control room (Only used in E0200)|
+|18|Pointer|Mech character parts (Usually contains pointers to their upgrades and weapons)|
+|1C|Pointer|Tails' tails|
+|20|Pointer|Upgrade list|
+|24|Pointer|Texture animation information|
+|28||Drop shadow control. A value of 01 allows the character drop shadows to be rendered over updated geometry. (SA2B only)|
+
+## Upgrade List
+The upgrade list is constant throughout the game. To work around a technical limitation with the character models in SA2B, Mech Tails and Mech Eggman were given an upgrade slot each for their windshields, as they would have problems rendering otherwise.
+
+|Number|Description|
+|-|-|
+|1|Sonic's Light Shoes|
+|2|Sonic's Flame Ring|
+|3|Sonic's Bounce Bracelet|
+|4|Sonic's Magic Gloves|
+|5|Shadow's Air Shoes|
+|6|Shadow's Flame Ring|
+|7|Knuckles' Shovel Claw (Left)|
+|8|Knuckles' Shovel Claw (Right)|
+|9|Knuckles' Hammer Glove (Left)|
+|10|Knuckles' Hammer Glove (Right)|
+|11|Knuckles' Sunglasses|
+|12|Knuckles' Air Necklace|
+|13|Rouge's Pick Nails|
+|14|Rouge's Treasure Scope|
+|15|Rouge's Iron Boots|
+|16|Rouge's Heart Plates|
+|17|Mech Tails' cockpit window (SA2B only)|
+|18|Mech Eggman's cockpit window (SA2B only)|
+
+## Mech Parts List
+The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. This is because the mech models in the cutscenes have all upgrades equipped, as opposed to the upgrade pieces being their own separate entities like with the other characters. The Tornado object in E0004 references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.<br />
+<br />
+**Note:** This feature will not work correctly if the mech models are edited and the cutscene file is rebuilt. For now, manual adjustments in the main cutscene file are necessary for it to work properly
+
+|Number|Description|
+|-|-|
+|6|Mech Tails' Booster (Left, Node 51)|
+|7|Mech Tails' Bazooka (Root, Node 11)|
+|8|Mech Tails' Laser Blaster (Root, Node 8)|
+|20|Mech Eggman's Jet Engine (Right, Node 6)|
+|21|Mech Eggman's Large Cannon (Root, Node 22)|
+|22|Mech Eggman's Laser Blaster (Root, Node 24)|
+|23|Mech Eggman's Protection Armor (Node 16)|
+|37|Mech Tails' Booster (Right, Node 40)|
+|51|Mech Eggman's Jet Engine (Left, Node 11)|
+|69|Mech Tails' Vulcan Cannon (Root, Node 3)|
+|70|Mech Tails' Missile Blaster (Root, Node 5)|
+|83|Mech Eggman's Vulcan Cannon (Root, Node 17)|
+|84|Mech Eggman's Missile Blaster (Root, Node 19)|
+
+# EXXXX_0 Information
+Originally, EXXXX_0 files were meant to store subtitle data and audio timings for the Japanese language setting, but in all released versions of SA2, they were repurposed to store graphical effects and features. The following is a list of what can be found in each segment of the file.
+
+## Screen Effects
+Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the screen information takes effect|
+|4|UINT32|Fade control. 1 is a fade, while 2 is a hard cut|
+|8|Char Array [4]|ASCII color (ARGB)|
+
+## Object Lighting Information
+Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the lighting information takes effect|
+|4|UINT32|Fade control. 1 is a hard cut, while 2 is a fade-in from the previous set of instructions|
+|8|Float|Light Direction Vector (X-Component)|
+|C|Float|Light Direction Vector (Y-Component)|
+|10|Float|Light Direction Vector (Z-Component)|
+|14|Float|Red|
+|18|Float|Green|
+|1C|Float|Blue|
+|20|Float|Light intensity|
+|24|Float|Ambient R|
+|28|Float|Ambient G|
+|2C|Float|Ambient B|
+
+## Video Overlay Information
+Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer.
+In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. The 2012 re-release checks for and loads the .sfd equivalents of the video overlays.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the video begins to play|
+|4|Char Array [4]|Video tint settings, in ARGB format|
+|8|Float|Depth value. A higher value means the video overlay will be pushed further away from the screen|
+|C||Overlay control. A value of 01 FF represents a screen overlay, while 02 00 places the video over a mesh in the scene|
+|10|Text|Name of the video file that's to be loaded|
+
+# EXXXX_1-J Information
+
+|Suffix|Language|
+|-|-|
+|1|English|
+|2|French|
+|3|Spanish|
+|4|German|
+|5|Italian (2012 port only)|
+|J|Japanese|
+
+The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the order in which subtitles are loaded in the scene.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the subtitle is set to appear.|
+|4|UINT32|Number of frames in which the subtitle is to remain onscreen.|
+
+Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip numbers are relative to each scene, so the "first" entry in E0000 won't be the same entry as the one loaded in E0102, for example.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the audio clip begins to play|
+|4|UINT32|Number of the voice clip that's to be loaded if applicable, usually in multiples of 10. i.e, FF FF 0A 00 is 10, or the first clip applicable to the scene. FF FF FF FF denotes a null voice clip entry|
+|8|Text|Name of audio track that's to be loaded, if applicable. Placing a hex value of 30 in this spot will stop the current audio track from playing |
