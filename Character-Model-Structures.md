@@ -1,10 +1,10 @@
 Most characters in Sonic Adventure 2 share a similar node structure for their models. Below is a general list of what can be found for each player character's node lists.
 
-1. [Speed/Hunting and Tails](#speedhunting-type-characters-and-tails)
-2. [Eggman](#eggman)
-3. [Mech Eggman](#mech-eggman)
-4. [Mech Tails](#mech-tails)
-5. [Chao Walkers](#chao-walkerdark-chao-walker)
+* [Speed/Hunting and Tails](#speedhunting-type-characters-and-tails)
+* [Eggman](#eggman)
+* [Mech Eggman](#mech-eggman)
+* [Mech Tails](#mech-tails)
+* [Chao Walkers](#chao-walkerdark-chao-walker)
 
 # Speed/Hunting-type Characters and Tails
 |ID|Description|
