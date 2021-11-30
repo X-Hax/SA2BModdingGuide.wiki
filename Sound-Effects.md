@@ -4,7 +4,7 @@ On Dreamcast and GameCube, the sound effects are inside MLT files in the root di
 In the 2012 version, the sound effects are in folders within the `resource\gd_PC\MLT` directory.<br />
 Event sound effects are in the `event\MLT` folder in the 2012 version, and as MLT files in the `event` folder for the Dreamcast/GameCube versions.
 
-The 2012 version uses CSB sound banks to hold sound effects in ADX format. The following list denotes the contents of each CSB file as they're numbered. These numbers correlate to the soundbank IDs found within the MLT files and the names of the MSB files.
+The 2012 version uses CSB sound banks to hold sound effects in ADX format. The following list denotes the contents of each CSB file as they're numbered. These numbers correlate to the soundbank IDs found within the MLT files and the names of the MPB files.
 
 |Filename|Description|
 |-|-|
