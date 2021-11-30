@@ -20,7 +20,7 @@
 **[[Sound Modding Central]]**
 * **[[ADX Music List]]**
 * **[[AFS Voice List]]**
-* **[[CSB Sound Effects List]]**
+* **[[Sound Effects]]**
 
 **[[Texture Modding]]**
 * **[[Texture Tips & Tricks]]**
