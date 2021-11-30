@@ -1,5 +1,9 @@
 # Mini-Event Scenes
-Scenes that are labeled as MEXXXX.PRS in the event files are cutscenes that occur within a game state, such as before certain boss fights like Big Foot and Flying Dog. The contents of these files are not as robust as those of the main cutscenes, often only containing animation and shape motion data for the designated characters. As these scenes rely on the player models, specific parts of their body are omitted and replaced with cutscene-specific variants for the duration of the scene, with the exception of Mech Eggman as he only requires animation data. The contents of these files can be broken down as follows:
+Scenes that are labeled as MEXXXX.PRS in the event files are cutscenes that occur within a game state, such as before certain boss fights like Big Foot and Flying Dog. The contents of these files are not as robust as those of the main cutscenes, often only containing animation and shape motion data for the designated characters. As these scenes rely on the player models, specific parts of their body are omitted and replaced with cutscene-specific variants for the duration of the scene, with the exception of Mech Eggman as he only requires animation data. <br />
+<br />
+Currently, the assets found within the main mini-event files can be extracted with splitMiniEvent. They can be repacked with buildMiniEvent, but at the moment, only model replacements work properly if shape motion functionality is disabled for them. Animation changes **will crash the game**.<br />
+<br />
+The contents of these files can be broken down as follows:
 
 |Offset|Type|Description|
 |-|-|-|
