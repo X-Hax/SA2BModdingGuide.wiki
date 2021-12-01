@@ -20,7 +20,7 @@ All characters pull their actions from the entries in this list, though some of 
 |5|Unknown||
 |6|Jump||
 |7|Spring||
-|8|Spring (Jump)|This one uses Jump's properties|
+|8|Spring|Trajectory cannot be influenced until the path is finished|
 |9|Launched by object|This is used when the player lets go of the vines in Green Forest/White Jungle and the large missile in Metal Harbor|
 |10|Midair|Falling without using a jump and being caught in an updraft are examples of this action's usage|
 |11|Ledge balance||
@@ -42,8 +42,8 @@ All characters pull their actions from the entries in this list, though some of 
 |27|Brake with object||
 |28|Fall with object||
 |29|Jump with object||
-|30|Unknown||
-|31|Unknown||
+|30|Spring with object||
+|31|Spring with object|Trajectory cannot be influenced until the path is finished|
 |32|Pull||
 |33|Throw object in midair||
 |34|Shake tree||
