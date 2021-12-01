@@ -3,7 +3,7 @@
 This table lists all the animations found in the .PRS archives in Sonic Adventure 2\resource\gd_PC.
 Stage animations are found through splitting the game using Project Manager in SA Tools\tools. These are on a separate page so this page does not become clogged with information.
 
-When the game data is split using SA Tools Hub, all of the extracted character animations will be placed in the `(Project Name)\figure\bin` folder path, labeled using their internal IDs within the MTN binaries. As many duplicate references exist within the files, only one file will be produced if there are multiple references to the same animation in a given binary. These references can be edited by opening the .ini file and adjusting the information as necessary.
+When the game data is split using SA Tools Hub, all of the extracted character animations will be placed in the `(Project Name)\figure\bin` folder path, labeled using their internal IDs within the MTN binaries. As many duplicate references exist within the files, only one file will be produced if there are multiple references to the same animation in a given binary. These references can be edited by opening the .ini file found within the given animation binary's folder and adjusting the information as necessary.
 
 # Table of Contents
 1. [Common Animations](#CommonAnimations)
