@@ -27,7 +27,7 @@
 
 **[[Model Modding]]**
 * **[[Character Model Structures]]**
-* **[[Animation List]]**
+* **[[Animation Data Lists]]**
 * **[[Stage Animation List]]**
 
 **[[Level Modding]]**
