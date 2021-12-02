@@ -1,7 +1,7 @@
 # Table of Contents
-1. [Character Model Packs](#character-model-packs)
-2. [Main Character Model IDs](#main-character-model-ids)
-3. [Multiplayer Character Model IDs](#multiplayer-character-model-ids)
+* [Character Model Packs](#character-model-packs)
+* [Main Character Model IDs](#main-character-model-ids)
+* [Multiplayer Character Model IDs](#multiplayer-character-model-ids)
 
 # Character Model Packs
 SA Tools Hub extracts all of these packs and places their contents in the `(Project Name)\figure\bin\` folder path.
@@ -47,16 +47,16 @@ SA Tools Hub extracts all of these packs and places their contents in the `(Proj
 
 # Main Character Model IDs
 The following lists denote each character's model data as it appears within their specified MDL packs. Due to differences in the way drop shadows work between the Dreamcast release and the Battle versions, all characters use the lowest-poly model for drop shadows in Battle, while the Dreamcast version uses modifier volumes that are included within both the character's model packs and the game's code.
-1. [Sonic](#Sonic-Model-IDs)
-2. [Shadow](#Shadow-Model-IDs)
-3. [Knuckles](#Knuckles-Model-IDs)
-4. [Rouge](#Rouge-Model-IDs)
-5. [Tails](#Tails-Model-IDs)
-6. [Eggman](#Eggman-Model-IDs)
-7. [Mech Eggman](#Mech-Eggman-Model-IDs)
-8. [Mech Tails](#Mech-Tails-Model-IDs)
-9. [Super Sonic](#Super-Sonic-Model-IDs)
-10. [Super Shadow](#Super-Shadow-Model-IDs)
+* [Sonic](#Sonic-Model-IDs)
+* [Shadow](#Shadow-Model-IDs)
+* [Knuckles](#Knuckles-Model-IDs)
+* [Rouge](#Rouge-Model-IDs)
+* [Tails](#Tails-Model-IDs)
+* [Eggman](#Eggman-Model-IDs)
+* [Mech Eggman](#Mech-Eggman-Model-IDs)
+* [Mech Tails](#Mech-Tails-Model-IDs)
+* [Super Sonic](#Super-Sonic-Model-IDs)
+* [Super Shadow](#Super-Shadow-Model-IDs)
 
 ## Sonic Model IDs
 |ID|Description|Notes|
@@ -535,15 +535,16 @@ The following lists denote each character's model data as it appears within thei
 |389|Skating Thrust (Right Heel, Narrow)||
 
 # Multiplayer Character Model IDs
-* In the Dreamcast version, all of the multiplayer characters occupy the model slots for their respective main game counterparts (Amy uses Sonic's model structure, for example). The following pertains only to the updated models seen in SA2B unless otherwise specified.
-* Big's model uses Mech Eggman's model numbers, except he lacks all upgrades (barring the permanently-attached Jet Engine parts) and the Boxing Glove is replaced with Froggy
+In the Dreamcast version, all of the multiplayer characters occupy the model slots for their respective main game counterparts (Amy uses Sonic's model structure, for example). The following pertains only to the updated models seen in SA2B unless otherwise specified.
 
-1. [Amy](#Amy-Model-IDs)
-2. [Metal Sonic](#Metal-Sonic-Model-IDs)
-3. [Chao Walker](#Chao-Walker-Model-IDs)
-4. [Dark Chao Walker](#Dark-Chao-Walker-Model-IDs)
-5. [Tikal](#Tikal-Model-IDs)
-6. [Chaos Zero](#Chaos-Zero-Model-IDs)
+Big's model uses Mech Eggman's model numbers, except he lacks all upgrades (barring the permanently-attached Jet Engine parts) and the Boxing Glove is replaced with Froggy
+
+* [Amy](#Amy-Model-IDs)
+* [Metal Sonic](#Metal-Sonic-Model-IDs)
+* [Chao Walker](#Chao-Walker-Model-IDs)
+* [Dark Chao Walker](#Dark-Chao-Walker-Model-IDs)
+* [Tikal](#Tikal-Model-IDs)
+* [Chaos Zero](#Chaos-Zero-Model-IDs)
 ## Amy Model IDs
 |ID|Description|Notes|
 |-|-|-|
