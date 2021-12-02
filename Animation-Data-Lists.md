@@ -6,11 +6,14 @@ Stage animations are found through splitting the game using Project Manager in S
 When the game data is split using SA Tools Hub, all of the extracted character animations will be placed in the `(Project Name)\figure\bin` folder path, labeled using their internal IDs within the MTN binaries. As many duplicate references exist within the files, only one file will be produced if there are multiple references to the same animation in a given binary. These references can be edited by opening the .ini file found within the given animation binary's folder and adjusting the information as necessary.
 
 # Table of Contents
-1. [Common Animations](#CommonAnimations)
-2. [Sonic Animations](#SonictheHedehog)
+* [Common Animations](#common-animations)
+* [Main Character Animations](#main-character-animations)
+* [Multiplayer Character Animations](#multiplayer-character-animations)
 
-## Common Animations <a name="introduction"></a>
+# Common Animations <a name="introduction"></a>
 Common animations are used universally for every character, apart from Eggman. Not all animations are used for all characters. Some animations are in other character PRS archives for their respective character.
+
+These animations are stored in the `(Project Name)\figure\bin\plcommtn` folder path.
 
 |ID|Description|Notes|
 |-|-|-|
@@ -101,8 +104,22 @@ Common animations are used universally for every character, apart from Eggman. N
 |84|Looking at Mystic Melody shrine|Copy of 83, used when examining the shrine without Mystic Melody|
 |85|Sonic losing pose||
 
+# Main Character Animations
+* [Sonic](#sonic-the-hedgehog)
+* [Shadow](#shadow-the-hedgehog)
+* [Knuckles](#knuckles-the-echidna)
+* [Rouge](#rouge-the-bat)
+* [Mech Eggman](#mech-eggman)
+* [Mech Tails](#mech-tails)
+* [Tails](#tails)
+* [Eggman](#dr-eggman)
+* [Super Sonic](#super-sonic)
+* [Super Shadow](#super-shadow)
+
 ## Sonic the Hedgehog <a name="introduction"></a>
 Contains idles, lightdash, somersault, homing attacks, rails and trick animations.
+
+These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder path.
 
 | ID          | Description                                       
 |--------------|------------------------------------------------------
@@ -140,3 +157,72 @@ Contains idles, lightdash, somersault, homing attacks, rails and trick animation
 | 118     |2P Special Attack
 | 119     |2P Intro 2
 | 120     |2P Intro 1
+
+## Shadow the Hedgehog
+
+These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder path.
+
+## Knuckles the Echidna
+
+These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder path.
+
+## Rouge the Bat
+
+These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder path.
+
+## Mech Eggman
+
+These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder path.
+
+## Mech Tails
+
+These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder path.
+
+## Miles "Tails" Prower
+
+These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder path.
+
+## Dr. Eggman
+
+These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder path.
+
+## Super Sonic
+
+These animations are stored in the `(Project Name)\figure\bin\ssonicmtn` folder path.
+
+## Super Shadow
+
+These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder path.
+
+# Multiplayer Character Animations
+
+* [Amy](#amy-rose)
+* [Metal Sonic](#metal-sonic)
+* [Tikal](#tikal-the-echidna)
+* [Chaos](#chaos-zero)
+* [Chao Walker](#chao-walker)
+* [Dark Chao Walker](#dark-chao-walker)
+
+## Amy Rose
+
+These animations are stored in the `(Project Name)\figure\bin\amymtn` folder path.
+
+## Metal Sonic
+
+These animations are stored in the `(Project Name)\figure\bin\metalsonicmtn` folder path.
+
+## Tikal the Echidna
+
+These animations are stored in the `(Project Name)\figure\bin\ticalmtn` folder path.
+
+## Chaos Zero
+
+These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder path.
+
+## Chao Walker
+
+These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder path.
+
+## Dark Chao Walker
+
+These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder path.
