@@ -121,78 +121,357 @@ Contains idles, lightdash, somersault, homing attacks, rails and trick animation
 
 These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder path.
 
-| ID          | Description                                       
-|--------------|------------------------------------------------------
-| 87      |Lightdash            
-| 88      |Idle 1
-| 89      |Idle 2
-| 90      |Somersault start
-| 91      |Somersault start
-| 92      |Somersault uncurl
-| 93      |Somersault slide
-| 94      |Somersault cancel
-| 95      |Somersault jump back (no stick input and press jump when somersaulting)
-| 96      |Somersault start
-| 97      |Somersault to forward flip
-| 98      |Somersault punch begin
-| 99      |Somersault punch
-| 100     |Homing lunge (unused?)
-| 101     |Homing Attack Trick 1
-| 102     |Homing Attack Trick 2
-| 103     |Homing Attack Trick 3 (used for the somersault jump with stick input too)
-| 104     |Grinding R (standing and leaning left)
-| 105     |Grinding R (standing and leaning right)
-| 106     |Grinding R (crouching and leaning left)
-| 107     |Grinding R (crouching and leaning right)
-| 108     |Grinding L (lean left)
-| 109     |Grinding L (lean right)
-| 110     |Grinding L (crouching, lean left)
-| 111     |Grinding L (crouching, lean right)
-| 112     |Losing balance Grind R (lean left)
-| 113     |Losing balance Grind R (lean right)
-| 114     |Grind trick (Awesome!))
-| 115     |Grind trick (Cool!)
-| 116     |Grind trick (Nice!)
-| 117     |Ramp trick
-| 118     |2P Special Attack
-| 119     |2P Intro 2
-| 120     |2P Intro 1
+|ID|Description|Notes
+|-|-|-|
+|87|Lightdash||
+|88|Idle 1||
+|89|Idle 2||
+|90|Somersault start||
+|91|Somersault start|Copy of 90|
+|92|Somersault uncurl||
+|93|Somersault slide||
+|94|Somersault end||
+|95|Somersault cancel||
+|96|Somersault start|Copy of 90, used for running somersault|
+|97|Somersault to forward flip||
+|98|Somersault punch begin||
+|99|Somersault punch||
+|100|Jump dash|Unused, the jump spin animation is used instead|
+|101|Homing Attack Trick 1||
+|102|Homing Attack Trick 2||
+|103|Homing Attack Trick 3|Used for the somersault jump with stick input too|
+|104|Grinding R (standing and leaning left)||
+|105|Grinding R (standing and leaning right)||
+|106|Grinding R (crouching and leaning left)||
+|107|Grinding R (crouching and leaning right)||
+|108|Grinding L (lean left)||
+|109|Grinding L (lean right)||
+|110|Grinding L (crouching, lean left)||
+|111|Grinding L (crouching, lean right)||
+|112|Losing balance Grind R (lean left)||
+|113|Losing balance Grind R (lean right)||
+|114|Grind trick (Awesome!)||
+|115|Grind trick (Cool!)||
+|116|Grind trick (Nice!)||
+|117|Ramp trick||
+|118|2P Special Attack||
+|119|2P Intro 2||
+|120|2P Intro 1||
 
 ## Shadow the Hedgehog
 
-These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
+|87|=|Light Dash||
+|91|=|Start Somersault||
+|92|=|Somersault uncurl||
+|93|=|Somersault slide||
+|94|=|Somersault end||
+|95|=|Somersault cancel||
+|96|=|Start Somersault|Copy of 91, used for running somersault|
+|97|=|Somersault to forward flip||
+|98|=|Begin Somersault punch||
+|99|=|Somersault punch||
+|100|=|Jump dash|Unused, the jump spin animation is used instead|
+|101|=|Homing Attack Trick 1||
+|102|=|Homing Attack Trick 2||
+|103|=|Homing Attack Trick 3|Also used when jumping out of a somersault|
+|104|=|Grinding R (standing, lean left)||
+|105|=|Grinding R (standing, lean right)||
+|106|=|Grinding R (crouching, lean left)||
+|107|=|Grinding R (crouching, lean right)||
+|108|=|Grinding L (lean left)||
+|109|=|Grinding L (lean right)||
+|110|=|Grinding L (crouching, lean left)||
+|111|=|Grinding L (crouching, lean right)||
+|112|=|Losing balance (lean left)||
+|113|=|Losing balance (lean right)||
+|114|=|Grind trick (Awesome!)||
+|115|=|Grind trick (Cool!)||
+|116|=|Grind trick (Nice!)||
+|117|246|Ramp trick|Altered in SA2B|
+|151|169|Standing||
+|152|170|Alternate standing||
+|153|171|Speed-Walking||
+|154|172|Skating 1||
+|155|173|Skating 2||
+|156|174|Skating 3||
+|157|175|Turning around||
+|158|176|Idle 1||
+|159|177|Idle 2||
+|160|178|Spinning|Copy of 91|
+|161|179|Landing on ground (high altitude)||
+|162|180|Victory pose||
+|163|181|Losing pose||
+|164|182|2P Special Attack||
+|165|183|2P Intro 2||
+|166|184|2P Intro 1||
 
 ## Knuckles the Echidna
 
-These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|87|Idle 1||
+|88|Idle 2||
+|89|Climbing||
+|90|Begin digging||
+|91|Digging||
+|92|Jump out of digging||
+|93|Begin falling from digging jump||
+|94|Failed digging||
+|95|Begin digging into wall|Copy of 90|
+|96|Digging into wall|Copy of 91|
+|97|Begin digging out of wall||
+|98|Digging out of wall||
+|99|Failed wall digging|Copy of 94|
+|100|Climbing|Copy of 89|
+|101|Climbing left||
+|102|Climbing right||
+|103|Holding onto wall||
+|104|Climb up ledge||
+|105|Gliding||
+|106|Grab onto wall||
+|107|Cancel gliding||
+|108|Cancel gliding|Copy of 107|
+|109|First punch||
+|110|Second punch||
+|111|Third punch (Uppercut)||
+|112|First punch (running)||
+|113|Second punch (running)||
+|114|Drill attack (running punch combo)||
+|115|Drill Claw||
+|116|Landing from Drill Dive||
+|117|Paddling in water|DC Only|
+|118|Begin diving in water|DC Only|
+|119|Diving in water|DC Only|
+|120|Begin surfacing in water|DC Only|
+|121|Surfacing in water|DC Only|
+|122|Floating in water|DC Only|
+|123|Knocked over from Level 1 special attack||
+|124|Recovery from knockdown||
+|125|Walking||
+|126|Sprinting||
+|127|Spiral Uppercut||
+|128|Standing||
+|129|Victory pose||
+|130|Losing pose||
+|131|Land on ground (low altitude)||
+|132|Land on ground (high altitude)||
+|133|Whistle||
+|134|2P Special Attack||
+|135|Put on Sunglasses||
+|136|2P Intro 2||
+|137|2P Intro 1||
+|138|Hammer Punch||
+|139|Walking with object||
+|140|Throwing object in midair||
 
 ## Rouge the Bat
 
-These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|141|Idle 1||
+|142|Idle 2||
+|143|Idle 1|Copy of 141|
+|144|First kick||
+|145|Second kick||
+|146|Third kick (bicycle kick)||
+|147|First kick (running)||
+|148|Second kick (running)||
+|149|Helicopter Kick (running kick combo)||
+|150|Walking||
+|151|Speed-walking||
+|152|Jogging||
+|153|Running||
+|154|Running|Copy of 153|
+|155|Gliding||
+|156|Grab onto wall||
+|157|Cancel gliding||
+|158|Cancel gliding|Copy of 157|
+|159|Climbing||
+|160|Climbing left||
+|161|Climbing right||
+|162|Holding onto wall||
+|163|Drill Dive||
+|164|Begin digging||
+|165|Digging||
+|166|Begin digging into wall|Copy of 164|
+|167|Digging into wall|Copy of 165|
+|168|Standing||
+|169|Pick up object||
+|170|Pick up object|Copy of 169|
+|171|Hold object||
+|172|Begin failing to pick up heavy object|Only used for the test object SAMPLE L|
+|173|Land on ground (high altitude)||
+|174|Victory pose||
+|175|Losing pose||
+|176|2P Special Attack||
+|177|Put on Treasure Scope||
+|178|Hip Drop||
+|179|2P Intro 2||
+|180|2P Intro 1||
+|181|Screw Kick||
+|182|Paddling in water|DC Only|
+|183|Begin diving in water|DC Only|
+|184|Diving in water|DC Only|
+|185|Begin surfacing in water|DC Only|
+|186|Surfacing in water|DC Only|
+|187|Floating in water|DC Only|
+|188|Whistle||
+|189|Jump out of digging||
+|190|Begin falling from digging jump||
+|191|Failed digging||
+|192|Begin digging out of wall||
+|193|Digging out of wall||
+|194|Failed wall digging|Copy of 191|
+|195|Climb up ledge||
+|196|Knocked over||
+|197|Recovery from knockdown||
+|198|Holding onto pulley||
+|199|Walking with object||
+|200|Running with object||
+|201|Shaking object||
+|202|Jump with object||
+|203|Begin falling with object||
+|204|Falling with object||
+|205|Wing movements while gliding|Wing animation, uses shape motions|
+|206|Wings (No motion)|Wing animation, uses shape motions|
+|207|Wing movements while falling|Wing animation, uses shape motions|
+|208|Wing|Wing animation, uses shape motions|
+|209|Wing|Copy of 208|
+|210|Wing|Copy of 208|
 
 ## Mech Eggman
 
-These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|87|Idle 1||
+|88|Idle 2||
+|89|Standing||
+|90|Standing|Copy of 89, used for standing on slopes as well|
+|91|Walking||
+|92|Speed-walking||
+|93|Jogging||
+|94|Spring||
+|95|Spring transition||
+|96|Standing|Copy of 89, used for falling|
+|97|Land on ground (low altitude)||
+|98|Land on ground (high altitude)||
+|99|Brake||
+|100|Taking damage||
+|101|Standing|Copy of 89|
+|102|Carried by updraft||
+|103|Standing|Copy of 89, used for melee attack knockback|
+|104|Standing|Copy of 89, used for recovering from melee attack knockback|
+|105|Turning around||
+|106|Skidding on upward slope||
+|107|Skidding on downward slope||
+|108|Victory pose||
+|109|Standing|Copy of 89, supposed to be used for being captured, which is impossible|
+|110|Standing|Copy of 89, used for breathing air bubbles|
+|111|Standing|Copy of 89, used for the start of the drowning sequence|
+|112|Standing|Copy of 89, used for dying in midair|
+|113|Death animation||
+|114|Ledge Balance|Unused under normal circumstances|
+|115|Jump||
+|116|Falling from jump||
+|117|Land from jump|Copy of 97|
+|118|Standing|Copy of 89|
+|119|Whistle||
+|120|Launch from dash panel||
+|121|Running jump||
+|122|Standing|Copy of 89|
+|123|Hanging onto pulley||
+|124|Looking at Mystic Melody shrine|Used when examining the shrine without Mystic Melody|
+|125|Looking at Mystic Melody shrine|Copy of 124, used when the Mystic Melody has already been activated|
+|126|Mystic Melody||
+|127|Hovering||
+|128|Activate Boxing Glove (Mech)||
+|129|Boxing Glove punch||
+|130|Open front hatch (Power Laser Cannon)||
+|131|Activate Boxing Glove (Mech)|Copy of 128|
+|132|Activate Boxing Glove (Mech)|Copy of 128|
+|133|Firing Power Laser||
+|134|Losing animation||
+|135|2P Special Attack||
+|136|2P Intro 2||
+|137|2P Intro 1||
 
 ## Mech Tails
 
-These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|139|Idle 1||
+|140|Idle 2||
+|141|Standing||
+|142|Standing|Copy of 141, used for standing on slopes as well|
+|143|Walking||
+|144|Speed-walking||
+|145|Jogging||
+|146|Spring||
+|147|Spring transition||
+|148|Falling||
+|149|Land on ground (low altitude)||
+|150|Land on ground (high altitude)||
+|151|Brake||
+|152|Taking damage||
+|153|Standing|Copy of 141|
+|154|Carried by updraft||
+|155|Standing|Copy of 141, used for melee attack knockback|
+|156|Standing|Copy of 141, used for recovering from melee attack|
+|157|Turning around||
+|158|Skidding on upward slope||
+|159|Skidding on downward slope||
+|160|Victory pose||
+|161|Standing|Copy of 141, supposed to be used for being captured, which is impossible|
+|162|Standing|Copy of 141, used for breathing air bubbles|
+|163|Standing|Copy of 141, used for the start of the drowning sequence|
+|164|Standing|Copy of 141, used for dying in midair|
+|165|Death animation||
+|166|Ledge Balance|Copy of 141, unused under normal circumstances|
+|167|Jump||
+|168|Falling from jump||
+|169|Land from jump|Copy of 149|
+|170|Standing|Copy of 141|
+|171|Whistle||
+|172|Launch from dash panel||
+|173|Running jump||
+|174|Standing|Copy of 141|
+|175|Hanging onto pulley||
+|176|Looking at Mystic Melody shrine|Used when examining the shrine without Mystic Melody|
+|177|Looking at Mystic Melody shrine|Copy of 176, used when the Mystic Melody has already been activated|
+|178|Mystic Melody||
+|179|Hovering||
+|180|Activate Propeller Punch (Mech)||
+|181|Propeller Punch||
+|182|Activate Propeller Punch (Mech)|Copy of 180|
+|183|Activate Propeller Punch (Mech)|Copy of 180|
+|184|Firing Power Laser||
+|185|Losing animation||
+|186|2P Special Attack||
+|187|2P Intro 2||
+|188|2P Intro 1|
 
 ## Miles "Tails" Prower
 
-These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Dr. Eggman
 
-These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Super Sonic
 
-These animations are stored in the `(Project Name)\figure\bin\ssonicmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\ssonicmtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Super Shadow
 
-These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder path when the contents are extracted with SA Tools Hub.
 
 # Multiplayer Character Animations
 
@@ -205,24 +484,24 @@ These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder
 
 ## Amy Rose
 
-These animations are stored in the `(Project Name)\figure\bin\amymtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\amymtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Metal Sonic
 
-These animations are stored in the `(Project Name)\figure\bin\metalsonicmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\metalsonicmtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Tikal the Echidna
 
-These animations are stored in the `(Project Name)\figure\bin\ticalmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\ticalmtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Chaos Zero
 
-These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Chao Walker
 
-These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder path when the contents are extracted with SA Tools Hub.
 
 ## Dark Chao Walker
 
-These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder path.
+These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder path when the contents are extracted with SA Tools Hub.
