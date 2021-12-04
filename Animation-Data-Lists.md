@@ -160,6 +160,8 @@ These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder p
 
 ## Shadow the Hedgehog
 
+Shadow's animation list was extended in SA2B to accommodate the use of exclusive animations for board tricks for all speed-type characters.
+
 These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder path when the contents are extracted with SA Tools Hub.
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
@@ -230,7 +232,7 @@ These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder p
 |101|Climbing left||
 |102|Climbing right||
 |103|Holding onto wall||
-|104|Climb up ledge||
+|104|Climb up wall ledge||
 |105|Gliding||
 |106|Grab onto wall||
 |107|Cancel gliding||
@@ -327,8 +329,8 @@ These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder p
 |192|Begin digging out of wall||
 |193|Digging out of wall||
 |194|Failed wall digging|Copy of 191|
-|195|Climb up ledge||
-|196|Knocked over||
+|195|Climb up wall ledge||
+|196|Knocked over from Level 1 special attack||
 |197|Recovery from knockdown||
 |198|Holding onto pulley||
 |199|Walking with object||
