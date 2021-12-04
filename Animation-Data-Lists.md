@@ -111,7 +111,7 @@ These animations are stored in the `(Project Name)\figure\bin\plcommtn` folder p
 * [Rouge](#rouge-the-bat)
 * [Mech Eggman](#mech-eggman)
 * [Mech Tails](#mech-tails)
-* [Tails](#tails)
+* [Tails](#miles-tails-prower)
 * [Eggman](#dr-eggman)
 * [Super Sonic](#super-sonic)
 * [Super Shadow](#super-shadow)
@@ -352,7 +352,7 @@ These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder p
 |87|Idle 1||
 |88|Idle 2||
 |89|Standing||
-|90|Standing|Copy of 89, used for standing on slopes as well|
+|90|Standing|Copy of 89, used by default and for standing on slopes as well|
 |91|Walking||
 |92|Speed-walking||
 |93|Jogging||
@@ -390,11 +390,11 @@ These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder p
 |125|Looking at Mystic Melody shrine|Copy of 124, used when the Mystic Melody has already been activated|
 |126|Mystic Melody||
 |127|Hovering||
-|128|Activate Boxing Glove (Mech)||
-|129|Boxing Glove punch||
-|130|Open front hatch (Power Laser Cannon)||
-|131|Activate Boxing Glove (Mech)|Copy of 128|
-|132|Activate Boxing Glove (Mech)|Copy of 128|
+|128|Activate Boxing Glove||
+|129|Boxing Glove punch|Boxing Glove mechanism animation|
+|130|Open front hatch|Power Laser Cannon animation, used when Power Laser is ready to be activated|
+|131|Activate Boxing Glove|Copy of 128|
+|132|Activate Boxing Glove|Copy of 128|
 |133|Firing Power Laser||
 |134|Losing animation||
 |135|2P Special Attack||
@@ -409,7 +409,7 @@ These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder p
 |139|Idle 1||
 |140|Idle 2||
 |141|Standing||
-|142|Standing|Copy of 141, used for standing on slopes as well|
+|142|Standing|Copy of 141, used by default and for standing on slopes as well|
 |143|Walking||
 |144|Speed-walking||
 |145|Jogging||
@@ -447,10 +447,10 @@ These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder p
 |177|Looking at Mystic Melody shrine|Copy of 176, used when the Mystic Melody has already been activated|
 |178|Mystic Melody||
 |179|Hovering||
-|180|Activate Propeller Punch (Mech)||
-|181|Propeller Punch||
-|182|Activate Propeller Punch (Mech)|Copy of 180|
-|183|Activate Propeller Punch (Mech)|Copy of 180|
+|180|Activate Propeller Punch||
+|181|Propeller Punch|Propeller Punch mechanism animation|
+|182|Activate Propeller Punch|Copy of 180|
+|183|Activate Propeller Punch|Copy of 180|
 |184|Firing Power Laser||
 |185|Losing animation||
 |186|2P Special Attack||
@@ -460,20 +460,183 @@ These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder p
 ## Miles "Tails" Prower
 
 These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|87|Idle 1||
+|88|Idle 2||
+|89|Standing||
+|90|Flying||
+|91|Descending from flight|Used for beginning of descent|
+|92|Descending from flight|Copy of 91|
+|93|Land on ground from flight||
+|94|Tail swipe attack||
+|95|Standing|Copy of 89, used by default|
+|96|Walking||
+|97|Hovering|Used for the running and sprinting animations|
+|98|Standing|Copy of 89, used for victory pose|
+|99|Pick up object||
+|100|Hold object||
+|101|Begin picking up heavy object|Only used for the test object SAMPLE L|
+|102|Begin picking up heavy object|Copy of 101|
+|103|Shaking object||
+|104|Petting||
+|105|Jump||
+|106|High jump||
+|107|Begin falling from jump||
+|108|Falling from jump||
+|109|Grab onto ledge||
+|110|Climb up ledge||
+|111|Climb up ledge|Copy of 110|
+|112|Land with object||
+|113|Speed-walking||
+|114|Jogging||
+|115|Landing on ground (low altitude)||
+|116|Walking with object|SA2B Only|
+|117|Walking with object|Used for running with object, SA2B Only|
 
 ## Dr. Eggman
 
 These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|87|Idle 1||
+|88|Idle 2||
+|89|Standing||
+|90|Standing|Copy of 89, used for standing on slopes as well|
+|91|Walking||
+|92|Speed-walking||
+|93|Speed-walking|Copy of 92|
+|94|Running||
+|95|Running|Copy of 92|
+|96|Standing|Copy of 89, used for victory pose|
+|97|Pick up object||
+|98|Hold object||
+|99|Begin failing to pick up heavy object|Only used for the test object SAMPLE L|
+|100|Failing to pick up heavy object|Only used for the test object SAMPLE L|
+|101|End failing to pick up heavy object|Only used for the test object SAMPLE L|
+|102|Shake object||
+|103|Petting||
+|104|Jump||
+|105|High jump||
+|106|Begin falling from jump||
+|107|Falling from jump||
+|108|Standing|Copy of 89, used for springing|
+|109|Begin falling|Copy of 106, used for springing transition|
+|110|Falling||
+|111|Land on ground (low altitude)||
+|112|Land on ground (high altitude)||
+|113|Brake||
+|114|Begin pushing||
+|115|Pushing||
+|116|Taking damage||
+|117|Standing|Copy of 89, used for recovery from damage|
+|118|Standing|Copy of 89, used for being caught in updraft|
+|119|Bump into wall||
+|120|Standing|Copy of 89, used for recovery from wall bump|
+|121|Turning around||
+|122|Standing|Copy of 89, used for skidding on upward slope|
+|123|Standing|Copy of 89, used for skidding on downward slope|
+|124|Running with object||
+|125|Braking with object||
+|126|Turning around with object||
+|127|Standing on downward slope with object||
+|128|Standing on upward slope with object||
+|129|Walking with object||
+|130|Pulling||
+|131|Shake tree||
+|132|Grab onto tree||
+|133|Holding tree||
+|134|Springing with object||
+|135|Begin falling from springing with object||
+|136|Begin falling with object||
+|137|Falling with object||
+|138|Throw object|Used for targeting other objects|
+|139|Throw object|Copy of 138, non-targeting|
+|140|Throw object in midair|Used for targeting other objects|
+|141|Throw object in midair|Copy of 141, non-targeting|
+|142|Put down object|Copy of 97|
+|143|Standing|Copy of 89, used for being captured|
+|144|Standing|Copy of 89, used for breathing air bubbles|
+|145|Standing|Copy of 89, used for the start of the drowning sequence|
+|146|Standing|Copy of 89, used for drowning|
+|147|Death animation||
+|148|Standing|Copy of 89|
+|149|Standing|Copy of 89, used for ledge balancing|
+|150|Grab onto ledge|Unused under normal circumstances|
+|151|Climb up ledge|Unused under normal circumstances|
+|152|Climb up ledge|Copy of 151|
+|153|Whistle||
+|154|Throw Chao into machine||
+|155|Standing|Copy of 89, used for dash panel launch|
+|156|Standing|Copy of 89, used for holding onto pulley, which is impossible|
+|157|Standing|Copy of 89, used for grabbing rockets|
+|158|Standing|Copy of 89, used for holding rockets|
+|159|Standing|Copy of 89|
+|160|Standing|Copy of 89, used for being scared|
+|161|Standing|Copy of 89, used for recovery from being scared|
+|162|Swipe attack||
+|163|Kick||
 
 ## Super Sonic
 
 These animations are stored in the `(Project Name)\figure\bin\ssonicmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|87|Float in place||
+|88|Flying||
+|89|Homing dash||
+|90|Begin ascent||
+|91|Ascending||
+|92|Begin descending||
+|93|Descending||
+|94|Begin forward dash||
+|95|Forward dash||
+|96|Begin downward dash||
+|97|Downward dash||
+|98|Hit||
+|99|Recovery from hit||
+|100|Intro 2||
+|101|Victory pose||
+|102|Victory pose|Used when Super Shadow is controlled by the player|
+|103|Death animation||
+|104|Float in place|Copy of 87|
+|105|Float in place|Copy of 87|
+|106|Camera positioning (Intro 2)|Camera animation|
+|107|Intro 1||
+|108|Camera positioning (Intro 1)|Camera animation|
+|109|Idle|Used after dealing damage to FinalHazard|
 
 ## Super Shadow
 
 These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder path when the contents are extracted with SA Tools Hub.
+|ID|Description|Notes|
+|-|-|-|
+|87|Float in place||
+|88|Flying||
+|89|Homing dash||
+|90|Begin ascent||
+|91|Ascending||
+|92|Begin descending||
+|93|Descending||
+|94|Begin forward dash||
+|95|Forward dash||
+|96|Begin downward dash||
+|97|Downward dash||
+|98|Hit||
+|99|Recovery from hit||
+|103|Death animation||
+|104|Float in place|Copy of 87|
+|105|Float in place|Copy of 87|
+|110|Intro 2||
+|111|Camera positioning (Intro 2)|Camera animation|
+|112|Victory pose||
+|113|Victory pose|Used when Super Sonic is controlled by the player|
+|114|Intro 1||
+|115|Camera positioning (Intro 1)|Camera animation|
+|116|Idle|Used after dealing damage to FinalHazard|
 
 # Multiplayer Character Animations
+In the Dreamcast version of Sonic Adventure 2, the unlockable multiplayer characters generally use the same animation IDs as their main game counterparts. SA2B changes this so that the characters can function properly when playing against their counterparts, as ID conflicts would result in Player 1's character animations being applied for both characters that share the same animation IDs.
 
 * [Amy](#amy-rose)
 * [Metal Sonic](#metal-sonic)
@@ -485,23 +648,35 @@ These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder
 ## Amy Rose
 
 These animations are stored in the `(Project Name)\figure\bin\amymtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
 
 ## Metal Sonic
 
 These animations are stored in the `(Project Name)\figure\bin\metalsonicmtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
 
 ## Tikal the Echidna
 
 These animations are stored in the `(Project Name)\figure\bin\ticalmtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
 
 ## Chaos Zero
 
 These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
 
 ## Chao Walker
 
 These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
 
 ## Dark Chao Walker
 
 These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder path when the contents are extracted with SA Tools Hub.
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
