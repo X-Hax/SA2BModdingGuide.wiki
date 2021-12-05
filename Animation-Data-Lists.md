@@ -9,6 +9,7 @@ When the game data is split using SA Tools Hub, all of the extracted character a
 * [Common Animations](#common-animations)
 * [Main Character Animations](#main-character-animations)
 * [Multiplayer Character Animations](#multiplayer-character-animations)
+* [Special Animations](#special-animations)
 
 # Common Animations
 Common animations are used universally for every character, apart from Eggman. Not all animations are used for all characters. Some animations are in other character PRS archives for their respective character.
@@ -1117,6 +1118,136 @@ These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder p
 |199|Walking||
 |200|Speed-walking||
 |201|Jogging||
+
+</p>
+</details>
+
+# Special Animations
+
+The animations under this category aren't found within any character's animation binary files, but are instead stored in either the main stage files that require them (Sonic Adventure 2 DC in the STGXX.PRS files and the GameCube version of Sonic Adventure 2 Battle in the stgxxD.rel files) or in the EXE/Data_DLL information from SA2 PC.
+
+When the game's contents are extracted by SA Tools Hub, these animations will be placed in the `(Project Name)\(Stage Folder)\Character Animations` folder path, labeled with the internal IDs given to them in the stage/DLL binaries.
+
+* [Sonic/Shadow/Amy/Metal Sonic](#speed-type)
+* [Knuckles/Rouge/Tikal/Chaos](#hunting-type)
+* [Mech Tails/Mech Eggman/Chao Walker/Dark Chao Walker](#mech-type)
+
+## Speed-Type
+
+<details><summary>Click here for Speed-Type Special Animations</summary>
+<p>
+
+|DC ID|SA2B ID|Description|Notes|
+|-|-|-|-|
+|86|=|Looking at acquired Level-Up Item|Used in all stages except for Cannon's Core, Green Hill, 2P levels, and boss encounters|
+|121|=|Lean left on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|122|=|Lean right on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|123|=|Lean left on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|124|=|Lean right on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|125|=|Brake left on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|126|=|Brake right on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|127|=|Jump with board|Used in City Escape, Downtown Race, and Metal Harbor|
+|128|=|In midair with board|Used in City Escape, Downtown Race, and Metal Harbor|
+|129|=|Falling with board|Used in City Escape, Downtown Race, and Metal Harbor|
+|130|=|Falling with board after trick|Used in City Escape, Downtown Race, and Metal Harbor|
+|131|=|Knocked over on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|132|=|Knocked over on board|Used in City Escape, Downtown Race, and Metal Harbor|
+|N/A|133|Shadow board trick (Nice!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|134|Shadow board trick (Cool!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|135|Shadow board trick (Awesome!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|136|Metal Sonic board trick (Nice!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|137|Metal Sonic board trick (Cool!)|SA2B Only, used in City Escape and Downtown Race||
+|N/A|138|Metal Sonic board trick (Awesome!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|139|Amy board trick (Nice!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|140|Amy board trick (Cool!)|SA2B Only, used in City Escape and Downtown Race|
+|N/A|141|Amy board trick (Awesome!)|SA2B Only, used in City Escape and Downtown Race|
+|133|142|Sonic board trick (Awesome!)|Used in City Escape and Downtown Race|
+|134|143|Sonic board trick (Cool!)|Used in City Escape and Downtown Race|
+|135|144|Sonic board trick (Nice!)|Used in City Escape and Downtown Race|
+|136|145|Lean left|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|137|146|Lean right|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|138|147|Lean left|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|139|148|Lean right|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|140|149|Braking left|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|141|150|Braking right|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|142|151|Jump|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|143|152|Midair|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|144|153|Falling|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|145|154|Falling after trick|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|146|155|Knocked over|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|147|156|Knocked over|Board animation, used in City Escape, Downtown Race, and Metal Harbor|
+|N/A|157|Shadow board trick (Nice!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|158|Shadow board trick (Cool!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|159|Shadow board trick (Awesome!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|160|Metal Sonic board trick (Nice!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|161|Metal Sonic board trick (Cool!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|162|Metal Sonic board trick (Awesome!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|163|Amy board trick (Nice!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|164|Amy board trick (Cool!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|N/A|165|Amy board trick (Awesome!)|Board animation, SA2B Only, used in City Escape and Downtown Race|
+|148|166|Sonic board trick (Awesome!)|Board animation, used in City Escape and Downtown Race|
+|149|167|Sonic board trick (Cool!)|Board animation, used in City Escape and Downtown Race|
+|150|168|Sonic board trick (Nice!)|Board animation, used in City Escape and Downtown Race|
+|167|185|Grabbing onto swinging vine|Used in Green Forest and White Jungle|
+|168|186|Holding onto swinging vine|Used in Green Forest and White Jungle|
+|169|187|Falling with/pulled up by bungee vine|Used in Green Forest|
+|170|188|Diving with bungee vine|Used in Green Forest|
+|171|189|Swing before falling with bungee vine|Used in Green Forest|
+|172|190|Hanging onto Metal Harbor missile|Used in Metal Harbor|
+|173|191|Spinning in midair|Unused|
+|174|192|Swing on horizontal bar (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
+|175|193|Swing on horizontal bar (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
+|176|194|Horizontal bar trick (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
+|177|195|Horizontal bar trick (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
+|178|196|Horizontal bar trick (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
+|179|197|Horizontal bar trick (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
+|180|198|Horizontal bar trick (uncurl and pose)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
+|181|199|Sinking in quicksand|Used in Egg Golem (Sonic)|
+|182|200|Hanging and sliding on ceiling rail|Used in Crazy Gadget and Cannon's Core (Sonic)|
+|183|201|Pushing down lever|Used in Crazy Gadget|
+|184|202|Sliding on water current|Used in Cannon's Core (Sonic) and Biolizard|
+
+</p>
+</details>
+
+## Hunting-Type
+
+<details><summary>Click here for Hunting-Type Special Animations</summary>
+<p>
+
+|ID|Description|Notes|
+|-|-|-|
+|86|Looking at acquired Level-Up Item|Used in all stages except for Cannon's Core, 2P levels, and boss encounters|
+|117|Paddling in water (Knuckles)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|118|Begin diving in water (Knuckles)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|119|Diving in water (Knuckles)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|120|Begin surfacing in water (Knuckles)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|121|Surfacing in water (Knuckles)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|122|Floating in water (Knuckles)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|182|Paddling in water (Rouge)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters||
+|183|Begin diving in water (Rouge)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|184|Diving in water (Rouge)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|185|Begin surfacing in water (Rouge)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|186|Surfacing in water (Rouge)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|187|Floating in water (Rouge)|Used in Aquatic Mine, Pool Quest, Death Chamber, Dry Lagoon, and Egg Quarters|
+|211|Standing on turtle|Used in Dry Lagoon|
+|212|Holding onto underwater turtle|Used in Dry Lagoon|
+|215|Jump onto turtle|Used in Dry Lagoon|
+|216|Hiding in the shadows|Used in Egg Quarters|
+
+</p>
+</details>
+
+## Mech-Type
+
+<details><summary>Click here for Mech-Type Special Animations</summary>
+<p>
+
+|ID|Description|Notes|
+|-|-|-|
+|86|Looking at acquired Level-Up Item|Used in all stages except for Cannon's Core, 2P levels, and boss encounters|
+|138|Sinking in quicksand (Eggman)|Used in Sand Ocean, Hidden Base, and Egg Golem (Eggman)|
+|189|Sinking in quicksand (Tails)|Used in Sand Ocean and Hidden Base|
 
 </p>
 </details>
