@@ -10,10 +10,13 @@ When the game data is split using SA Tools Hub, all of the extracted character a
 * [Main Character Animations](#main-character-animations)
 * [Multiplayer Character Animations](#multiplayer-character-animations)
 
-# Common Animations <a name="introduction"></a>
+# Common Animations
 Common animations are used universally for every character, apart from Eggman. Not all animations are used for all characters. Some animations are in other character PRS archives for their respective character.
 
 These animations are stored in the `(Project Name)\figure\bin\plcommtn` folder path.
+
+<details><summary>Click here for Common Animations</summary>
+<p>
 
 |ID|Description|Notes|
 |-|-|-|
@@ -104,6 +107,9 @@ These animations are stored in the `(Project Name)\figure\bin\plcommtn` folder p
 |84|Looking at Mystic Melody shrine|Copy of 83, used when examining the shrine without Mystic Melody|
 |85|Sonic losing pose||
 
+</p>
+</details>
+
 # Main Character Animations
 * [Sonic](#sonic-the-hedgehog)
 * [Shadow](#shadow-the-hedgehog)
@@ -116,12 +122,14 @@ These animations are stored in the `(Project Name)\figure\bin\plcommtn` folder p
 * [Super Sonic](#super-sonic)
 * [Super Shadow](#super-shadow)
 
-## Sonic the Hedgehog <a name="introduction"></a>
+## Sonic the Hedgehog
 Contains idles, lightdash, somersault, homing attacks, rails and trick animations.
 
 These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder path.
+<details><summary>Click here for Sonic Animations</summary>
+<p>
 
-|ID|Description|Notes
+|ID|Description|Notes|
 |-|-|-|
 |87|Lightdash||
 |88|Idle 1||
@@ -158,11 +166,18 @@ These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder p
 |119|2P Intro 2||
 |120|2P Intro 1||
 
+</p>
+</details>
+
 ## Shadow the Hedgehog
 
 Shadow's animation list was extended in SA2B to accommodate the use of exclusive animations for board tricks for all speed-type characters.
 
 These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Shadow Animations</summary>
+<p>
+
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
 |87|=|Light Dash||
@@ -210,9 +225,16 @@ These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder 
 |165|183|2P Intro 2||
 |166|184|2P Intro 1||
 
+</p>
+</details>
+
 ## Knuckles the Echidna
 
 These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Knuckles Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |87|Idle 1||
@@ -244,7 +266,7 @@ These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder p
 |113|Second punch (running)||
 |114|Drill attack (running punch combo)||
 |115|Drill Claw||
-|116|Landing from Drill Dive||
+|116|Landing from Drill Claw||
 |117|Paddling in water|DC Only|
 |118|Begin diving in water|DC Only|
 |119|Diving in water|DC Only|
@@ -270,9 +292,16 @@ These animations are stored in the `(Project Name)\figure\bin\knuckmtn` folder p
 |139|Walking with object||
 |140|Throwing object in midair||
 
+</p>
+</details>
+
 ## Rouge the Bat
 
 These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Rouge Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |141|Idle 1||
@@ -346,9 +375,16 @@ These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder p
 |209|Wing|Copy of 208|
 |210|Wing|Copy of 208|
 
+</p>
+</details>
+
 ## Mech Eggman
 
 These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Mech Eggman Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |87|Idle 1||
@@ -403,9 +439,16 @@ These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder p
 |136|2P Intro 2||
 |137|2P Intro 1||
 
+</p>
+</details>
+
 ## Mech Tails
 
 These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Mech Tails Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |139|Idle 1||
@@ -457,11 +500,18 @@ These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder p
 |185|Losing animation||
 |186|2P Special Attack||
 |187|2P Intro 2||
-|188|2P Intro 1|
+|188|2P Intro 1||
+
+</p>
+</details>
 
 ## Miles "Tails" Prower
 
 These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Tails Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |87|Idle 1||
@@ -496,9 +546,16 @@ These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder p
 |116|Walking with object|SA2B Only|
 |117|Walking with object|Used for running with object, SA2B Only|
 
+</p>
+</details>
+
 ## Dr. Eggman
 
 These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Eggman Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |87|Idle 1||
@@ -579,9 +636,16 @@ These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder pat
 |162|Swipe attack||
 |163|Kick||
 
+</p>
+</details>
+
 ## Super Sonic
 
 These animations are stored in the `(Project Name)\figure\bin\ssonicmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Super Sonic Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |87|Float in place||
@@ -608,9 +672,16 @@ These animations are stored in the `(Project Name)\figure\bin\ssonicmtn` folder 
 |108|Camera positioning (Intro 1)|Camera animation|
 |109|Idle|Used after dealing damage to FinalHazard|
 
+</p>
+</details>
+
 ## Super Shadow
 
 These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Super Shadow Animations</summary>
+<p>
+
 |ID|Description|Notes|
 |-|-|-|
 |87|Float in place||
@@ -637,6 +708,9 @@ These animations are stored in the `(Project Name)\figure\bin\sshadowmtn` folder
 |115|Camera positioning (Intro 1)|Camera animation|
 |116|Idle|Used after dealing damage to FinalHazard|
 
+</p>
+</details>
+
 # Multiplayer Character Animations
 In the Dreamcast version of Sonic Adventure 2, the unlockable multiplayer characters generally use the same animation IDs as their main game counterparts. SA2B changes this so that the characters can function properly when playing against their counterparts, as ID conflicts would result in Player 1's character animations being applied for both characters that share the same animation IDs.
 
@@ -650,35 +724,399 @@ In the Dreamcast version of Sonic Adventure 2, the unlockable multiplayer charac
 ## Amy Rose
 
 These animations are stored in the `(Project Name)\figure\bin\amymtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Amy Animations</summary>
+<p>
+
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
+|87|=|Light Dash||
+|88|216|Idle 1||
+|89|217|Idle 2||
+|90|218|Spinning||
+|91|240|Start Somersault||
+|92|=|Somersault uncurl|Copy of 90(DC)/218(SA2B)|
+|93|=|Somersault slide||
+|94|=|Somersault end||
+|95|=|Somersault cancel||
+|96|241|Start Somersault|Copy of 91(DC)/240(SA2B)|
+|97|=|Somersault to forward flip||
+|98|242|Begin running somersault attack|Somersault punch in DC, somersault hammer swing in SA2B|
+|99|245|Running somersault attack|Somersault punch in DC, somersault hammer swing in SA2B|
+|100|=|Jump dash|Unused, jump spin animation is used instead|
+|104|=|Grinding (lean left)||
+|105|=|Grinding (lean right)||
+|106|=|Grinding (lean left, crouching)||
+|107|=|Grinding (lean right, crouching)||
+|108|=|Reverse grinding (lean left)||
+|109|=|Reverse grinding (lean right)||
+|110|=|Reverse grinding (lean left, crouching)||
+|111|=|Reverse grinding (lean right, crouching)||
+|112|=|Losing balance left||
+|113|=|Losing balance right||
+|114|=|Grind trick (Awesome!)||
+|115|=|Grind trick (Cool!)||
+|116|235|Grind trick (Nice!)||
+|117|248|Ramp trick|Altered in SA2B|
+|118|219|2P Special Attack|Altered in SA2B|
+|119|220|2P Intro 2||
+|120|221|2P Intro 1||
+|185|203|Standing||
+|186|204|Walking||
+|187|205|Speed-walking||
+|188|206|Jogging||
+|189|207|Running||
+|190|208|Sprinting||
+|191|209|Homing Attack rebound 1||
+|192|210|Homing Attack rebound 2||
+|193|211|Homing Attack rebound 3|Also used for jumping out of a somersault|
+|194|212|Grabbing onto swinging vine||
+|195|213|Holding onto swinging vine||
+|196|214|Victory pose||
+|197|215|Losing pose|Altered in SA2B|
+|N/A|228|Jump|SA2B Only|
+|N/A|229|Hammer growth|Piko-Piko Hammer animation, SA2B Only|
+|N/A|230|Jump spin|SA2B only|
+|N/A|231|Hammer shrink|Piko-Piko Hammer animation, SA2B Only|
+|N/A|232|Begin falling from jump|SA2B Only|
+|N/A|233|Hammer shrink|Copy of 231|
+|N/A|234|Falling from jump|SA2B Only|
+|N/A|238|Landing on ground (high altitude)|SA2B Only|
+
+</p>
+</details>
 
 ## Metal Sonic
 
 These animations are stored in the `(Project Name)\figure\bin\metalsonicmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Metal Sonic Animations</summary>
+<p>
+
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
+|87|=|Light Dash||
+|91|=|Start Somersault||
+|92|=|Somersault uncurl||
+|93|=|Somersault slide||
+|94|=|Somersault end||
+|95|=|Somersault cancel||
+|96|=|Start Somersault|Copy of 91, used for running somersault|
+|97|=|Somersault to forward flip||
+|98|=|Begin Somersault punch||
+|99|=|Somersault punch||
+|100|=|Jump dash|Unused, jump spin animation is used instead|
+|101|=|Homing Attack rebound 1||
+|102|=|Homing Attack rebound 2||
+|103|=|Homing Attack rebound 3|Also used for jumping out of a somersault|
+|104|=|Grinding (lean left)||
+|105|=|Grinding (lean right)||
+|106|=|Grinding (lean left, crouching)||
+|107|=|Grinding (lean right, crouching)||
+|108|=|Reverse grinding (lean left)||
+|109|=|Reverse grinding (lean right)||
+|110|=|Reverse grinding (lean left, crouching)||
+|111|=|Reverse grinding (lean right, crouching)||
+|112|=|Losing balance left||
+|113|=|Losing balance right||
+|114|=|Grind trick (Awesome!)||
+|115|236|Grind trick (Cool!)||
+|116|=|Grind trick (Nice!)||
+|117|247|Ramp trick|Altered in SA2B|
+|151|169|Standing||
+|152|170|Alternate standing||
+|153|222|Speed-walking movement|Hovering in DC, speed-walking in SA2B|
+|154|223|Hovering (Jogging speed)|Altered in SA2B|
+|155|224|Hovering (Running speed)|Altered in SA2B|
+|156|225|Hovering (Sprinting speed)|Altered in SA2B|
+|157|175|Turning around||
+|158|176|Idle 1||
+|159|177|Idle 2||
+|160|178|Spinning|Copy of 91|
+|161|179|Landing on ground (high altitude)||
+|162|237|Victory pose|Altered in SA2B|
+|163|239|Losing pose|Altered in SA2B|
+|164|182|2P Special Attack|Unused in SA2B|
+|165|226|2P Intro 2|Altered in SA2B|
+|166|227|2P Intro 1|Altered in SA2B|
+|N/A|243|Engage Black Shield|SA2B Only|
+|N/A|244|Black Shield|SA2B Only|
+
+</p>
+</details>
 
 ## Tikal the Echidna
 
 These animations are stored in the `(Project Name)\figure\bin\ticalmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Tikal Animations</summary>
+<p>
+
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
+|87|217|Idle 1||
+|88|218|Idle 2||
+|89|=|Climbing||
+|90|234|Begin digging into ground||
+|91|235|Digging into ground||
+|92|236|Jump out of digging||
+|93|237|Begin falling from digging jump||
+|94|=|Failed ground digging||
+|95|238|Begin digging into wall|Copy of 90(DC)/235(SA2B)|
+|96|239|Digging into wall|Copy of 91(DC)/236(SA2B)|
+|97|240|Begin digging out of wall||
+|98|=|Digging out of wall||
+|99|=|Failed wall digging|Copy of 94|
+|100|231|Climbing|Copy of 89|
+|101|232|Climbing left||
+|102|233|Climbing right||
+|103|=|Holding onto wall||
+|104|=|Climb up wall ledge||
+|105|241|Gliding||
+|106|=|Grab onto wall||
+|107|=|Cancel gliding||
+|108|=|Cancel gliding|Copy of 107|
+|109|=|First punch||
+|110|=|Second punch||
+|111|=|Third punch (Uppercut)||
+|112|=|First punch (running)||
+|113|=|Second punch (running)||
+|114|=|Drill attack (running punch combo)||
+|115|=|Drill Claw||
+|116|=|Landing from Drill Claw||
+|117|N/A|Paddling in water|DC Only|
+|118|N/A|Begin diving in water|DC Only|
+|119|N/A|Diving in water|DC Only|
+|120|N/A|Begin surfacing in water|DC Only|
+|121|N/A|Surfacing in water|DC Only|
+|122|N/A|Floating in water|DC Only|
+|123|=|Knocked over from Level 1 special attack||
+|124|=|Recovery from knockdown||
+|125|226|Walking|Altered in SA2B|
+|126|230|Sprinting|Altered in SA2B|
+|127|219|Spiral Uppercut||
+|128|220|Standing||
+|129|221|Victory pose||
+|130|222|Losing pose||
+|131|=|Land on ground (low altitude)||
+|132|255|Land on ground (high altitude)||
+|133|=|Whistle||
+|134|223|2P Special Attack||
+|135|=|Put on Sunglasses||
+|136|224|2P Intro 2||
+|137|225|2P Intro 1||
+|138|259|Hammer Punch||
+|139|=|Walking with object||
+|140|=|Throwing object in midair||
+|N/A|227|Speed-walking|SA2B Only|
+|N/A|228|Jogging|SA2B Only|
+|N/A|229|Running|SA2B Only|
+
+</p>
+</details>
 
 ## Chaos Zero
 
 These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Chaos Animations</summary>
+<p>
+
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
+|116|=|Drill Claw Landing||
+|141|256|Idle 1||
+|142|257|Idle 2||
+|143|258|Idle 1|Copy of 141(DC)/256(SA2B)|
+|144|242|First punch||
+|145|243|Second punch||
+|146|244|Third punch (Uppercut)||
+|147|245|First punch (running)||
+|148|246|Second punch (running)||
+|149|247|Drill attack (running punch combo)||
+|150|261|Walking||
+|151|262|Speed-walking||
+|152|263|Jogging||
+|153|264|Running||
+|154|265|Running|Copy of 153(DC)/264(SA2B)|
+|155|105|Gliding||
+|156|106|Grab onto wall||
+|157|107|Cancel gliding||
+|158|108|Cancel gliding|Copy of 157(DC)/107(SA2B)|
+|159|100|Climbing||
+|160|101|Climbing left||
+|161|102|Climbing right||
+|162|103|Holding onto wall||
+|163|115|Drill Claw||
+|164|90|Begin ground digging||
+|165|91|Digging into ground||
+|166|95|Begin digging into wall|Copy of 164(DC)/90(SA2B)|
+|167|96|Digging into wall|Copy of 165(DC)/91(SA2B)|
+|168|260|Standing||
+|169|268|Pick up object||
+|170|270|Pick up object|Copy of 169(DC)/270(SA2B)|
+|171|269|Hold object||
+|172|N/A|Begin failing to pick up heavy object|Only used for the test object SAMPLE L, DC Only|
+|173|132|Land on ground (high altitude)||
+|174|253|Victory pose|Altered in SA2B|
+|175|254|Losing pose|Altered in SA2B|
+|176|271|2P Special Attack|Altered in SA2B|
+|177|=|Put on Treasure Scope||
+|178|138|Hammer Punch||
+|179|248|2P Intro 2|Altered in SA2B, Chaos rising from puddle|
+|180|251|2P Intro 1|Uses stationary puddle form in SA2B|
+|181|252|Spiral Uppercut||
+|182|N/A|Paddling in water|DC Only|
+|183|N/A|Begin diving in water|DC Only|
+|184|N/A|Diving in water|DC Only|
+|185|N/A|Begin surfacing in water|DC Only|
+|186|N/A|Surfacing in water|DC Only|
+|187|N/A|Floating in water|DC Only|
+|188|=|Whistle||
+|189|92|Jump out of digging||
+|190|93|Begin falling from digging jump||
+|191|94|Failed digging||
+|192|97|Begin digging out of wall||
+|193|98|Digging out of wall||
+|194|99|Failed wall digging|Copy of 191(DC)/94(SA2B)|
+|195|104|Climb up wall ledge||
+|196|=|Knocked over from Level 1 special attack||
+|197|124|Recovery from knockdown||
+|198|N/A|Holding onto pulley|DC Only|
+|199|266|Walking with object||
+|200|267|Running with object||
+|201|N/A|Shaking object|DC Only|
+|202|N/A|Jump with object|DC Only|
+|203|N/A|Begin falling with object|DC Only|
+|204|N/A|Falling with object|DC Only|
+|N/A|249|2P Intro 2|Puddle moving off-screen, SA2B only|
+|N/A|250|Idle 1|Copy of 256, SA2B only, used as a placeholder for Chaos during 2P Intro 1|
+
+</p>
+</details>
 
 ## Chao Walker
 
 These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder path when the contents are extracted with SA Tools Hub.
+
+<details><summary>Click here for Chao Walker Animations</summary>
+<p>
+
 |DC ID|SA2B ID|Description|Notes|
 |-|-|-|-|
+|139|190|Idle 1||
+|140|88|Idle 2||
+|141|89|Standing||
+|142|191|Standing|Copy of 141(DC)/89(SA2B), used by default and for standing on slopes as well|
+|143|91|Walking||
+|144|92|Speed-walking||
+|145|93|Jogging||
+|146|94|Spring||
+|147|95|Spring transition||
+|148|96|Standing|Copy of 142(DC)/191(SA2B), used for falling|
+|149|97|Land on ground (low altitude)||
+|150|98|Land on ground (high altitude)||
+|151|99|Brake||
+|152|100|Taking damage||
+|153|101|Standing|Copy of 141(DC)/89(SA2B)|
+|154|102|Carried by updraft||
+|155|103|Standing|Copy of 141(DC)/89(SA2B), used for melee attack knockback|
+|156|104|Standing|Copy of 141(DC)/89(SA2B), used for recover from melee attack|
+|157|105|Turning around||
+|158|106|Skidding on upward slope||
+|159|107|Skidding on downward slope||
+|160|108|Victory pose||
+|161|109|Standing|Copy of 141(DC)/89(SA2B), supposed to be used for being captured, which is impossible|
+|162|110|Standing|Copy of 141(DC)/89(SA2B), used for breathing air bubbles|
+|163|111|Standing|Copy of 141(DC)/89(SA2B), used for the start of the drowning sequence|
+|164|112|Standing|Copy of 141(DC)/89(SA2B), used for dying in midair|
+|165|113|Death animation||
+|166|114|Ledge Balance|Unused under normal circumstances|
+|167|115|Jump||
+|168|116|Falling from jump||
+|169|117|Land from hop|Copy of 149(DC)/97(SA2B)|
+|170|118|Standing|Copy of 141(DC)/89(SA2B)|
+|171|119|Whistle||
+|172|120|Launch from dash panel||
+|173|121|Running jump||
+|174|122|Standing|Copy of 141(DC)/89(SA2B)|
+|175|123|Hanging onto pulley||
+|176|124|Looking at Mystic Melody shrine|Used when examining the shrine without Mystic Melody|
+|177|125|Looking at Mystic Melody shrine|Copy of 177(DC)/125(SA2B), used when the Mystic Melody has already been activated|
+|178|126|Mystic Melody||
+|179|127|Hovering||
+|180|192|Activate Omochao||
+|181|193|Omochao Attack|Omochao mechanism animation|
+|182|194|Activate Omochao|Copy of 180(DC)/192(SA2B)|
+|183|195|Activate Omochao|Copy of 180(DC)/192(SA2B)|
+|184|133|Firing Power Laser||
+|185|134|Losing animation||
+|186|135|2P Special Attack||
+|187|196|2P Intro 2||
+|188|197|2P Intro 1||
+
+</p>
+</details>
 
 ## Dark Chao Walker
 
 These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder path when the contents are extracted with SA Tools Hub.
-|DC ID|SA2B ID|Description|Notes|
-|-|-|-|-|
+
+<details><summary>Click here for Dark Chao Walker Animations</summary>
+<p>
+
+|ID|Description|Notes|
+|-|-|-|
+|88|Idle 2||
+|89|Standing||
+|94|Spring||
+|95|Spring transition||
+|96|Standing|Copy of 89, used for falling|
+|97|Land on ground (low altitude)||
+|98|Land on ground (high altitude)||
+|99|Brake||
+|100|Taking damage||
+|101|Standing|Copy of 89|
+|102|Carried by updraft||
+|103|Standing|Copy of 89, used for melee attack knockback|
+|104|Standing|Copy of 89, used for recovery from melee attack|
+|105|Turning around||
+|106|Skidding on upward slope||
+|107|Skidding on downward slope||
+|108|Victory pose||
+|109|Standing|Copy of 89, supposed to be used for being captured, which is impossible|
+|110|Standing|Copy of 89, used for breathing air bubbles|
+|111|Standing|Copy of 89, used for the start of the drowning sequence|
+|112|Standing|Copy of 89, used for dying in midair|
+|113|Death animation||
+|114|Ledge Balance|Unused under normal circumstances|
+|115|Jump||
+|116|Falling from jump||
+|117|Land from jump|Copy of 97|
+|118|Standing|Copy of 89|
+|119|Whistle||
+|120|Launch from dash panel||
+|121|Running jump||
+|122|Standing|Copy of 89|
+|123|Hanging onto pulley||
+|124|Looking at Mystic Melody shrine|Used when examining the shrine without Mystic Melody|
+|125|Looking at Mystic Melody shrine|Copy of 124, used when the Mystic Melody has already been activated|
+|126|Mystic Melody||
+|127|Hovering||
+|133|Firing Power Laser||
+|134|Losing animation||
+|135|2P Special Attack||
+|190|Idle 1||
+|191|Standing|Copy of 89, used by default and for standing on slopes as well|
+|192|Activate Dark Omochao||
+|194|Activate Dark Omochao|Copy of 192|
+|195|Activate Dark Omochao|Copy of 192|
+|196|2P Intro 2||
+|197|2P Intro 1||
+|198|Dark Omochao Attack|Dark Omochao mechanism animation|
+|199|Walking||
+|200|Speed-walking||
+|201|Jogging||
+
+</p>
+</details>
