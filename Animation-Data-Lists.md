@@ -863,8 +863,8 @@ These animations are stored in the `(Project Name)\figure\bin\ticalmtn` folder p
 |92|236|Jump out of digging||
 |93|237|Begin falling from digging jump||
 |94|=|Failed ground digging||
-|95|238|Begin digging into wall|Copy of 90(DC)/235(SA2B)|
-|96|239|Digging into wall|Copy of 91(DC)/236(SA2B)|
+|95|238|Begin digging into wall|Copy of 90(DC)/234(SA2B)|
+|96|239|Digging into wall|Copy of 91(DC)/235(SA2B)|
 |97|240|Begin digging out of wall||
 |98|=|Digging out of wall||
 |99|=|Failed wall digging|Copy of 94|
@@ -955,7 +955,7 @@ These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder 
 |167|96|Digging into wall|Copy of 165(DC)/91(SA2B)|
 |168|260|Standing||
 |169|268|Pick up object||
-|170|270|Pick up object|Copy of 169(DC)/270(SA2B)|
+|170|270|Pick up object|Copy of 169(DC)/268(SA2B)|
 |171|269|Hold object||
 |172|N/A|Begin failing to pick up heavy object|Only used for the test object SAMPLE L, DC Only|
 |173|132|Land on ground (high altitude)||
@@ -1014,7 +1014,7 @@ These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder p
 |145|93|Jogging||
 |146|94|Spring||
 |147|95|Spring transition||
-|148|96|Standing|Copy of 142(DC)/191(SA2B), used for falling|
+|148|96|Standing|Copy of 141(DC)/89(SA2B), used for falling|
 |149|97|Land on ground (low altitude)||
 |150|98|Land on ground (high altitude)||
 |151|99|Brake||
@@ -1035,7 +1035,7 @@ These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder p
 |166|114|Ledge Balance|Unused under normal circumstances|
 |167|115|Jump||
 |168|116|Falling from jump||
-|169|117|Land from hop|Copy of 149(DC)/97(SA2B)|
+|169|117|Land from jump|Copy of 149(DC)/97(SA2B)|
 |170|118|Standing|Copy of 141(DC)/89(SA2B)|
 |171|119|Whistle||
 |172|120|Launch from dash panel||
@@ -1043,7 +1043,7 @@ These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder p
 |174|122|Standing|Copy of 141(DC)/89(SA2B)|
 |175|123|Hanging onto pulley||
 |176|124|Looking at Mystic Melody shrine|Used when examining the shrine without Mystic Melody|
-|177|125|Looking at Mystic Melody shrine|Copy of 177(DC)/125(SA2B), used when the Mystic Melody has already been activated|
+|177|125|Looking at Mystic Melody shrine|Copy of 176(DC)/124(SA2B), used when the Mystic Melody has already been activated|
 |178|126|Mystic Melody||
 |179|127|Hovering||
 |180|192|Activate Omochao||
