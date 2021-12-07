@@ -31,6 +31,11 @@ Files pertaining to the events are stored within the EVENT folder of the game's 
 |E0026|Sonic Saves Himself and Rushes to the Eclipse Cannon||
 |E0027|Sonic and Shadow Start their Final Battle||
 |E0028|Hero Story Ending||
+|E0050|"17:30 <br /> In a mountainous region"|Before Pumpkin Hill begins, timestamp only|
+|E0051|"Day X 18:00"|Before Eggman's televised threat is played in Hero Story, timestamp only|
+|E0052|"20:21 <br /> Mountainous region: Mine"|Before Aquatic Mine begins, timestamp only|
+|E0053|"Outside Space Colony ARK <br /> Cannon countdown: 1 hour 26 minutes"|Before Meteor Herd begins, timestamp only|
+|E0054|"Inside Space Colony ARK <br /> Cannon countdown: 41 minutes"|Before Crazy Gadget begins, timestamp only|
 |E0100|Dark Story Intro||
 |E0101|Eggman Awakens Shadow||
 |E0102|Shadow Instructs Eggman to Find More Chaos Emeralds||
@@ -63,6 +68,11 @@ Files pertaining to the events are stored within the EVENT folder of the game's 
 |E0129|Mystery of Shadow the Hedgehog||
 |E0130|Shadow Challenges Sonic to One Final Duel||
 |E0131|Dark Story Ending||
+|E0150|"20:22 <br /> Desert area"|Before Sand Ocean begins, timestamp only|
+|E0151|"22:18 <br /> In the pyramid"|Before Egg Quarters begins, timestamp only|
+|E0152|"22:41 <br /> Inside Space Colony ARK"|Before Lost Colony begins, timestamp only|
+|E0153|"Day X 18:00"|Before Eggman's televised threat is played in Dark Story, timestamp only|
+|E0154|"ARK: Central control room <br /> Cannon countdown: 2 hours 11 minutes"|Before E0124 begins, timestamp only|
 |E0200|Last Episode Intro||
 |E0201|The ARK Falls||
 |E0203|Gerald's Diary and Descent into Madness||
