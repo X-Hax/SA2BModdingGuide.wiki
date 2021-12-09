@@ -45,9 +45,7 @@ The upgrade list is constant throughout the game. To work around a technical lim
 |18|Mech Eggman's cockpit window (SA2B only)|
 
 ## Mech Parts List
-The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. This is because the mech models in the cutscenes have all upgrades equipped, as opposed to the upgrade pieces being their own separate entities like with the other characters. The Tornado object in E0004 references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.<br />
-<br />
-**Note:** This feature will not work correctly if the mech models are edited and the cutscene file is rebuilt. For now, manual adjustments in the main cutscene file are necessary for it to work properly with edited models.
+The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. This is because the mech models in the cutscenes have all upgrades equipped, as opposed to the upgrade pieces being their own separate entities like with the other characters. The Tornado object in E0004 references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.
 
 |Number|Description|
 |-|-|
