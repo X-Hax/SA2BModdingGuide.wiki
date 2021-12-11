@@ -6,6 +6,10 @@
 * [Chaos Zero](#chaos-zero)
 
 # Knuckles
+
+<details><summary>Click here for Knuckles' Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|128|142|3|0|0.0625|0.1||
@@ -226,7 +230,14 @@
 |215||215|171|4|211|0.25|0.5||
 |216||216|171|3|216|0.25|0.2||
 
+</p>
+</details>
+
 # Rouge
+
+<details><summary>Click here for Rouge's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||168|171|3|0|0.0625|0.1||
@@ -447,7 +458,14 @@
 |215|Jump on turtle|215|171|4|211|0.25|0.5||
 |216|Hide in the shadows|216|171|3|216|0.0625|0.2||
 
+</p>
+</details>
+
 # Tikal
+
+<details><summary>Click here for Tikal's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||220|483|3|0|0.0625|0.1||
@@ -711,7 +729,14 @@
 |258||258|483|4|0|0.25|0.1||
 |259||259|483|4|0|0.25|0.1||
 
+</p>
+</details>
+
 # Chaos Zero
+
+<details><summary>Click here for Chaos' Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||260|507|3|0|0.0625|0.1||
@@ -986,3 +1011,6 @@
 |269||269|507|4|0|0.25|0.4||
 |270||270|507|4|0|0.25|0.4||
 |271||271|507|4|0|0.25|0.4||
+
+</p>
+</details>
