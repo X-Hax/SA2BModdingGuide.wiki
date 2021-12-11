@@ -6,6 +6,10 @@
 * [Super Shadow](#super-shadow)
 
 # Tails
+
+<details><summary>Click here for Tails' Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|95|208|3|0|0.0625|0.1||
@@ -127,7 +131,14 @@
 |116||116|208|11|0|0.25|0.3||
 |117||117|208|11|0|0.25|0.3||
 
+</p>
+</details>
+
 # Eggman
+
+<details><summary>Click here for Eggman's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|90|230|3|0|0.0625|0.1||
@@ -295,7 +306,14 @@
 |162|Swipe attack|162|230|9|0|0.25|0.5||
 |163|Kick|163|230|9|0|0.25|0.5||
 
+</p>
+</details>
+
 # Super Sonic
+
+<details><summary>Click here for Super Sonic's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||87|328|3|0|0.0625|0.1||
@@ -409,7 +427,14 @@
 |108|Intro switch|108|328|3|0|1|1|Camera animation|
 |109|Idle after damaging FinalHazard|109|328|3|109|1|0.1||
 
+</p>
+</details>
+
 # Super Shadow
+
+<details><summary>Click here for Super Shadow's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||87|355|3|0|0.0625|0.1||
@@ -529,3 +554,6 @@
 |114||114|355|3|87|1|1||
 |115||111|355|3|87|1|1||
 |116|Idle after damaging FinalHazard|116|355|3|116|1|0.1||
+
+</p>
+</details>
