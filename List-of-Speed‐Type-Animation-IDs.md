@@ -6,6 +6,10 @@
 * [Metal Sonic](#metal-sonic)
 
 # Sonic
+
+<details><summary>Click here for Sonic's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Standing|0|0|3|0|0.0625|0.1||
@@ -212,7 +216,14 @@
 |201|Push down lever|201|0|6|201|0.125|0.8||
 |202|Slide on water current|202|0|3|202|0.125|0.5||
 
+</p>
+</details>
+
 # Shadow
+
+<details><summary>Click here for Shadow's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||169|65|3|0|0.0625|0.1||
@@ -465,7 +476,14 @@
 |247||247|65|4|0|0.25|0.4||
 |248||248|65|4|0|0.25|0.4||
 
+</p>
+</details>
+
 # Amy
+
+<details><summary>Click here for Amy's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||203|395|3|0|0.0625|0.1||
@@ -718,7 +736,14 @@
 |247||247|395|4|0|0.25|0.4||
 |248||248|395|4|0|0.25|0.4||
 
+</p>
+</details>
+
 # Metal Sonic
+
+<details><summary>Click here for Metal Sonic's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0||169|418|3|0|0.0625|0.1||
@@ -970,3 +995,6 @@
 |246||246|418|4|0|0.25|0.4||
 |247||247|418|4|0|0.25|0.4||
 |248||248|418|4|0|0.25|0.4||
+
+</p>
+</details>
