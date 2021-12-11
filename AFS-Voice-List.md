@@ -11,7 +11,7 @@ The GameCube version places these files in the root of the disc.<br />
 The PC version stores the files in the resource\gd_PC folder.<br />
 The GameCube and 2012 re-releases contain the same voice data, while the Dreamcast version lacks many of the multiplayer sounds.
 
-For the sake of readability, the list of voice clips will be split into three parts containing up to 1000 clips each.
+For the sake of readability, the list of voice clips will be split into three parts containing up to 1000 clips each. These lists assume that the very first entry is labeled as 0000.
 
 * [Part 1](#part-1)
 * [Part 2](#part-2)
