@@ -6,6 +6,10 @@
 * [Dark Chao Walker](#dark-chao-walker)
 
 # Mech Eggman
+
+<details><summary>Click here for Mech Eggman's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|90|248|3|0|0.0625|0.3||
@@ -148,7 +152,14 @@
 |137|2P Intro 1|137|248|3|137|1|0.25||
 |138|Sink in quicksand|138|248|3|138|0.25|0.4||
 
+</p>
+</details>
+
 # Mech Tails
+
+<details><summary>Click here for Mech Tails' Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|142|293|3|0|0.0625|0.3||
@@ -342,7 +353,14 @@
 |188|2P Intro 1|188|293|3|188|1|0.25||
 |189|Sink in quicksand|189|293|3|189|0.25|0.4||
 
+</p>
+</details>
+
 # Chao Walker
+
+<details><summary>Click here for Chao Walker's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|191|450|3|0|0.0625|0.3||
@@ -544,7 +562,14 @@
 |196||196|450|4|0|0.25|0.4||
 |197||197|450|4|0|0.25|0.4||
 
+</p>
+</details>
+
 # Dark Chao Walker
+
+<details><summary>Click here for Dark Chao Walker's Animation List Data</summary>
+<p>
+
 |ID|Description|Binary ID|Model ID|Property|Next Anim ID|Transition Speed|Play Speed|Notes|
 |-|-|-|-|-|-|-|-|-|
 |0|Stand|191|473|3|0|0.0625|0.3||
@@ -749,3 +774,6 @@
 |199||199|473|4|0|0.25|0.4||
 |200||200|473|4|0|0.25|0.4||
 |201||201|473|4|0|0.25|0.4||
+
+</p>
+</details>
