@@ -1,4 +1,7 @@
-This page lists the data present in each character's animation lists. These lists will focus primarily on the data present within SA2B.<br />
+This page lists the data present in each character's animation lists. These lists will focus primarily on the data present within SA2B.
+
+By default, every list will have multiple gaps because not all entries are treated as proper actions by the game. Some characters are also unable to utilize actions that their counterparts use (Amy and Metal Sonic can't use the Spin Dash through normal means, for example), but the game requires that those slots remain within their lists.
+
 As the length of every list is quite large, they have been split into categories for ease of access and will be automatically hidden unless each link is clicked.
 
 # Table of Contents
