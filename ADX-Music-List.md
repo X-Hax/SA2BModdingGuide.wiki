@@ -103,7 +103,7 @@ Use CTRL + F to search for specific tracks or stages, like "City Escape".
 |E028_SNG|Event: Reunion|Final Hero Cutscene|Used in E0028|
 |E101_SNG|Event: Revival|First piece in the track "Event: 3 Black Noises (Revival... Chaos Control... Reflection)"|Used in E0101|
 |E106_SNG|Throw it All Away|Shortened version of Shadow's theme|Used in E0204 and E0129 in SA2B|
-|E111_SNG|Event: Ambition|Variation of "Event: Revival"|Used in E0111, E0131, E0200 and E0203|
+|E111_SNG|Event: Ambition|Variation of "Event: Revival"|Used in E0111, E0131, E0200, and E0203|
 |E112_SNG|Event: Operation|Dark Version of "Event: Strategy"|Used in E0025, E0112, E0113, E0119, E0120, and E0128|
 |E119_SNG|Event: Reflection|Variation of the last piece in the track "Event: 3 Black Noises (Revival... Chaos Control... Reflection)|Used in E0119 and E0204|
 |E127_SNG|E.G.G.M.A.N.|Short/Dark Version|Used in E0127|
