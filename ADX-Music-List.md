@@ -151,11 +151,11 @@ Use CTRL + F to search for specific tracks or stages, like "City Escape".
 |T4_ROUGE|Fly in the Freedom|Alt. Rouge Theme|Used in E0124|
 |T4_SONIC|It Doesn't Matter|Instrumental Sonic Theme|Used in E0015|
 |T9_AMY|My Sweet Passion|Amy Theme|Used in E0005 and E0113|
-|T9_EGGMA|E.G.G.M.A.N.|Eggman Theme|Used in E0123, Sound Test version|
-|T9_KNUCK|Unkown from M.E.|Knuckles Theme|Sound Test version|
-|T9_MILES|Believe in Myself|Tails Theme|Sound Test version|
-|T9_ROUGE|Fly in the Freedom|Rouge Theme|Used in E0129, Sound Test version|
-|T9_SHADO|Throw It All Away|Shadow Theme|Used in E0002, E0106, and E0116|
+|T9_EGGMA|E.G.G.M.A.N.|Eggman Theme|Used in E0123 and Eggman 1P Idle Demo, Sound Test version|
+|T9_KNUCK|Unkown from M.E.|Knuckles Theme|Used in Knuckles 1P Idle Demo, Sound Test version|
+|T9_MILES|Believe in Myself|Tails Theme|Used in Tails 1P Idle Demo, Sound Test version|
+|T9_ROUGE|Fly in the Freedom|Rouge Theme|Used in E0129 and Rouge 1P Idle Demo, Sound Test version|
+|T9_SHADO|Throw It All Away|Shadow Theme|Used in E0002, E0106, E0116, and Shadow 1P Idle Demo|
 |T9_SONIC|It Doesn't Matter|Sonic Theme|Used in E0123 and Idle Demo|
 |TIMER||Drowning Timer||
 |TITLE||Title Screen||
