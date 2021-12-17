@@ -145,16 +145,16 @@ These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder p
 |97|Somersault to forward flip||
 |98|Somersault punch begin||
 |99|Somersault punch||
-|100|Jump dash|Unused, the jump spin animation is used instead|
+|100|Jump dash|Unused. Jump spin animation is used instead|
 |101|Homing Attack Trick 1||
 |102|Homing Attack Trick 2||
-|103|Homing Attack Trick 3|Used for the somersault jump with stick input too|
-|104|Grinding R (standing and leaning left)||
-|105|Grinding R (standing and leaning right)||
-|106|Grinding R (crouching and leaning left)||
-|107|Grinding R (crouching and leaning right)||
-|108|Grinding L (lean left)||
-|109|Grinding L (lean right)||
+|103|Homing Attack Trick 3|Also used for the somersault jump with stick input|
+|104|Grinding R (standing, lean left)||
+|105|Grinding R (stanidng, lean right)||
+|106|Grinding R (crouching, lean left)||
+|107|Grinding R (crouching, lean right)||
+|108|Grinding L (standing, lean left)||
+|109|Grinding L (standing, lean right)||
 |110|Grinding L (crouching, lean left)||
 |111|Grinding L (crouching, lean right)||
 |112|Losing balance Grind R (lean left)||
@@ -199,8 +199,8 @@ These animations are stored in the `(Project Name)\figure\bin\teriosmtn` folder 
 |105|=|Grinding R (standing, lean right)||
 |106|=|Grinding R (crouching, lean left)||
 |107|=|Grinding R (crouching, lean right)||
-|108|=|Grinding L (lean left)||
-|109|=|Grinding L (lean right)||
+|108|=|Grinding L (standing, lean left)||
+|109|=|Grinding L (standing, lean right)||
 |110|=|Grinding L (crouching, lean left)||
 |111|=|Grinding L (crouching, lean right)||
 |112|=|Losing balance (lean left)||
