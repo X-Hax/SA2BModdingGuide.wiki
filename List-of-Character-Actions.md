@@ -146,10 +146,10 @@ The following actions are exclusive to Mech Tails, Mech Eggman, Chao Walker and 
 |-|-|-|
 |59|Unknown||
 |60|Hover||
-|61|Unknown||
-|62|Melee attack||
+|61|Boxing Glove||
+|62|Propeller Punch|
 |63|Unknown||
-|64|Unknown||
+|64|Rocket Launcher||
 |65|Power Laser||
 |66|Unknown||
 |67|Melee attack knockback||
