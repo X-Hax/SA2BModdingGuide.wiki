@@ -218,7 +218,7 @@ The following list contains samples used for the Sonic/Shadow multiplayer scenar
 |22|Shadow Ledge Balance|
 |23|Shadow Ledge Grab|
 |24|Shadow Pick Up Object|
-|25||
+|25|Shadow Throw Object|
 |26|Shadow Push|
 |27|Shadow Light Attack Charged|
 |28|Shadow Light Attack Release|
