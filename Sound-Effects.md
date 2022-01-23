@@ -151,7 +151,7 @@ The following list pertains to the single-player soundbank used for Sonic and Sh
 |02|Sonic Ledge Balance|
 |03|Sonic Ledge Grab|
 |04|Sonic Pick Up Object|
-|05||
+|05|Sonic Throw Object|
 |06|Sonic Push|
 |07|Sonic Light Attack Charged|
 |08|Sonic Light Attack Release|
@@ -171,7 +171,7 @@ The following list pertains to the single-player soundbank used for Sonic and Sh
 |22|Shadow Ledge Balance|
 |23|Shadow Ledge Grab|
 |24|Shadow Pick Up Object|
-|25||
+|25|Shadow Throw Object|
 |26|Shadow Push|
 |27|Shadow Light Attack Charged|
 |28|Shadow Light Attack Release|
@@ -198,7 +198,7 @@ The following list contains samples used for the Sonic/Shadow multiplayer scenar
 |02|Sonic Ledge Balance|
 |03|Sonic Ledge Grab|
 |04|Sonic Pick Up Object|
-|05||
+|05|Sonic Throw Object|
 |06|Sonic Push|
 |07|Sonic Light Attack Charged|
 |08|Sonic Light Attack Release|
@@ -214,7 +214,7 @@ The following list contains samples used for the Sonic/Shadow multiplayer scenar
 |18||
 |19||
 |20|Shadow Somersault|
-|21||
+|21|Shadow Throw Object|
 |22|Shadow Ledge Balance|
 |23|Shadow Ledge Grab|
 |24|Shadow Pick Up Object|
