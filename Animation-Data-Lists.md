@@ -1197,11 +1197,11 @@ When the game's contents are extracted by SA Tools Hub, these animations will be
 |173|191|Spinning in midair|Unused|
 |174|192|Swing on horizontal bar (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
 |175|193|Swing on horizontal bar (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
-|176|194|Horizontal bar trick (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
-|177|195|Horizontal bar trick (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
-|178|196|Horizontal bar trick spin (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
-|179|197|Horizontal bar trick spin (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
-|180|198|Horizontal bar trick (uncurl and pose)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
+|176|194|Horizontal bar trick launch (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
+|177|195|Horizontal bar trick launch (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
+|178|196|Horizontal bar trick spin to air (Clockwise)|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
+|179|197|Horizontal bar trick spin to air (Counterclockwise)|Used in City Escape, Radical Highway, and Pyramid Cave|
+|180|198|Horizontal bar trick air loop|Used in City Escape, Radical Highway, and Pyramid Cave, also used with bungee vine in Green Forest|
 |181|199|Sinking in quicksand|Used in Egg Golem (Sonic)|
 |182|200|Hanging and sliding on ceiling rail|Used in Crazy Gadget and Cannon's Core (Sonic)|
 |183|201|Pushing down lever|Used in Crazy Gadget|
