@@ -102,7 +102,7 @@ Use CTRL + F to search for specific tracks or stages, like "City Escape".
 |E027_SNG|Event: Sonic vs. Shadow|Hero Version|Used in E0027|
 |E028_SNG|Event: Reunion|Final Hero Cutscene|Used in E0028|
 |E101_SNG|Event: Revival|First piece in the track "Event: 3 Black Noises (Revival... Chaos Control... Reflection)"|Used in E0101|
-|E106_SNG|Throw it All Away|Shortened version of Shadow's theme|Used in E0204 and E0129 in SA2B|
+|E106_SNG|Throw it All Away|Shortened version of Shadow's theme|Used in E0106, E0204, and E0129 in SA2B|
 |E111_SNG|Event: Ambition|Variation of "Event: Revival"|Used in E0111, E0131, E0200, and E0203|
 |E112_SNG|Event: Operation|Dark Version of "Event: Strategy"|Used in E0025, E0112, E0113, E0119, E0120, and E0128|
 |E119_SNG|Event: Reflection|Variation of the last piece in the track "Event: 3 Black Noises (Revival... Chaos Control... Reflection)|Used in E0119 and E0204|
@@ -155,7 +155,7 @@ Use CTRL + F to search for specific tracks or stages, like "City Escape".
 |T9_KNUCK|Unkown from M.E.|Knuckles Theme|Used in Knuckles 1P Idle Demo, Sound Test version|
 |T9_MILES|Believe in Myself|Tails Theme|Used in Tails 1P Idle Demo, Sound Test version|
 |T9_ROUGE|Fly in the Freedom|Rouge Theme|Used in E0129 and Rouge 1P Idle Demo, Sound Test version|
-|T9_SHADO|Throw It All Away|Shadow Theme|Used in E0002, E0106, E0116, and Shadow 1P Idle Demo|
+|T9_SHADO|Throw It All Away|Shadow Theme|Used in E0002, E0107, E0116, and Shadow 1P Idle Demo|
 |T9_SONIC|It Doesn't Matter|Sonic Theme|Used in E0123 and Idle Demo|
 |TIMER||Drowning Timer||
 |TITLE||Title Screen||
