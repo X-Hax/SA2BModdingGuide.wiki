@@ -170,7 +170,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |BGTEX13|City Escape background||
 |BGTEX14|Radical Highway background||
 |BGTEX15|Weapons Bed 2P background and water textures|SA2B Only|
-|BGTEX16|Wild Canyon background effect|SA2B Only|
+|BGTEX16|Wild Canyon light pillar|SA2B Only|
 |BGTEX17|Mission Street background||
 |BGTEX18|Dry Lagoon background||
 |BGTEX21|Sand Ocean background||
@@ -371,7 +371,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |LANDTX31|Green Hill stage textures||
 |LANDTX31_UV|Green Hill water texture||
 |LANDTX32|Meteor Herd stage textures||
-|LANDTX32_MA|Meteor Herd texture||
+|LANDTX32_MA|Meteor Herd tower shield texture||
 |LANDTX32_UV|Meteor Herd light textures||
 |LANDTX33|Knuckles vs. Rouge stage textures||
 |LANDTX33_UV|Knuckles vs. Rouge light textures||
@@ -599,6 +599,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |STG_TITLE71|Route 280 title card|2012 Port uses PAK file in PRS folder|
 |STG_TITLE90|Chao World title card|2012 Port uses PAK file in PRS folder|
 |STG07_SUIMENANIM|Aquatic Mine water textures||
+|STG16_WIND|Wild Canyon wind tunnel textures||
 |STG18_SUIMENANIM|Dry Lagoon water textures||
 |STG21_FIRE|Sand Ocean torch fire textures||
 |STG21_RYUUSA|Sand Ocean quicksand textures||
