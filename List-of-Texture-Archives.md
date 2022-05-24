@@ -24,7 +24,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |AL_ENT_RIVAL_TEX|Chao Race challenger preview images||
 |AL_ENT_TITLE_E_TEX|English Chao Race mode selection text||
 |AL_ENT_TITLE_J_TEX|Japanese Chao Race mode selection text||
-|AL_ENT_VMS_TEX|VMU textures||
+|AL_ENT_VMS_TEX|Chao Race lobby VMU textures||
 |AL_ENTRANCE_OBJ|Chao Race lobby objects||
 |AL_ENTRANCE_TEX|Chao Race lobby||
 |AL_ENV_TEX|Jewel Chao textures||
@@ -172,7 +172,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |BGTEX15|Weapons Bed 2P background and water textures|SA2B Only|
 |BGTEX16|Wild Canyon light pillar|SA2B Only|
 |BGTEX17|Mission Street background||
-|BGTEX18|Dry Lagoon background||
+|BGTEX18|Dry Lagoon background and stained glass wind platform textures||
 |BGTEX21|Sand Ocean background||
 |BGTEX22|Crazy Gadget background, "Matrix" effect, and acid textures|2012 Port uses PAK file in PRS folder|
 |BGTEX23|Hidden Base background||
@@ -192,7 +192,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |BGTEX37|Cannon's Core (Rouge) background elements||
 |BGTEX38|Cannon's Core (Knuckles) background elements||
 |BGTEX40|Final Chase background||
-|BGTEX41|Wild Canyon 2P background|SA2B Only|
+|BGTEX41|Wild Canyon 2P light pillar|SA2B Only|
 |BGTEX42|Sonic vs. Shadow 2 background and ARK structure textures||
 |BGTEX43|Cosmic Wall background and ARK structure textures||
 |BGTEX44|Mad Space background and ARK structure textures||
@@ -278,11 +278,11 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |E_T_EMITEX|Rhino Metal||
 |E_UNITEX|Orbinaut badnik (Unidus)||
 |EFFTEX_BOSSBOGY|King Boom Boo effects||
-|EFFTEX_BOSSLAST1|Biolizard effects||
-|EFFTEX_BOSSLAST2|FinalHazard effects|Console versions of 2012 port use PAK file in PRS folder|
+|EFFTEX_BOSSLAST1|Biolizard effects and objects||
+|EFFTEX_BOSSLAST2|FinalHazard effects and objects|Console versions of 2012 port use PAK file in PRS folder|
 |EFFTEX_COMMON|Common effects||
 |EFFTEX2_BOSSLAST1|Biolizard effects (blue ripple effect caused by attacking the body)||
-|EGET|3D Emblem graphic with numbers|2012 Port uses PAK file in PRS folder|
+|EGET|3D Emblem textures with numbers|2012 Port uses PAK file in PRS folder|
 |EGGCONTTEX|Eggman containers||
 |EGGTEX|Dr. Eggman||
 |EMBLEM_MOJI0_02|French Emblem Results text|2012 Port only, PAK file in SOC folder|
@@ -414,7 +414,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |LOGOTEX|Japanese Sega/Sonic Team splash screens|SA2: The Trial and SA2B only, 2012 Port uses PAK file in PRS folder|
 |LOGOTEXE|English Sega/Sonic Team splash screens|SA2: The Trial and SA2B only, 2012 Port uses PAK file in PRS folder|
 |LOGOWHFTEX|World Hobby Fair splash screen|SA2B Only, not in any released version|
-|MAGIC_RING03_UVD|Egg Golem shockwave glow?|DC Only|
+|MAGIC_RING03_UVD|Egg Golem shockwave glow|DC Only|
 |MAINMENU|Early SA2 menu graphics||
 |MENUBUTTON0|Japanese menu button prompts|2012 Port only, PAK file in SOC folder|
 |MENUBUTTON1|English menu button prompts|2012 Port only, PAK file in SOC folder|
@@ -541,7 +541,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |SHADOW1TEX|Shadow's Alternate Costume (Racing-themed)|SA2B Only|
 |SHOTDARK|Dark Story credits images|2012 Port uses PAK file in PRS folder|
 |SHOTHERO|Hero Story credits images|2012 Port uses PAK file in PRS folder|
-|SOCEAN_NC_MBZI_YUKAI_BK_UVD|Sand Ocean quicksand?||
+|SOCEAN_NC_MBZI_YUKAI_BK_UVD|Sand Ocean quicksand||
 |SONIC1TEX|Sonic's Alternate Costume (Racing-themed)|SA2B Only|
 |SONICTEX|Sonic the Hedgehog||
 |SOUNDTEST|Sound Test (Japanese version in SA2B)|2012 Port uses PAK file in PRS folder|
@@ -558,7 +558,7 @@ The PC version stores the textures in the resource/gd_PC path of the given insta
 |STAFFROLL|Credits font and graphics||
 |STAGEMAP|Stage Select menu graphics|2012 Port uses PAK file in PRS folder|
 |STAGEMAPBG|Stage Select map|2012 Port uses the PAK file in SOC folder|
-|STAND0_EMECHA_UVD|Egg Golem control mechanism?|DC Only|
+|STAND0_EMECHA_UVD|Egg Golem control mechanism|DC Only|
 |STG_TITLE03|Green Forest title card|2012 Port uses PAK file in PRS folder|
 |STG_TITLE04|White Jungle title card|2012 Port uses PAK file in PRS folder|
 |STG_TITLE05|Pumpkin Hill title card|2012 Port uses PAK file in PRS folder|
