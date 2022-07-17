@@ -272,15 +272,15 @@ The following lists denote each character's model data as it appears within thei
 |192|Heart Plate (Right Foot)||
 |193|Right Foot Toe||
 |194|Right Foot Toe||
-|195|Iron Boots (Right)||
+|195|Pick Nails (Right)||
 |196|Heart Plate (Left Foot)||
 |197|Left Foot Toe||
 |198|Left Foot Toe||
-|199|Iron Boots (Left)||
+|199|Pick Nails (Left)||
 |200|Right Foot Heel||
-|201|Pick Nails (Right)||
+|201|Iron Boots (Right)||
 |202|Left Foot Heel||
-|203|Pick Nails (Left)||
+|203|Iron Boots (Left)||
 |204|Head (Without Muzzle)||
 |205|Treasure Scope||
 |206|LoD Model||
