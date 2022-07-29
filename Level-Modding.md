@@ -1,6 +1,6 @@
 Welcome to the Sonic Adventure 2 custom level creator/editor tutorial series! A WIP, this page will host a basic level editing tutorial, an advanced level editing tutorial, and level editing tips & tricks.
 
-To start creating your level, visit the basic tutorial here: (LINK COMING SOON).
+To start creating your level, visit the [basic tutorial](https://github.com/X-Hax/SA2BModdingGuide/wiki/Basic-Level-Modding).
 
 To add more advanced features such as rails, loops, and more, visit the advanced tutorial here: (LINK COMING SOON).
 
