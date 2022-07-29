@@ -116,4 +116,4 @@ If you would like to import your level using the Level Mod, download the mod usi
 
 Then, by enabling the mod in the SA2ModManager, your level will automatically replace City Escape- and loading City Escape in game will load your level.
 
-If you would like to import your level by making your own mod (through code), you can use the code here (LINK TO BE ADDED). This code is also a good starting place to start adding more complex features into your level, which you can do so following the advanced tutorial here (LINK TO BE ADDED).
+If you would like to import your level by making your own mod (through code), you can use the code [here](https://github.com/X-Hax/SA2BModdingGuide/blob/master/Level%20Editing/Level%20Replacement%20(easy%20method).cpp). This code is also a good starting place to start adding more complex features into your level, which you can do so following the advanced tutorial here (LINK TO BE ADDED).
