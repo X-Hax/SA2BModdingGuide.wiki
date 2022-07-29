@@ -31,7 +31,7 @@
 * **[[Stage Animation List]]**
 
 **[[Level Modding]]**
-* **[[Level Modding Tutorial]]**
+* **[[Basic Level Modding]]**
 
 **[[Cutscenes]]**
 * **[[Cutscene Character Model Structures]]**
