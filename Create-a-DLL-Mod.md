@@ -11,8 +11,6 @@ _Note: You only need the toolkit (the latest is v142), the SDK and the debugger.
 
 ## 2. Set up the DLL Project
 
-Now we need to create an empty dll.
-
 1. Click on "Create a new project" on the starting page. If there's no starting page, click on "File" then "New project".
 
 ![Example of step 1](https://user-images.githubusercontent.com/32032763/85239530-6ab88c80-b434-11ea-9d25-4c84d7922418.jpg)
@@ -35,7 +33,7 @@ The Mod Loader includes contain the location of a lot of SA2 functions and varia
 
 1. Open the `programming` folder that is shipped with the [Mod Loader](http://mm.reimuhakurei.net/sa2mods/SA2ModLoader.7z).
 2. Copy all files in that folder into your *project folder*.
-3. In Visual Studio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SA2ModLoader.h"`.
+3. In Visual Studio, open `pch.h` __(or `stdafx.h` for older visual studio)__, and add `#include "SA2ModLoader.h"`.
 4. Build the solution ("Build" in the top panel -> "Build Solution") to check if it works.
 
 If compilation fails be sure that:
@@ -44,15 +42,15 @@ If compilation fails be sure that:
 
 If it still doesn't work, please tell us on [Discord](https://discord.com/invite/gqJCF47).
 
-## 4. Create the Entry Points
+## 4. Adding in your own custom code.
 
-You have everything needed for the dll, now we just need to provide the entry points.
+Now that we have finished setting up our dll project, you can begin coding.
 
-In Visual Studio, add a new cpp file in the "Source Files" filter.
+To do this, in Visual Studio, add a new cpp file in the "Source Files" filter.
 
 ![Screenshot of how to add a cpp file to the Source Files filter](https://user-images.githubusercontent.com/32032763/85241568-82940e80-b43c-11ea-828a-80b1906a3854.jpg)
 
-Name it whatever you want, and then put the code below. 
+Name it whatever you'd like, and to start programming, copy and paste this basic boilerplate code:
 
 ```
 #include "pch.h"
@@ -85,7 +83,17 @@ extern "C"
 }
 ```
 
-And it is done, you can now build the solution again and it will output a valid DLL.
+Notes: These functions are not all mandatory, and you can choose which you'd like to include in your mod. If you have experience
+programming with c++, you can treat the "Init" function like the main function, and your code will start executing from there.
+If your code needs to repeat, or is specific to game input, please use some of the other functions.
+
+By default, the "Init" method runs when you first run the game.
+
+If you would like to print any debug messages for easier development, use the "PrintDebug(char* message)" method, which is included
+from your pch.h.
+
+Once you are done programming, you are ready to build your mod. To do this, go to "Build -> Build Solution," and in your file explorer,
+find your output near your project folder. You only need the dll, so you can ignore any other generated files.
 
 To test if it works, you can add `ScoreP1 += 1;` in the "OnFrame" function and it will, every frame, increase the score by one.
 
