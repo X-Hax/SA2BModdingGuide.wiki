@@ -1,5 +1,7 @@
 Most characters in Sonic Adventure 2 share a similar node structure for their models. Below is a general list of what can be found for each player character's node lists.
 
+Bones with an asterisk (*) after them indicate the game using them for automatic animation, such as character leaning, head & eye animation.
+
 * [Speed/Hunting and Tails](#speedhunting-type-characters-and-tails)
 * [Eggman](#eggman)
 * [Mech Eggman](#mech-eggman)
@@ -43,7 +45,7 @@ Most characters in Sonic Adventure 2 share a similar node structure for their mo
 |31|Chest node (Parent)|
 |32|Chest node (middle)|
 |33|Head + Arms node (Parent)|
-|34|Head + Arms node (Parent 2)|
+|34*|Head + Arms node (Parent 2)|
 |35|Left Arm (Parent, contains arm array)|
 |36|Left Arm (Parent 2)|
 |37|Left Arm node (base)|
@@ -52,16 +54,16 @@ Most characters in Sonic Adventure 2 share a similar node structure for their mo
 |40|Left hand (Parent)|
 |41|Left hand (Parent 2)|
 |42|Left Hand|
-|43|Face node (Parent)|
+|43*|Face node (Parent)|
 |44|Face node (Parent 2)|
 |45|Face node (Parent 3)|
 |46|Muzzle (Parent)|
 |47|Muzzle (Brain, in Chaos Zero's case)|
 |48|Head (Parent)|
 |49|Head|
-|50|Right eye (Parent)|
+|50*|Right eye (Parent)|
 |51|Right eye|
-|52|Left eye (Parent)|
+|52*|Left eye (Parent)|
 |53|Left eye|
 |54|Right Arm (Parent, contains arm array)|
 |55|Right Arm (Parent 2)|
