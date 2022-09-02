@@ -18,7 +18,7 @@ The base pointer for SA2B is 0x8125FE60
 |1C|Pointer|Tails' tails|
 |20|Pointer|Upgrade list|
 |24|Pointer|Texture animation information|
-|28||Drop shadow control. A value of 01 allows the character drop shadows to be rendered over updated geometry. (SA2B only)|
+|28|UINT32|Drop shadow control. A value of 01 allows the character drop shadows to be rendered over updated geometry. (SA2B only)|
 
 ## Upgrade List
 The upgrade list is constant throughout the game. To work around a technical limitation with the character models in SA2B, Mech Tails and Mech Eggman were given an upgrade slot each for their windshields, as they would have problems rendering otherwise.
