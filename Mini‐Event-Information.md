@@ -7,7 +7,7 @@ The contents of these files can be broken down as follows:
 
 |Offset|Type|Description|
 |-|-|-|
-|0|UINT32|An indicator of the characters in the scene. Can be 01 (Sonic), 02 (Shadow), 03 (Sonic and Shadow), 10 (Knuckles), 20 (Rouge), 30 (Knuckles and Rouge), 80 (Mech Eggman)|
+|0|UINT32|Character flags|
 |4|Pointer|Camera information|
 |8|Pointer|Sonic's pointer array|
 |C|Pointer|Shadow's pointer array|
