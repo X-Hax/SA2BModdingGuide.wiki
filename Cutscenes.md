@@ -100,7 +100,8 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the video begins to play|
-|4|Char Array [4]|Video tint settings, in ARGB format|
+|4|INT16|Video Type. 0 is m1v, and 1 is SFD|
+|6|INT16|Unknown|
 |8|Float|Depth value. A higher value means the video overlay will be pushed further away from the screen|
 |C||Overlay control. A value of 01 FF represents a screen overlay, while 02 00 places the video over a mesh in the scene|
 |10|Text|Name of the video file that's to be loaded|
