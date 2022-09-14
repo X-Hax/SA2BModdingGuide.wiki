@@ -72,7 +72,8 @@ Information starting at 0x9800 denotes any screen effects that occur within the 
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the screen information takes effect|
-|4|UINT32|Fade control. 1 is a fade, while 2 is a hard cut|
+|4|Byte|Fade control. 1 is a fade, while 2 is a hard cut|
+|5|Char Array [3]|Null|
 |8|Char Array [4]|ASCII color (ARGB)|
 
 ## Object Lighting Information
@@ -103,7 +104,9 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |4|INT16|Video Type. 0 is m1v, and 1 is SFD|
 |6|INT16|Unknown|
 |8|Float|Depth value. A higher value means the video overlay will be pushed further away from the screen|
-|C||Overlay control. A value of 01 FF represents a screen overlay, while 02 00 places the video over a mesh in the scene|
+|C|Byte|Overlay control. A value of 01 represents a screen overlay, while 02 places the video over a mesh in the scene|
+|D|Byte|Unknown|
+|E|INT16|Null|
 |10|Text|Name of the video file that's to be loaded|
 
 # EXXXX_1-J Information
