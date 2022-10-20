@@ -3,6 +3,7 @@
 ***
 
 **[[Setting up a mod|Set-up-your-mod]]**
+* **[[Mod Dependencies]]**
 * **[[Create a DLL Mod]]**
 * **[[Command Lines]]**
 
