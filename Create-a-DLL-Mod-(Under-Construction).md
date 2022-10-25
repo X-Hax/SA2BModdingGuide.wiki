@@ -1,3 +1,5 @@
+UPDATE 10/25/2022: there is now a [SA2B Mod Template](https://github.com/X-Hax/SA2B-Mod-Template) that you can now simply clone and begin coding. Much easier setup with dependencies included!
+
 If you want to have more control over the game, you can compile a c++ DLL to modify or call the game's own code easily. This tutorial will go through the most basic method to get a DLL running.
 
 Note that if you just want to replace assets or change level geometry for example, you do not need a DLL.
