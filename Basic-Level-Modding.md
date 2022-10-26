@@ -1,6 +1,7 @@
 In this tutorial you will learn how to download or create your own map from scratch to import into Sonic Adventure 2. With this tutorial, you will also learn how to take existing Sonic Adventure 1 & 2 maps and update them (which is easier than making a new one). Note that this tutorial will only go over basic level editing including geometry and textures, but does not include how to add objects, enemies, rails, loops, or bosses. For this tutorial, **you do not need to know how to code.** However, if you're interested in learning more and making more complex levels, you will need code, so please join the official X-Hax discord [here](https://discord.gg/gqJCF47) for help.
 
-[Video Tutorial](https://www.youtube.com/watch?v=eVPPCSMSWr4)
+[Sonic Adventure 2 Level Modding Video Series](https://youtube.com/playlist?list=PLjLHUnxroict_8mOXWpa5Mifoc-xluVXE)
+[Video for This Tutorial](https://www.youtube.com/watch?v=eVPPCSMSWr4)
 
 ## Requirements
  - [SATools](https://github.com/X-Hax/sa_tools/blob/master/README.md) - A Sonic Adventure modding toolset
