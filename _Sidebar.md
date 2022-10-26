@@ -1,22 +1,22 @@
-**[[Introduction|Home]]**
+**[[Home]]**
+
+***
+**Getting Started**
+* **[[Create a Mod|Create a DLL Mod]]**
+* **[[Create a Mod Folder|Setting-up-Your-Mod-Folder]]**
+* **[[Add Mod Dependencies|Mod Dependencies]]**
+* **[[Command Line Tool|Command Lines]]**
 
 ***
 
-**[[Setting up Your Mod Folder|Setting-up-Your-Mod-Folder]]**
-* **[[Mod Dependencies]]**
-* **[[Create a DLL Mod]]**
-* **[[Command Lines]]**
-
-***
-
-**[[Useful Lists]]**
+**Useful Lists**
 * **[[File Formats]]**
-* **[[List of Character Model IDs]]**
-* **[[List of Character Animation IDs]]**
-* **[[List of Character Actions]]**
-* **[[List of Texture Archives]]**
-* **[[List of Cutscenes]]**
-* **[[LandTable List]]**
+* **[[Character Model IDs]]**
+* **[[Character Animation IDs]]**
+* **[[Character Actions]]**
+* **[[Texture Archives]]**
+* **[[Cutscenes]]**
+* **[[Levels]]**
 
 **[[Sound Modding Central]]**
 * **[[ADX Music List]]**
