@@ -15,10 +15,8 @@
 * **[[File Formats]]**
 * **[[Cutscenes]]**
 
-## **[[Sound Modding Central]]**
-* **[[ADX Music List]]**
-* **[[AFS Voice List]]**
-* **[[Sound Effects]]**
+## **Level Modding**
+* **[[Basic Level Modding]]**
 
 ## **[[Texture Modding]]**
 * **[[Texture Tips & Tricks]]**
@@ -28,8 +26,10 @@
 * **[[Animation Data Lists]]**
 * **[[Stage Animation List]]**
 
-## **[[Level Modding]]**
-* **[[Basic Level Modding]]**
+## **[[Sound Modding Central]]**
+* **[[ADX Music List]]**
+* **[[AFS Voice List]]**
+* **[[Sound Effects]]**
 
 ## **[[Cutscenes|Cutscene Info]]**
 * **[[Cutscene Character Model Structures]]**
