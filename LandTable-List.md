@@ -23,7 +23,7 @@ When the Tools Hub extracts landtable data, it places the files within the level
 |objLandTable0021|Sand Ocean|stg21_SandOcean||
 |objLandTable0022|Crazy Gadget|stg22_CrazyGadget||
 |objLandTable0022_uv|Crazy Gadget Animated Texture Segments||
-|objLandTable0022_x|Crazy Gadget Glowing X Marks|SA2B Only|
+|objLandTable0022_x|Crazy Gadget Glowing X Marks||SA2B Only|
 |objLandTable0023|Hidden Base|stg23_HiddenBase||
 |objLandTable0024|Eternal Engine|stg24_EternalEnginE||
 |objLandTable0024_Poison|Eternal Engine Acid Segments||
@@ -88,7 +88,7 @@ When the Tools Hub extracts landtable data, it places the files within the level
 |objLandTableLobby0dk|Chao World Lobby (Dark Garden and Kindergarten unlocked)|Chao\stg_lobby||
 |objLandTableLobbyh0k|Chao World Lobby (Hero Garden and Kindergarten unlocked)|Chao\stg_lobby||
 |objLandTableLobbyhdk|Chao World Lobby (Everything unlocked)|Chao\stg_lobby||
-|objLandTableLobby|Chao World Lobby (Everything unlocked)|This is an earlier version with opaque stairs and no space background, 2012 port only|
+|objLandTableLobby|Chao World Lobby (Everything unlocked)||This is an earlier version with opaque stairs and no space background, 2012 port only|
 |objLandTableDark|Dark Garden|Chao\stg_dark||
 |objLandTableHero|Hero Garden|Chao\stg_hero||
 |objLandTableNeut|Neutral Chao Garden|Chao\stg_neut||
@@ -105,5 +105,5 @@ When the Tools Hub extracts landtable data, it places the files within the level
 |objLandTableKinderHe|Chao Kindergarten Health Center||
 |objLandTableKinderHo|Chao Kindergarten Exterior||
 |objLandTableKinderPr|Chao Kindergarten Principal's Office||
-|objLandTableKinderLi|Chao Kindergarten Library|Unused|
-|objLandTableKinderPl|Chao Kindergarten Playground|Unused|
+|objLandTableKinderLi|Chao Kindergarten Library||Unused|
+|objLandTableKinderPl|Chao Kindergarten Playground||Unused|
