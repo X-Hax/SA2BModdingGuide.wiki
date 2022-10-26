@@ -1,6 +1,6 @@
 # Welcome to the SA2 Modding Guide!
 
-<p align=justify>This guide aims at helping you through the modding process of Sonic Adventure 2. You will find useful information, <a href="https://github.com/X-Hax/SA2BModdingGuide">code samples</a> and tutorials. Note that this wiki is new-born, and so most of the content seen on the Sonic Retro wiki (SCHG) is not yet available here.</p>
+This guide aims at helping you through the modding process of Sonic Adventure 2. You will find useful information, <a href="https://github.com/X-Hax/SA2BModdingGuide">code samples</a> and tutorials. Note that this wiki is new-born, and so most of the content seen on the Sonic Retro wiki (SCHG) is not yet available here.
 
 ## Communities
 If you wish to join the discord server for Sonic Adventure modding, click [here](https://discord.gg/gqJCF47).
