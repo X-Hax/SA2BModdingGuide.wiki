@@ -1,7 +1,7 @@
 ## Introduction
 ### Welcome to SA2 DLL modding!
 
-Through writing your own code and building a DLL, you can have incredible control over the game and will be able to add new features, enemies, and more to the game. The possibilities are endless! As an example of what you can do, current DLL mods have been able to overhaul physics for the entire sonic cast, have been able to modify and upgrade existing levels through music, texture, and geometry changes, and can be used to bring more modern sonic features (such as the boost!) to Sonic Adventure 2.
+By writing your own code and building a DLL, you can have incredible control over the game and will be able to add new features, enemies, and more to the game. The possibilities are endless! As an example of what you can do, current DLL mods have been able to overhaul physics for the entire sonic cast, have been able to modify and upgrade existing levels through music, texture, and geometry changes, and can be used to bring more modern sonic features (such as the boost!) to Sonic Adventure 2.
 
 **In this tutorial, you will learn how to get started on writing your very own SA2 DLL mod, and learn some of the basic features of the included libraries to get a better handle on manipulating the game.**
 
