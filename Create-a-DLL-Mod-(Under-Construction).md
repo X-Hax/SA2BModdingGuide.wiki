@@ -56,18 +56,18 @@ Most importantly, make sure to join the [X-Hax Discord](https://discord.gg/gqJCF
 ### HelperFunctions
 HelperFunctions is an object that you get access to in the Init function, that excels at helping you set up things before levels or events start. For instance, HelperFunctions has a method called 'RegisterStartPosition' that can set Sonic's spawn point for a given level, including where you want multiplayer spawns to be.
 
-### Built-in Enumerations and Variables
+### Built-in Enumerations, Variables, and Methods
 The included .h files give you access to many important enumerations and variables that allow you to interface with the game with ease. Simply type them in and begin to code!
 
-'**ScoreP1**' is a built in variable that keeps track of the player's current score, which you can add to or subtract from at any time. The mod template by default adds 100 points every frame so you can see if your mod is working.
+'**ScoreP1**' is a built-in variable that keeps track of the player's current score, which you can add to or subtract from at any time. The mod template by default adds 100 points every frame so you can see if your mod is working.
 
-'**GameState**' is a built in variable that signifies what state the game is in, whether it is in a level, in a menu, or if a 'levelRestart' just started. GameState comes with its own enumeration, meaning you can change the GameState by writing out one of many given GameStates. For example, if you wanted to kill sonic (good for setting up simple death zones), you can write this simple script:
+'**GameState**' is a built-in variable that signifies what state the game is in, whether it is in a level, in a menu, or if a 'levelRestart' just started. GameState comes with its own enumeration, meaning you can change the GameState by writing out one of many given GameStates. For example, if you wanted to kill sonic (good for setting up simple death zones), you can write this simple script:
 ```
 if (sonic does something bad) {
    GameState = GameStates_NormalRestart;
 }
 ```
-'**CurrentLevel**' is built in variable that signifies what level is currently loaded. Great for if statements! Also comes with its own enumeration for ease of use.
+'**CurrentLevel**' is built-in variable that signifies what level is currently loaded. Great for if statements! Also comes with its own enumeration for ease of use.
 ```
 // Free points for playing City Escape!
 if (CurrentLevel == LevelIDs_CityEscape) {
@@ -75,8 +75,38 @@ if (CurrentLevel == LevelIDs_CityEscape) {
 }
 ```
 
-'**MainCharObj1**' is a built in variable that represents sonic, or the playable character. Change the 1 to a 2 for the second player. 
-## (Old) Manually create your own project
+'**MainCharObj1**, **MainCharObj2**, and **MainCharData2**' are built-in variables that represents the current playable character(s). You can use this to get current position, speed, etc. These objects usually come in pointer form, so to access player 1, you need to specify an index.
+```
+// Get player 1's y position
+MainCharObj1[0]->position.y
+```
+
+Find and Ctrl+Click into 'SAModLoader.h' and 'SA2Enums.h,' 'SA2Structs.h,' and 'SA2Variables.h' for more information!
+
+## Building your Mod
+Once you've added a feature or some code that you would like to now try out, you can build your code by setting your build to 'Release x86,' and clicking "Build -> Build my-mod" or by pressing Ctrl+B on your keyboard.
+
+![image](https://user-images.githubusercontent.com/80438344/197946794-d863d597-b46a-49e7-a468-05352ab14111.png)
+
+![image](https://user-images.githubusercontent.com/80438344/197946894-b8be8d6f-66af-4d8e-8351-82b7fb302543.png)
+> **Note**: There should be no difference between 'Build' and 'Build Solution.'
+
+## Deploying your code
+Before you deploy your code, it is important to set up your mod folder. The template comes with a prebuilt "Example Mod Folder," so to start, make sure you click and drag that into your SA2 Install, inside of the "mods" folder. Once you do that, feel free to change the name, and edit the mod.ini to better fit your mod. 
+
+Once you've built your code, it will compile and build a DLL in your 'Release' folder, along with some other files. The DLL file is the only file you need, so to deploy your code, all you need to do is simply drag and drop that DLL file into the mod folder you set up. For a simpler work flow, I recommend keeping a shortcut to your mod folder in your 'Release' folder, so that deploying your code is much easier.
+
+## Playing your mod
+Once you've setup a mod folder and deployed your code, all that's left to do is play it! So open the Sonic Adventure 2 Mod Manager, enable your mod, hit 'Save,' and play! If the game crashes, double check your code, and if all else fails, visit the [X-Hax Discord](https://discord.gg/gqJCF47) for troubleshooting help.
+
+One common problem is file structure inside of your mod folder. Here are a few things to check:
+* Make sure the DLL name is the same as the DLL name specified in the mod.ini.
+* Make sure any assets used by your mod are in the correct places. (Most assets need to be put into a "gd_PC" folder inside of your mod, and texture paks need to be in "gd_PC/PRS")
+* Some mods can conflict with eachother, so if all else fails, try disabling all other mods but yours for testing.
+
+Happy modding!
+---
+# (Old Tutorial) Manually setup your own project
 1. Click on "Create a new project" on the starting page. If there's no starting page, click on "File" then "New project".
 
 ![Example of step 1](https://user-images.githubusercontent.com/32032763/85239530-6ab88c80-b434-11ea-9d25-4c84d7922418.jpg)
@@ -149,7 +179,7 @@ extern "C"
 }
 ```
 
-Notes: These functions are not all mandatory, and you can choose which you'd like to include in your mod. If you have experience
+> Notes: These functions are not all mandatory, and you can choose which you'd like to include in your mod. If you have experience
 programming with c++, you can treat the "Init" function like the main function, and your code will start executing from there.
 If your code needs to repeat, or is specific to game input, please use some of the other functions.
 
