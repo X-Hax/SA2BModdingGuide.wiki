@@ -104,6 +104,9 @@ One common problem is file structure inside of your mod folder. Here are a few t
 * Make sure any assets used by your mod are in the correct places. (Most assets need to be put into a "gd_PC" folder inside of your mod, and texture paks need to be in "gd_PC/PRS")
 * Some mods can conflict with eachother, so if all else fails, try disabling all other mods but yours for testing.
 
+## Publishing your mod
+There are many ways to share mods with friends, but one of the best ways is to upload the mod to the [Sonic Adventure 2 Game Banana](https://gamebanana.com/games/5855). Just make sure your mod works before uploading!
+
 Happy modding!
 ---
 # (Old Tutorial) Manually setup your own project
