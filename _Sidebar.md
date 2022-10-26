@@ -1,13 +1,10 @@
 # **[[Home]]**
 
-***
 ## **Getting Started**
 * **[[Create a Mod|Create a DLL Mod]]**
 * **[[Create a Mod Folder|Setting-up-Your-Mod-Folder]]**
 * **[[Add Mod Dependencies|Mod Dependencies]]**
 * **[[Command Line Tool|Command Lines]]**
-
-***
 
 ## **Useful Lists**
 * **[[Levels]]**
