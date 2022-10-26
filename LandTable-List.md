@@ -1,6 +1,6 @@
 When the Tools Hub extracts landtable data, it places the files within the level's folder. All landtables were given internal names, which is what was used for the new extraction process. The following is a list of all landtable names present within the game, along with their contents.
 |Name|Description|Data Folder Path|Notes|
-|-|-|-|
+|-|-|-|-|
 |objLandTable0000|Basic Test|stg00_basictest|SA2B Only|
 |objLandTable0003|Green Forest|stg03_Jungle||
 |objLandTable0004|White Jungle|stg04_FogJungle||
