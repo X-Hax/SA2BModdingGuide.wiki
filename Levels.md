@@ -98,10 +98,10 @@ When the Tools Hub extracts landtable data, it places the files within the level
 |objLandTableRaceDark|Dark Chao Race||
 |objLandTableRaceHero|Hero Chao Race||
 |objLandTableChaoKarate|Chao Karate|Chao\stg_karate|SA2B Only|
-|objLandTableKinderBl|Chao Kindergarten Black Market|SA2B Only|
+|objLandTableKinderBl|Chao Kindergarten Black Market||SA2B Only|
 |objLandTableKinderCl|Chao Kindergarten Classroom||
 |objLandTableKinderCo|Chao Kindergarten Commons|Chao\stg_kinder||
-|objLandTableKinderFo|Chao Kindergarten Fortuneteller's Room|SA2B Only|
+|objLandTableKinderFo|Chao Kindergarten Fortuneteller's Room||SA2B Only|
 |objLandTableKinderHe|Chao Kindergarten Health Center||
 |objLandTableKinderHo|Chao Kindergarten Exterior||
 |objLandTableKinderPr|Chao Kindergarten Principal's Office||
