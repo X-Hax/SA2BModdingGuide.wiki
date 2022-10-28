@@ -88,7 +88,7 @@ When the Tools Hub extracts landtable data, it places the files within the level
 |objLandTableLobby0dk|Chao World Lobby (Dark Garden and Kindergarten unlocked)|Chao\stg_lobby||
 |objLandTableLobbyh0k|Chao World Lobby (Hero Garden and Kindergarten unlocked)|Chao\stg_lobby||
 |objLandTableLobbyhdk|Chao World Lobby (Everything unlocked)|Chao\stg_lobby||
-|objLandTableLobby|Chao World Lobby (Everything unlocked)||This is an earlier version with opaque stairs and no space background, 2012 port only|
+|objLandTableLobby|Chao World Lobby (Everything unlocked)||UNUSED. This was a prototype with opaque stairs and no space background|
 |objLandTableDark|Dark Garden|Chao\stg_dark||
 |objLandTableHero|Hero Garden|Chao\stg_hero||
 |objLandTableNeut|Neutral Chao Garden|Chao\stg_neut||
