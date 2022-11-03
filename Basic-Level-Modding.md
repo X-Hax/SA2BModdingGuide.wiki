@@ -6,7 +6,7 @@ In this tutorial you will learn how to download or create your own map from scra
 
 ## Requirements
  - [SATools](https://github.com/X-Hax/sa_tools/blob/master/README.md) - A Sonic Adventure modding toolset
- - [Blender](https://www.blender.org/download/) - A 3D editor
+ - [Blender](https://www.blender.org/download/) - A 3D editor (BLENDER 3+ REQUIRED)
  - [SA2ModLoader](https://gamebanana.com/tools/6333) - Necessary to load our level
  - [My Level Mod](https://gamebanana.com/tools/10041) - A mod that makes importing levels easier
  - [BlenderSASupport](https://github.com/Justin113D/BlenderSASupport/archive/master.zip) - A Blender addon to add Sonic Adventure support
