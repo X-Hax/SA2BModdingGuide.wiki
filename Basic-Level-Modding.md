@@ -1,34 +1,34 @@
-In this tutorial you will learn how to download or create your own map from scratch to import into Sonic Adventure 2. With this tutorial, you will also learn how to take existing Sonic Adventure 1 & 2 maps and update them (which is easier than making a new one). Note that this tutorial will only go over basic level editing including geometry and textures, but does not include how to add objects, enemies, rails, loops, or bosses. For this tutorial, **you do not need to know how to code.** However, if you're interested in learning more and making more complex levels, you will need code, so please join the official X-Hax discord [here](https://discord.gg/gqJCF47) for help.
+# Introduction
+Welcome to the Basic Level Modding tutorial!
 
-[Sonic Adventure 2 Level Modding Video Series](https://youtube.com/playlist?list=PLjLHUnxroict_8mOXWpa5Mifoc-xluVXE)
+In this tutorial, you will learn how to create a level for Sonic Adventure 2 either from scratch or using a map downloaded from the internet. Using the modding tools listed below, you will create a simple level with custom geometry, textures, and collision. To add more advanced features to your level, such as rails, loops, enemies, and more, please visit the Advanced Level Modding tutorial (Coming Soon).
 
-[Video for This Tutorial](https://www.youtube.com/watch?v=eVPPCSMSWr4)
+### Estimated Time: **20-30 Minutes** (It will get faster once you learn)
+
+If you need help at any point in the tutorial, feel free to visit the [X-Hax Discord](https://discord.gg/gqJCF47) and leave questions there.
+
+## Youtube Links
+* [How to Create a Basic Level for Sonic Adventure 2](https://www.youtube.com/watch?v=eVPPCSMSWr4)
+* [Sonic Adventure 2 Level Modding Video Series](https://youtube.com/playlist?list=PLjLHUnxroict_8mOXWpa5Mifoc-xluVXE)
 
 ## Requirements
- - [SATools](https://github.com/X-Hax/sa_tools/blob/master/README.md) - A Sonic Adventure modding toolset
+Please download and install these tools before you start:
+ - [SATools](https://github.com/X-Hax/sa_tools/blob/master/README.md) - The Sonic Adventure modding toolkit
  - [Blender](https://www.blender.org/download/) - A 3D editor (BLENDER 3+ REQUIRED)
- - [SA2ModLoader](https://gamebanana.com/tools/6333) - Necessary to load our level
- - [My Level Mod](https://gamebanana.com/tools/10041) - A mod that makes importing levels easier
- - [BlenderSASupport](https://github.com/Justin113D/BlenderSASupport/archive/master.zip) - A Blender addon to add Sonic Adventure support
+ - [SA2ModLoader](https://gamebanana.com/tools/6333) - Mod loader that will run our mod
+ - [My Level Mod](https://gamebanana.com/tools/10041) - A custom level template mod that makes importing levels easy
+ - [BlenderSASupport](https://github.com/Justin113D/BlenderSASupport/archive/master.zip) - A Blender addon to add Sonic Adventure support. (install guide in tutorial)
 
 ## Preparation
-Before you begin creating a level, you need to prepare the textures you would like to use in your level. Sonic Adventure uses **PRS** and **PAK** files for storing and accessing textures, so to make your textures compatible with Sonic Adventure, the first thing you should do is open SAToolsHub. There, open the texture editor by clicking the icon on the right.
+Before you start creating your level, its important that you prepare the textures that you would like to use in your level. To do this, we will be using the "Texture Editor" included in the SA Tools Hub. In this tutorial, you have two options: if you would like to save time, you can use an existing texture pack that's in the game, or you create your own from scratch. 
 
-*Note: It's also recommended that you create a project in SAToolsHub for easy access to game files. This will export game textures to more accessible formats, and rip many assets out of the game for you to use, including Sonic's model. For this tutorial it is not required, but very helpful.*
+Begin by opening the SA Tools Hub, and then opening the "Texture Editor" on the right. Then, move on to the option below you would like to use.
 
 ![SaToolsHub Window](https://user-images.githubusercontent.com/80438344/181170528-58752200-03d6-4c40-930c-b39088f2bea3.png)
 
-Each level in Sonic Adventure 2 uses its own texture pack, so to create a texture pack for our level, we will be using the texture editor.
+> **Note:** While optional for this tutorial, you can get access to more in-game assets by creating a "project" in SA Tools through clicking on "New Project." This will rip many assets from the game, such as Sonic's model, existing level files, and more. Also, throughout the tutorial, you will hear terms such as "PRS" and "PAK," which are just proprietary file formats Sonic Adventure uses for textures.
 
-### Creating a Custom Texture Pack
-
-To create your own custom texture pack, select "**File -> New -> PAK**." This will let your texture pack use HD textures. Then, to add a texture, click on the "Add" button on the bottom left, and you can choose any png or jpg to act as a texture. 
-
-![Texture Editor Window, Creating a new pack](https://user-images.githubusercontent.com/80438344/181170567-d8d7b80f-553f-42ac-885c-2717eb46a82a.png)
-
-Once finished, select "**File -> Export Texture Pack**" and choose a place to store your textures.
-
-### Using an Existing SA Texture Pack
+### (Option 1) Using an Existing Texture Pack
 
 To use an existing texture pack, select "**File -> Open**" and navigate to the 'resources\gd_PC' folder in your Sonic Adventure 2 install (*Should be "C:\Program Files (x86)\Steam\steamapps\common\Sonic Adventure 2\resource\gd_PC"*). 
 
@@ -36,32 +36,42 @@ Then, select any file named "landtx##.prs." The ##'s correlate with Sonic Advent
 
 ![Texture Editor Window, Using an existing pack](https://user-images.githubusercontent.com/80438344/181170626-01e9f186-28a5-4f3c-aa16-5b26057c5519.png)
 
-Once finished, select "**File -> Export Texture Pack**" and choose a place to store your textures.
+Once finished, store textures for blender by selecting "**File -> Export Texture Pack**." Then, to store for use in Sonic Adventure 2, select "**File -> Save As -> PAK.**" Feel free to use whatever names you like.
+
+### (Option 2) Creating a Custom Texture Pack
+
+To create your own custom texture pack, select "**File -> New -> PAK**." This will let your texture pack use HD textures. Then, to add a texture, click on the "Add" button on the bottom left, which allows you to choose any png or jpg to act as a texture. 
+
+![Texture Editor Window, Creating a new pack](https://user-images.githubusercontent.com/80438344/181170567-d8d7b80f-553f-42ac-885c-2717eb46a82a.png)
+
+Once finished, store textures for blender by selecting "**File -> Export Texture Pack**." Then, to store for use in Sonic Adventure 2, select "**File -> Save As -> PAK.**" Feel free to use whatever names you like.
 
 ## Creating / Editing a Level
 Now that you have your textures prepared, you can begin creating a level by opening Blender. If you haven't already, install the SABlenderSupport addon by selecting "**Edit -> Preferences**," then clicking "**Add-ons**" on the left. Then, click "**install**," and select the SABlenderSupport ZIP file that you downloaded. In the addon preferences, you can also add the path to your SATools installation for easy access to SATools, which you can input in the SABlenderSupport addon info in that same tab. 
 
 ![Blender, Addon info](https://user-images.githubusercontent.com/80438344/181170719-2bbf1ba3-2ce8-4bde-8504-c8668c124cc7.png)
 
-Once the addon is installed, Blender can now import and export Sonic Adventure files. These files will start with either **.sa1**, **.sa2**, or .**sa2b**, and end with either **mdl** or **lvl**. "**mdl**" stands for model, and is used for characters, enemies, and objects. "**lvl**" stands for level, and stores information about level geometry, start and end locations, texture index (we will see later), and much more.
+Once the addon is installed, Blender can now import and export Sonic Adventure files. These files will start with either **.sa1**, **.sa2**, or .**sa2b**, and end with either **mdl** or **lvl**. "**mdl**" stands for model, and is used for characters, enemies, and objects. "**lvl**" stands for level, and stores information about level geometry, textures, and much more.
 
-If you would like to create a new level from scratch, you can begin modeling a level as you would normally in blender. If you're downloading a map from online, you can import it into blender by selecting "**File -> Import**." If you'd like to update or use an existing map, you can import it into blender by selecting "**File -> Import -> Sonic Adv. lvl (.*lvl)**," which will automatically complete the next following steps, making it the simplest choice.
+If you would like to create a new level from scratch, you can begin modeling a level as you would normally in blender. If you're downloading a map from online, you can import it into blender by selecting "**File -> Import**." If you'd like to update or use an existing Sonic Adventure map, you can import it into blender by selecting "**File -> Import -> Sonic Adv. lvl (.*lvl)**." Importing Sonic Adventure levels also automatically completes a few steps, making it an easy option.
 
-*Note: Sonic Adventure and its modding capabilities are currently limited. Modern maps may not work in ways that you might expect, and depending on complexity, collision may not work correctly.*
+> **Note:** Sonic Adventure and its modding capabilities are currently limited. Modern maps may not work in ways that you might expect, and depending on complexity, collision may not work correctly.
 
 ### Scaling
-Make sure your level is scaled properly! Modern maps imported into sonic adventure 2 tend to be either too small, or too big- so to scale your level, it is a good practice to import the sonic model into your level temporarily to get a good feeling of scale. You can do this by selecting "**File -> Import -> Sonic Adv. model (.\*mdl)**," and importing sonic, which you can find in your SATools project folder, under "*figure\bin\sonicmdl\0.sa2mdl*" (**OPTIONAL**)
+Once you've created or imported a level, its time to scale it! Compared to Sonic Adventure 2, Modern tend to be either too big or too small- so to scale your level, you can create a model cube to help visualize how big Sonic is. So create a cube, and make the dimensions 3m long, 3m wide, and 5m high. Then, to scale your level, select all the meshes by pressing "A" on your keyboard, and scale by pressing "S" and moving your mouse.
 
 ![Blender, Scaling your model](https://user-images.githubusercontent.com/80438344/181170758-118861dd-7ca6-444c-9207-cabeebe6e298.png)
 
-If you haven't or don't want to create an SATools project, you can also create a cube to emulate sonic. He is about 5.5 m blender units tall, and 3 m blender units wide and long. The roads on city escape are about 40 m blender units wide, so if you're making hallways, this is a good place to start.
+> **Optional:** Sometimes, for a more accurate picture, people prefer importing Sonic's actual model into the level, which is ripped when you create a project in SA Tools. To do this, select "**File -> Import -> Sonic Adv. model (.\*mdl)**," and import Sonic, who should be under "*yourprojectfolder\figure\bin\sonicmdl\0.sa2mdl*"
 
-With sonic imported, you can scale your map accordingly by selecting the meshes you would like to scale, and clicking "S" on the keyboard.
+> **Note:** To give you a better sense of scale, the roads in City Escape are about 40m wide, and with a full jump, Sonic can just barely get on top of a cube that's 25m high.
 
 ### Texturing
-In order to texture your level, you need to do so through the BlenderSASupport Addon to make the textures work with SA2. To start, open the addon by pressing N on your keyboard to open the sidebar and clicking "**SA Tools**," or by going to "**Scene Properties -> SA Scene Information**" on the right side.
+To texture our level, we're going to use the "SA Tools" blender side menu. To open it up, press "N" on your keyboard, and click on the "SA Tools" tab.
 
-![Blender,  Addon Interface](https://user-images.githubusercontent.com/80438344/181170794-17031be3-7c0a-4fc9-8777-33bfa05851fa.png)
+> **Optional:** Increase your blender render distance by opening the "View" tab and changing the "End" value to a higher number. Helpful for big levels!
+
+![Blender, Addon Interface](https://user-images.githubusercontent.com/80438344/181170794-17031be3-7c0a-4fc9-8777-33bfa05851fa.png)
 
 With the SA Scene Information Tab open, you can import a texture pack by opening "**Texture List Info**," clicking a hidden arrow on the bottom right, and selecting "**Import SA Tex file**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
 
