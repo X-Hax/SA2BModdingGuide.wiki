@@ -73,13 +73,11 @@ To texture our level, we're going to use the "SA Tools" blender side menu. To op
 
 ![Blender, SA Addon tab](https://user-images.githubusercontent.com/80438344/203245382-d9ef2d3a-d772-4c26-8a0d-735a0f15839e.png)
 
-With the SA Scene Information Tab open, you can import a texture pack by opening "**Texture List Info**," clicking the arrow on the bottom right, and selecting "**Import SA Tex file**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
+With the SA Scene Information Tab open, you can import a texture pack by opening "**Texture List Info**," clicking the arrow on the bottom right, and selecting "**Import SA Tex file**." Once there, find and open the texture pack folder you created, and open "**index.txt**." (Also, click "Enable Level Tools" to help us set collisions later!)
 
 ![Blender,  Import texture pack](https://user-images.githubusercontent.com/80438344/181170825-094f42e1-15a3-48d7-aa4a-15ce7c4d3d78.png)
 
-Then, if everything worked, you should see that a list of textures was created. **Before moving on to the next step**, while you are still in the "SA Scene Information" tab, **make sure the "Enable Level Tools" checkbox is clicked**- this will help us set collisions later.
-
-Note, textures will be set based on their ID in the texture pack index, rather than on the texture name- so it'll be important that you look back at the texture list to find the ID of the texture you want, or by looking back at the index.txt file in your texture pack.
+Then, if everything worked, you should see that a list of textures was created. Note, textures will be set based on their ID in the texture pack index, rather than on the texture name- so **it'll be important that you look back at the texture list to find the ID** of the texture you want, or by looking back at the index.txt file in your texture pack.
 
 To apply a texture to a part of your level, select the mesh(es) you would like to texture. Then, find and open the Quick Edit Menu tab, and enable "Material Quick Edit." From there, expand the "Material Quick Edit" menu, and enable "Texture ID." Then, in the texture id box, input the texture ID you would like to use from your index.txt, and hit "SET." To see your now SET textures, all you need to do is find and open the "Scene Information" tab, and hit "Update Materials."
 
@@ -89,10 +87,8 @@ If you still can't see textures, you may need to enable texture view, which can 
 
 ![Blender,  Render textures](https://user-images.githubusercontent.com/80438344/181170885-5233b094-d88b-4370-99f1-db370bd140b7.png)
 
-> **Note**: Having trouble finding the right texture id? The "Scene Information" tab has you covered! If you widen the menu by clicking and dragging the left side, texture names will be visible alongside their ids. So if you know the name, use the ID there!
-
 ### Setting Collision
-Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Tools addon. To do that, press "**N**" to access the sidebar, and once there, find and open the Quick Edit menu tab. Then, enable the "LandEntry Quick Edit" tab, and hit "SET." By default, the flags "visible" and "solid" are enabled in the menu, so by hitting "SET," you are making your mesh both solid and visible.
+Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Tools addon. To do that, press "**N**" to access the sidebar, and once there, find and open the Quick Edit menu tab. Then, enable the "**LandEntry Quick Edit**" tab, and hit "**SET**." By default, the flags "visible" and "solid" are enabled in the menu, so by hitting "**SET**," you are making your mesh both solid and visible.
 
 > **Note**: You can SET multiple things at once! This means that while you are setting textures, you can also set collision, and vice versa.
 
