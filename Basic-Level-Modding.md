@@ -69,11 +69,11 @@ Once you've created or imported a level, its time to scale it! Compared to Sonic
 ### Texturing
 To texture our level, we're going to use the "SA Tools" blender side menu. To open it up, press "N" on your keyboard, and click on the "SA Tools" tab.
 
-> **Optional:** Increase your blender render distance by opening the "View" tab and changing the "End" value to a higher number. Helpful for big levels!
+> **Optional:** You can increase your blender render distance in the "View" tab, by changing "End" to a higher value. Helpful for big levels!
 
-![Blender, Addon Interface](https://user-images.githubusercontent.com/80438344/181170794-17031be3-7c0a-4fc9-8777-33bfa05851fa.png)
+![Blender, SA Addon tab](https://user-images.githubusercontent.com/80438344/203245382-d9ef2d3a-d772-4c26-8a0d-735a0f15839e.png)
 
-With the SA Scene Information Tab open, you can import a texture pack by opening "**Texture List Info**," clicking a hidden arrow on the bottom right, and selecting "**Import SA Tex file**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
+With the SA Scene Information Tab open, you can import a texture pack by opening "**Texture List Info**," clicking the arrow on the bottom right, and selecting "**Import SA Tex file**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
 
 ![Blender,  Import texture pack](https://user-images.githubusercontent.com/80438344/181170825-094f42e1-15a3-48d7-aa4a-15ce7c4d3d78.png)
 
@@ -81,28 +81,24 @@ Then, if everything worked, you should see that a list of textures was created. 
 
 Note, textures will be set based on their ID in the texture pack index, rather than on the texture name- so it'll be important that you look back at the texture list to find the ID of the texture you want, or by looking back at the index.txt file in your texture pack.
 
-To apply a texture to a part of your level, select a mesh in blender that you would like to texture. Then, on the right side, click the red ball which stands for "**Material Properties**." Once there, hit the "**+ new**" button to create a new material for your mesh. To apply the texture we want, open the "**SA Material Properties**" window and **input the index of the texture you would like to use inside the "Texture ID" box**. Once you've set a texture for one mesh, you'll then be able to reuse previous materials for new meshes clicking the white ball, and selecting a material you've already made from the list.
+To apply a texture to a part of your level, select the mesh(es) you would like to texture. Then, find and open the Quick Edit Menu tab, and enable "Material Quick Edit." From there, expand the "Material Quick Edit" menu, and enable "Texture ID." Then, in the texture id box, input the texture ID you would like to use from your index.txt, and hit "SET." To see your now SET textures, all you need to do is find and open the "Scene Information" tab, and hit "Update Materials."
 
-*Note: Mass applying textures can be made easier with the Quick Edit Menu. Read further in the tutorial for more information.*
+![Blender Addon, Material Quick Edit Menu](https://user-images.githubusercontent.com/80438344/203243053-25351d7e-4a31-4f3e-bdb8-b7c8adbd502a.png)
 
-![Blender,  Apply texture to mesh](https://user-images.githubusercontent.com/80438344/181170861-0c8d88ef-3f49-43e0-a970-9639bd97a4d3.png)
-
-To see your textures in action, **go to the top right of your level editing window**, and **click the arrow shown in the picture**, next to the white spheres. Then, under "**color**," choose "**texture**," and your textures should show! If not, go back to the SA Tools addon and under SA Scene Information, click "Update Materials," and that should update all the materials in your level with the proper textures.
+If you still can't see textures, you may need to enable texture view, which can be done through the mini menu on the top right of your view.
 
 ![Blender,  Render textures](https://user-images.githubusercontent.com/80438344/181170885-5233b094-d88b-4370-99f1-db370bd140b7.png)
 
+> **Note**: Having trouble finding the right texture id? The "Scene Information" tab has you covered! If you widen the menu by clicking and dragging the left side, texture names will be visible alongside their ids. So if you know the name, use the ID there!
+
 ### Setting Collision
-Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Tools addon. To do that, press "**N**" to access the sidebar, and once there, find the "**Quick Edit**" menu. The Quick Edit Menu is designed to help you edit the Sonic Adventure properties of meshes quickly and effectively, including setting many important flags, textures, and more!
+Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Tools addon. To do that, press "**N**" to access the sidebar, and once there, find and open the Quick Edit menu tab. Then, enable the "LandEntry Quick Edit" tab, and hit "SET." By default, the flags "visible" and "solid" are enabled in the menu, so by hitting "SET," you are making your mesh both solid and visible.
 
-![Blender,  Quick Edit Menu](https://user-images.githubusercontent.com/80438344/181170922-be3808c7-2d49-461e-8665-335b14cb03f9.png)
+> **Note**: You can SET multiple things at once! This means that while you are setting textures, you can also set collision, and vice versa.
 
-***How to use the Quick Edit menu:** To start, open any of the three sections in the quick edit menu (Material Quick Edit, Mesh Quick Edit, and LandEntry Quick Edit) to view all the possible configuration options. Then, once you've configured the settings you'd like, select the meshes you would like to apply your settings to, make sure that the checkboxes next to the sections you would like to apply are enabled like in the photo, and then hit the big "**SET**" button to set your properties on all of the meshes you've selected.*
+![Blender, LandEntry Quick Edit](https://user-images.githubusercontent.com/80438344/203244542-07b5a442-e9c6-4789-afd6-3d65e98c6bc5.png)
 
-**To apply textures,** you would open the "**Material Quick Edit**" menu, and input your desired texture id into the 'texture id' box. Then with your meshes selected, hit the "SET" button to set your textures (you may need to hit the 'update materials' button in the 'Scene Information' tab to view the changes).
-
-**To apply collisions,** simply enable the "**LandEntry Quick Edit**" section, select your meshes, and hit "SET." This works because by default, the 'visible' and 'solid' collision flags are enabled in the LandEntry section for easy collision setting.
-
-If you are having trouble with selecting multiple meshes at a time, you can always use the mesh selector on the right side of the page, which makes selecting entire maps much easier.
+The Quick Edit menu can work with one or many meshes at a time. If you are having trouble with selecting multiple meshes at a time, you can always use the mesh selector on the right side of the page, which makes selecting entire maps much easier.
 
 ***NOTE IF YOU DOWNLOADED A MAP FROM ONLINE:** Some online maps can come as one big mesh, but SA collision works better given separate pieces. So, you should split your map into more pieces. You can do this by selecting the meshes you would like to split, and going into the "edit" mode in blender, and pressing "P" on the keyboard. Then, in the menu, you can split your pieces by material, selection, or loose parts. Material split can work well if you've already assigned textures, but if not the other methods should work fine too. Then, make sure you re-set your meshes' collisions using the steps above. You can see if a given mesh has collision or not by checking the "LandEntry Properties" tab in the SA Tools addon, and opening either SA1 or SA2 Landtable flags.*
 
@@ -125,6 +121,10 @@ Finally, you're ready to export! So, select "**File -> Export -> SA Formats -> S
 Now that all the hard work is done, its time to play! To add your level into the game, you have two options: either 1, code your own mod, which you can learn how to do [here](https://github.com/X-Hax/SA2BModdingGuide/wiki/Create-a-DLL-Mod) with code examples [here](https://github.com/X-Hax/SA2BModdingGuide/tree/master/Level%20Editing), or two, you can use "My Level Mod," a tool I built specifically for this tutorial that makes importing levels into Sonic Adventure 2 easy and code-free. 
 
 To import your level into Sonic Adventure 2, make sure you download "My Level Mod" from GameBanana using the link in the 'requirements' section, and make sure that it's extracted and inside of your Sonic Adventure 2 'mods' folder (*Should be: "C:\Program Files (x86)\Steam\steamapps\common\Sonic Adventure 2\mods\My Level Mod"*). Then, all you need to do from there is simply drag and drop your sa2blvl and pak files into that mod folder, and run the game twice with the mod applied! The mod will automatically move the files into the correct spot for you. If you'd like to customize your level or add features, you can do so through the included 'level_options.ini' file.
+
+![My Level Mod in your mods folder](https://user-images.githubusercontent.com/80438344/203246052-bf39a5b2-aadf-4cbc-886f-0813a82fed5f.png)
+
+![My Level Mod files](https://user-images.githubusercontent.com/80438344/203246283-0f818693-efd6-4b89-9a24-6004c6c4f0c7.png)
 
 By default your level will replace City Escape, and to play your level, all you need to do is load up City Escape. If you'd like to learn more about what's possible with My Level Mod, you can check out the wiki [here](https://github.com/J-N-R/My-Level-Mod/wiki).
 
