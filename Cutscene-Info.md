@@ -67,7 +67,7 @@ The list used to detect mech character parts is constant throughout the game. Th
 Originally, EXXXX_0 files were meant to store subtitle data and audio timings for the Japanese language setting, but in all released versions of SA2, they were repurposed to store graphical effects and features. The following is a list of what can be found in each segment of the file.
 
 ## Screen Effects
-Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer.
+Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer. The maximum number of screen effect entries per cutscene is 64.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -77,7 +77,7 @@ Information starting at 0x9800 denotes any screen effects that occur within the 
 |8|Char Array [4]|ASCII color (ARGB)|
 
 ## Object Lighting Information
-Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
+Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now. There are a maximum of 1084 possible lighting entries per cutscene.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -95,7 +95,7 @@ Starting at 0x26800 are 68-byte chunks that dictate the object lighting informat
 |2C|Float|Ambient B|
 
 ## Video Overlay Information
-Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer.
+Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.
 In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. The 2012 re-release checks for and loads the .sfd equivalents of the video overlays.
 
 |Offset|Type|Description|
@@ -120,7 +120,7 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |5|Italian (2012 port only)|
 |J|Japanese|
 
-The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the order in which subtitles are loaded in the scene.
+The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the order in which subtitles are loaded in the scene. There are a maximum of 256 possible entries for subtitles.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -128,6 +128,7 @@ The start of the file contains subtitle data. Each data set is 8 bytes long and 
 |4|UINT32|Number of frames in which the subtitle is to remain onscreen.|
 
 Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip numbers are relative to each scene, so the "first" entry in E0000 won't be the same entry as the one loaded in E0102, for example.
+The maximum number of audio entries is 512.
 
 |Offset|Type|Description|
 |-|-|-|
