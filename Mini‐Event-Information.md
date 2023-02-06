@@ -37,7 +37,7 @@ The base pointer for these scenes in SA2B is 0x816DFE60
 
 Much like the _1 to _J files for the main event cutscenes, MEXXXX_0 to _5 dictates audio and subtitle information for the mini-event scenes. These files are uncompressed. 
 
-The start of the file contains subtitle timings and their duration. Each data set is 8 bytes in size and is tied to the order in which subtitles are loaded.
+The start of the file contains subtitle timings and their duration. Each data set is 8 bytes in size and is tied to the subtitle order found in the appropriate `evmes??` file.
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the subtitle is set to appear|
@@ -48,7 +48,8 @@ Information starting at 0x100 contains timings for each language. Each chunk is 
 |-|-|-|
 |0|UINT32|Frame in which the instruction is set to begin|
 |4|Byte|Screen control. 1 is a normal fade-in, while 2 maintains the screen fade tint until the mini-event is finished.|
-|5|UINT16|Sound effect ID that is to be loaded, if applicable. FF FF is considered a null value. Usually written as ?? FF.|
+|5|Byte|Sound effect ID that is to be loaded, if applicable. FF is considered a null value.|
+|6|Byte|Unknown|
 |7|Byte|Null (00)|
 |8|UINT16|Number of voice clip that is to be loaded, if applicable, in multiples of 10. Valid entries are written as 00 ??, while FF FF is a null value.|
 |A|Byte|BGM control. Setting this value to 2D (45) will cause the level's music to play at the frame specified.|
