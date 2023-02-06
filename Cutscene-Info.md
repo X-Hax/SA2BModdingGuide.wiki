@@ -1,6 +1,8 @@
 # Cutscenes
-Depending on the version of SA2, the data for the event cutscenes can differ. EXXXX.PRS is the main file, while the _0 to _J files contain miscellaneous resources, such as audio timings and lighting/screen fade information. In the Dreamcast version, the models and animation data for a scene are all contained within the main file, while in SA2B, the animation data was split off into an uncompressed file labeled exxxxmotion.bin. With two exceptions in the DC version - those being E0203 and E0210 - the event files can only be interpreted by the game if the main file is compressed.<br />
-<br />
+Depending on the version of SA2, the data for the event cutscenes can differ. `EXXXX.PRS` is the main file, while the `_0` to `_J` files contain miscellaneous resources, such as audio timings and lighting/screen fade information. In the Dreamcast version, the models and animation data for a scene are all contained within the main file, while in SA2B, the animation data was split off into an uncompressed file labeled exxxxmotion.bin. With two exceptions in the DC version - those being `E0203` and `E0210` - the event files can only be interpreted by the game if the main file is compressed.
+
+Files that are labeled as `evmes??.prs` contain the subtitle text and their assignments per cutscene. The first `?` wildcard starts with either `H`, `D`, or `L`, denoting the text used for the Hero Story, Dark Story, and Last Episode respectively. The second `?` wildcard contains a number from `0` to `5`, which represents the language. As an example, `evmesH1` contains all the English subtitle information for the Hero Story cutscenes. The contents of these files can be edited using _SA2CutsceneTextEditor_.
+
 Currently, the main cutscenes can be previewed using SA2 Event Viewer and their contents can be extracted with the use of splitEvent. Editing the contents and rebuilding with buildEvent is mostly functional, but some changes can cause issues.
 
 # Main File Information
@@ -64,7 +66,9 @@ The list used to detect mech character parts is constant throughout the game. Th
 |84|Mech Eggman's Missile Blaster (Root, Node 19)|
 
 # EXXXX_0 Information
-Originally, EXXXX_0 files were meant to store subtitle data and audio timings for the Japanese language setting, but in all released versions of SA2, they were repurposed to store graphical effects and features. The following is a list of what can be found in each segment of the file.
+Originally, cutscene files that had a numbered suffix (e.g. `E0000_1`) would contain all the graphical features and subtitle/audio timings for each cutscene, all of which could change depending on the language. This was changed in the final release so that the languages would only alter audio/subtitle timings as necessary, as only that information would require tweaking.
+
+The `EXXXX_0` files were meant to store subtitle data and audio timings for the Japanese language setting, but in all retail versions of SA2, they were repurposed to store graphical effects and features for each specific cutscene. The following is a list of what can be found in each segment of the file.
 
 ## Screen Effects
 Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer. The maximum number of screen effect entries per cutscene is 64.
@@ -143,7 +147,7 @@ Information starting at 0x38800 denotes any animated particle effects that are l
 |7|Big smoke cloud|
 
 ## Video Overlay Information
-Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.<br />
+Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.
 
 In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. The 2012 re-release checks for and loads the .sfd equivalents of the video overlays.
 
@@ -159,7 +163,6 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |10|Text|Name of the video file that's to be loaded|
 
 # EXXXX_1-J Information
-
 |Suffix|Language|
 |-|-|
 |1|English|
