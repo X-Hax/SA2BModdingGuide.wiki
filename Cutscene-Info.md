@@ -76,6 +76,25 @@ Information starting at 0x9800 denotes any screen effects that occur within the 
 |5|Char Array [3]|Null|
 |8|Char Array [4]|ASCII color (ARGB)|
 
+## Simple Particle Effects
+Information starting at 0xA800 denotes any simple particle effects that are loaded in the scene, such as flashing lights or the sun. Each chunk of this information is 56 bytes long, with the last 32 bytes acting as a buffer. The maximum number of simple particle effect entries per cutscene is 2048.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame in which the particle information takes effect|
+|4|Byte|Particle ID|
+|5|Byte|Unknown|
+|8|Float(3)|Position|
+|14|Float|Unknown|
+
+### Simple Particle IDs
+|ID|Description|
+|-|-|
+|7|Cloud|
+|8|Sun|
+|9|White flash|
+|11|Flashing red light|
+
 ## Object Lighting Information
 Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now. There are a maximum of 1084 possible lighting entries per cutscene.
 
@@ -93,6 +112,35 @@ Starting at 0x26800 are 68-byte chunks that dictate the object lighting informat
 |24|Float|Ambient R|
 |28|Float|Ambient G|
 |2C|Float|Ambient B|
+
+## Animated Particle Effect Information
+Information starting at 0x38800 denotes any animated particle effects that are loaded in the scene, such as sparkles or smoke clouds. Each chunk of this information is 64 bytes long. The maximum number of animated particle effect entries per cutscene is 64.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|Float(3)|Position|
+|C|Float(3)|Rotation and Speed controls|
+|18|UINT16|Unknown|
+|1A|UINT16|Unknown|
+|1C|UINT16|Unknown|
+|1E|UINT16|Unknown|
+|20|UINT32|Frame in which the particle information takes effect|
+|24|Float(3)|Particle spread controls|
+|30|UINT32|Number of particle instances|
+|34|UINT32|Unknown|
+|38|UINT32|Particle ID|
+|3C|UINT32|Unknown|
+
+### Animated Particle IDs
+|ID|Description|
+|-|-|
+|1|Dust cloud|
+|2|Sparkle|
+|3|Sparkle|
+|4|Dirt patches|
+|5|Fire blast|
+|6|Smoke cloud|
+|7|Big smoke cloud|
 
 ## Video Overlay Information
 Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.
@@ -120,7 +168,7 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |5|Italian (2012 port only)|
 |J|Japanese|
 
-The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the order in which subtitles are loaded in the scene. There are a maximum of 256 possible entries for subtitles.
+The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the subtitle order found in the external `evmes??` file. There are a maximum of 256 possible entries for subtitles.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -133,5 +181,6 @@ The maximum number of audio entries is 512.
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the audio clip begins to play|
-|4|UINT32|Number of the voice clip that's to be loaded if applicable, usually in multiples of 10. i.e, FF FF 0A 00 is 10, or the first clip applicable to the scene. FF FF FF FF denotes a null voice clip entry|
+|4|UINT16|Unknown|
+|6|UINT16|Number of the voice clip that's to be loaded if applicable, usually in multiples of 10. i.e, 0A 00 is 10, or the first clip applicable to the scene. FF FF denotes a null voice clip entry|
 |8|Text|Name of audio track that's to be loaded, if applicable. Placing a hex value of 30 in this spot will stop the current audio track from playing |
