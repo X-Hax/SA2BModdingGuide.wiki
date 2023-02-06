@@ -143,7 +143,8 @@ Information starting at 0x38800 denotes any animated particle effects that are l
 |7|Big smoke cloud|
 
 ## Video Overlay Information
-Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.
+Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.<br />
+
 In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. The 2012 re-release checks for and loads the .sfd equivalents of the video overlays.
 
 |Offset|Type|Description|
