@@ -1,7 +1,7 @@
 # Mini-Event Scenes
-Scenes that are labeled as MEXXXX.PRS in the event files are cutscenes that occur within a game state, such as before certain boss fights like Big Foot and Flying Dog. The contents of these files are not as robust as those of the main cutscenes, often only containing animation and shape motion data for the designated characters. As these scenes rely on the player models, specific parts of their body are omitted and replaced with cutscene-specific variants for the duration of the scene, with the exception of Mech Eggman as he only requires animation data. <br />
+Scenes that are labeled as `MEXXXX.PRS` in the event files are cutscenes that occur within a game state, such as before certain boss fights like Big Foot and Flying Dog. The contents of these files are not as robust as those of the main cutscenes, often only containing animation and shape motion data for the designated characters. As these scenes rely on the player models, specific parts of their body are omitted and replaced with cutscene-specific variants for the duration of the scene, with the exception of Mech Eggman as he only requires animation data. <br />
 <br />
-Currently, the assets found within the main mini-event files can be extracted with splitMiniEvent. They can be repacked with buildMiniEvent, but at the moment, only model replacements work properly if shape motion functionality is disabled for them. Animation changes **will crash the game**.<br />
+The assets found within the main mini-event files can be extracted with splitEvent. They can be repacked with buildEvent, but at the moment, only model replacements work properly if shape motion functionality is disabled for them. Animation changes **will crash the game**.<br />
 <br />
 The contents of these files can be broken down as follows:
 
@@ -35,7 +35,7 @@ The base pointer for these scenes in SA2B is 0x816DFE60
 |4|German|
 |5|Italian (2012 port only)|
 
-Much like the _1 to _J files for the main event cutscenes, MEXXXX_0 to _5 dictates audio and subtitle information for the mini-event scenes. These files are uncompressed. 
+Much like the `_1` to `_J` files for the main event cutscenes, `MEXXXX_0` to `_5` dictates audio and subtitle information for the mini-event scenes. These files are uncompressed. 
 
 The start of the file contains subtitle timings and their duration. Each data set is 8 bytes in size and is tied to the subtitle order found in the appropriate `evmes??` file.
 |Offset|Type|Description|
@@ -43,7 +43,9 @@ The start of the file contains subtitle timings and their duration. Each data se
 |0|UINT32|Frame in which the subtitle is set to appear|
 |4|UINT32|Number of frames in which the subtitle remains onscreen after it has been loaded|
 
-Information starting at 0x100 contains timings for each language. Each chunk is 76 bytes in size. Note that voice clip entries are dependent on the scene, so the "first" entry of ME0001 isn't the same as the one found in ME0007, for example.
+Information starting at 0x100 contains timings for each language. Each chunk is 76 bytes in size. Note that voice clip entries are dependent on the scene, so the "first" entry of `ME0001` isn't the same as the one found in `ME0007`, for example.
+
+There are a maximum of 64 entries of these settings per file.
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the instruction is set to begin|
@@ -53,3 +55,5 @@ Information starting at 0x100 contains timings for each language. Each chunk is 
 |7|Byte|Null (00)|
 |8|UINT16|Number of voice clip that is to be loaded, if applicable, in multiples of 10. Valid entries are written as 00 ??, while FF FF is a null value.|
 |A|Byte|BGM control. Setting this value to 2D (45) will cause the level's music to play at the frame specified.|
+|1A|Byte|Jingle control. No mini-events appear to use this feature by default.|
+|2C|Float|Rumble control. This determines the power of the rumble feature.|
