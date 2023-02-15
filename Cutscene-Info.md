@@ -3,11 +3,11 @@ Depending on the version of SA2, the data for the event cutscenes can differ. `E
 
 Files that are labeled as `evmes??.prs` contain the subtitle text and their assignments per cutscene. The first `?` wildcard starts with either `H`, `D`, or `L`, denoting the text used for the Hero Story, Dark Story, and Last Episode respectively. The second `?` wildcard contains a number from `0` to `5`, which represents the language. As an example, `evmesH1` contains all the English subtitle information for the Hero Story cutscenes. The contents of these files can be edited using _SA2CutsceneTextEditor_.
 
-Currently, the main cutscenes can be previewed using SA2 Event Viewer and their contents can be extracted with the use of splitEvent. Editing the contents and rebuilding with buildEvent is mostly functional, but some changes can cause issues.
+The main cutscenes can be previewed using SA2 Event Viewer and their contents can be extracted with the use of splitEvent. Editing the contents and rebuilding with buildEvent is mostly functional, but some changes can cause issues.
 
 # Main File Information
-The base pointer for the DC version is 0xC600000<br />
-The base pointer for SA2B is 0x8125FE60
+The base pointer for the DC version is `0xC600000`<br />
+The base pointer for SA2B is `0x8125FE60`
 |Offset|Type|Description|
 |-|-|-|
 |0|Pointer|Cutscene asset arrays|
@@ -15,12 +15,36 @@ The base pointer for SA2B is 0x8125FE60
 |8|UINT32|Scene count|
 |C|Pointer|Texture sizes|
 |10|Pointer|ARK character reflection control|
-|14|Pointer|Spinning disc slices in ARK control room (Only used in E0200)|
+|14|Pointer|Spinning disc slices in ARK control room (Only used in `E0200`)|
 |18|Pointer|Mech character parts (Usually contains pointers to their upgrades and weapons)|
 |1C|Pointer|Tails' tails|
 |20|Pointer|Upgrade list|
 |24|Pointer|Texture animation information|
-|28|UINT32|Drop shadow control. A value of 01 allows the character drop shadows to be rendered over updated geometry. (SA2B only)|
+|28|UINT32|Drop shadow control. A value of `01` allows the character drop shadows to be rendered over updated geometry. (SA2B only)|
+
+## Cutscene Asset Arrays
+This section of the main file controls which models and animations are to be loaded as a singular entity. The contents of this section are slightly different between game versions.
+
+**Dreamcast**
+|Offset|Type|Description|Notes|
+|-|-|-|-|
+|0|Pointer|Model||
+|4|Pointer|Animation||
+|8|Pointer|Shape Motion||
+|C|Float(3)|Position||
+|18|UINT32|Flags||
+
+**SA2B**
+|Offset|Type|Description|Notes|
+|-|-|-|-|
+|0|Pointer|Model||
+|4|Pointer|Animation||
+|8|Pointer|Shape Motion||
+|C|Pointer|GC Model|This section is primarily used for "Scene 0" whenever the scene geometry was updated.|
+|10|Pointer|Shadow Model|These models are usually texture-less versions of the character models and are used in cutscenes with GC models|
+|14|Float(3)|Position||
+|24|UINT32|Flags||
+|28|UINT32|Display Layer|This is a value between 0 and 4, which is tied to the game's rendering system. The higher values are sometimes used with models that use transparency to improve visibility|
 
 ## Upgrade List
 The upgrade list is constant throughout the game. To work around a technical limitation with the character models in SA2B, Mech Tails and Mech Eggman were given an upgrade slot each for their windshields, as they would have problems rendering otherwise.
@@ -47,7 +71,7 @@ The upgrade list is constant throughout the game. To work around a technical lim
 |18|Mech Eggman's cockpit window (SA2B only)|
 
 ## Mech Parts List
-The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. This is because the mech models in the cutscenes have all upgrades equipped, as opposed to the upgrade pieces being their own separate entities like with the other characters. The Tornado object in E0004 references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.
+The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. This is because the mech models in the cutscenes have all upgrades equipped, as opposed to the upgrade pieces being their own separate entities like with the other characters. The Tornado object in `E0004` references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.
 
 |Number|Description|
 |-|-|
@@ -71,7 +95,9 @@ Originally, cutscene files that had a numbered suffix (e.g. `E0000_1`) would con
 The `EXXXX_0` files were meant to store subtitle data and audio timings for the Japanese language setting, but in all retail versions of SA2, they were repurposed to store graphical effects and features for each specific cutscene. The following is a list of what can be found in each segment of the file.
 
 ## Screen Effects
-Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer. The maximum number of screen effect entries per cutscene is 64.
+Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer.
+
+The maximum number of screen effect entries per cutscene is 64.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -81,7 +107,9 @@ Information starting at 0x9800 denotes any screen effects that occur within the 
 |8|Char Array [4]|ASCII color (ARGB)|
 
 ## Simple Particle Effects
-Information starting at 0xA800 denotes any simple particle effects that are loaded in the scene, such as flashing lights or the sun. Each chunk of this information is 56 bytes long, with the last 32 bytes acting as a buffer. The maximum number of simple particle effect entries per cutscene is 2048.
+Information starting at 0xA800 denotes any simple particle effects that are loaded in the scene, such as flashing lights or the sun. Each chunk of this information is 56 bytes long, with the last 32 bytes acting as a buffer.
+
+The maximum number of simple particle effect entries per cutscene is 2048.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -100,7 +128,9 @@ Information starting at 0xA800 denotes any simple particle effects that are load
 |11|Flashing red light|
 
 ## Object Lighting Information
-Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now. There are a maximum of 1084 possible lighting entries per cutscene.
+Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
+
+There are a maximum of 1084 possible lighting entries per cutscene.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -118,7 +148,9 @@ Starting at 0x26800 are 68-byte chunks that dictate the object lighting informat
 |2C|Float|Ambient B|
 
 ## Animated Particle Effect Information
-Information starting at 0x38800 denotes any animated particle effects that are loaded in the scene, such as sparkles or smoke clouds. Each chunk of this information is 64 bytes long. The maximum number of animated particle effect entries per cutscene is 64.
+Information starting at 0x38800 denotes any animated particle effects that are loaded in the scene, such as sparkles or smoke clouds. Each chunk of this information is 64 bytes long.
+
+The maximum number of animated particle effect entries per cutscene is 64.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -147,7 +179,9 @@ Information starting at 0x38800 denotes any animated particle effects that are l
 |7|Big smoke cloud|
 
 ## Video Overlay Information
-Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer. The maximum number of video entries is 64.
+Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer.
+
+The maximum number of video entries is 64.
 
 In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. The 2012 re-release checks for and loads the .sfd equivalents of the video overlays.
 
@@ -172,14 +206,17 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |5|Italian (2012 port only)|
 |J|Japanese|
 
-The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the subtitle order found in the external `evmes??` file. There are a maximum of 256 possible entries for subtitles.
+The start of the file contains subtitle data. Each data set is 8 bytes long and is tied to the subtitle order found in the external `evmes??` file.
+
+There are a maximum of 256 possible entries for subtitle timings.
 
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the subtitle is set to appear.|
 |4|UINT32|Number of frames in which the subtitle is to remain onscreen.|
 
-Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip numbers are relative to each scene, so the "first" entry in E0000 won't be the same entry as the one loaded in E0102, for example.
+Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip numbers are relative to each scene, so the "first" entry in `E0000` won't be the same entry as the one loaded in `E0102`, for example.
+
 The maximum number of audio entries is 512.
 
 |Offset|Type|Description|
@@ -187,4 +224,5 @@ The maximum number of audio entries is 512.
 |0|UINT32|Frame in which the audio clip begins to play|
 |4|UINT16|Unknown|
 |6|UINT16|Number of the voice clip that's to be loaded if applicable, usually in multiples of 10. i.e, 0A 00 is 10, or the first clip applicable to the scene. FF FF denotes a null voice clip entry|
-|8|Text|Name of audio track that's to be loaded, if applicable. Placing a hex value of 30 in this spot will stop the current audio track from playing |
+|8|Text|Name of audio track that's to be loaded, if applicable. Placing a hex value of 30 in this spot will stop the current audio track from playing|
+|18|Text|Name of the jingle that's to be loaded, if applicable. No cutscenes appear to use this feature.|
