@@ -22,8 +22,8 @@ For Sonic, Shadow, and Knuckles' player models, any models attached to nodes 42 
 
 The order for each character's pointer array always begins with the player model's animations, followed by the model -> animation -> shape motion data sets for each cutscene model. The head's data goes first, followed by the mouth, then the left hand, and finally the right hand.<br />
 
-The DC base pointer for these scenes is 0xCB00000<br />
-The base pointer for these scenes in SA2B is 0x816DFE60
+The DC base pointer for these scenes is `0xCB00000`<br />
+The base pointer for these scenes in SA2B is `0x816DFE60`
 
 ## MEXXXX_0-5 Information
 |Suffix|Language|
@@ -38,6 +38,8 @@ The base pointer for these scenes in SA2B is 0x816DFE60
 Much like the `_1` to `_J` files for the main event cutscenes, `MEXXXX_0` to `_5` dictates audio and subtitle information for the mini-event scenes. These files are uncompressed. 
 
 The start of the file contains subtitle timings and their duration. Each data set is 8 bytes in size and is tied to the subtitle order found in the appropriate `evmes??` file.
+
+There are a maximum of 32 subtitle timing entries per file.
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the subtitle is set to appear|
