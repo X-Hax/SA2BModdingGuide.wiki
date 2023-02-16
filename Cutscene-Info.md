@@ -10,7 +10,7 @@ The base pointer for the DC version is `0xC600000`<br />
 The base pointer for SA2B is `0x8125FE60`
 |Offset|Type|Description|
 |-|-|-|
-|0|Pointer|Cutscene asset arrays|
+|0|Pointer|Cutscene entity arrays|
 |4|Pointer|Texture list|
 |8|UINT32|Scene count|
 |C|Pointer|Texture sizes|
@@ -22,8 +22,24 @@ The base pointer for SA2B is `0x8125FE60`
 |24|Pointer|Texture animation information|
 |28|UINT32|Drop shadow control. A value of `01` allows the character drop shadows to be rendered over updated geometry. (SA2B only)|
 
-## Cutscene Asset Arrays
-This section of the main file controls which models and animations are to be loaded as a singular entity. The contents of this section are slightly different between game versions.
+## Cutscene Entity Data
+This section of the main file is the source for all things related to camera controls, models, animations, and Big the Cat cameos for the cutscene.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|Pointer|Scene Entity Array|
+|4|UINT32|Scene Entity Count|
+|8|Pointer|Scene Camera Array|
+|C|UINT32|Scene Camera Count|
+|10|Pointer|Static Motion Array|
+|14|UINT32|Static Motion Count|
+|18|Pointer|Big Cameo Array|
+|1C|UINT32|Scene Frame Count*|
+
+*"Scene 0" will contain the total number of frames for the entire cutscene, as its section stores the cutscene geometry and must remain visible at all times.
+
+## Scene Entity Arrays
+This section of the cutscene entity data array controls which models and animations are to be loaded as a singular entity in a scene. The contents of this section are slightly different between game versions.
 
 **Dreamcast**
 |Offset|Type|Description|Notes|
@@ -31,8 +47,9 @@ This section of the main file controls which models and animations are to be loa
 |0|Pointer|Model||
 |4|Pointer|Animation||
 |8|Pointer|Shape Motion||
-|C|Float(3)|Position||
-|18|UINT32|Flags||
+|C|UINT32|Unknown||
+|10|Float(3)|Position||
+|1C|UINT32|Flags||
 
 **SA2B**
 |Offset|Type|Description|Notes|
