@@ -25,16 +25,16 @@ The base pointer for SA2B is `0x8125FE60`
 ## Cutscene Entity Data
 This section of the main file is the source for all things related to camera controls, models, animations, and Big the Cat cameos for the cutscene.
 
-|Offset|Type|Description|
+|Offset|Type|Description|Notes|
 |-|-|-|
-|0|Pointer|Scene Entity Array|
-|4|UINT32|Scene Entity Count|
-|8|Pointer|Scene Camera Array|
-|C|UINT32|Scene Camera Count|
-|10|Pointer|Static Motion Array|
-|14|UINT32|Static Motion Count|
-|18|Pointer|Big Cameo Array|
-|1C|UINT32|Scene Frame Count*|
+|0|Pointer|Scene Entity Array||
+|4|UINT32|Scene Entity Count||
+|8|Pointer|Scene Camera Array||
+|C|UINT32|Scene Camera Count||
+|10|Pointer|Particle Motion Array|The animations in this array are used for positioning certain particle effects if the scene uses them|
+|14|UINT32|Particle Motion Count||
+|18|Pointer|Big Cameo Array||
+|1C|UINT32|Scene Frame Count*||
 
 *"Scene 0" will contain the total number of frames for the entire cutscene, as its section stores the cutscene geometry and must remain visible at all times.
 
@@ -132,9 +132,13 @@ The maximum number of simple particle effect entries per cutscene is 2048.
 |-|-|-|
 |0|UINT32|Frame in which the particle information takes effect|
 |4|Byte|Particle ID|
-|5|Byte|Unknown|
-|8|Float(3)|Position|
-|14|Float|Unknown|
+|5|Byte|Particle Motion ID*|
+|8|Float|Texture ID*|
+|C|Float|Pulse Control*|
+|10|Float|Unknown*|
+|14|Float|Size*|
+
+*These values are only used in combination with the "pulsing texture" particle ID
 
 ### Simple Particle IDs
 |ID|Description|
@@ -142,7 +146,7 @@ The maximum number of simple particle effect entries per cutscene is 2048.
 |7|Cloud|
 |8|Sun|
 |9|White flash|
-|11|Flashing red light|
+|11|Pulsing texture|
 
 ## Object Lighting Information
 Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
