@@ -26,7 +26,7 @@ The base pointer for SA2B is `0x8125FE60`
 This section of the main file is the source for all things related to camera controls, models, animations, and Big the Cat cameos for the cutscene.
 
 |Offset|Type|Description|Notes|
-|-|-|-|
+|-|-|-|-|
 |0|Pointer|Scene Entity Array||
 |4|UINT32|Scene Entity Count||
 |8|Pointer|Scene Camera Array||
