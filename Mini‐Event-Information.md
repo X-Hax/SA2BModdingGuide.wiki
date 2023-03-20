@@ -45,7 +45,7 @@ There are a maximum of 32 subtitle timing entries per file.
 |0|UINT32|Frame in which the subtitle is set to appear|
 |4|UINT32|Number of frames in which the subtitle remains onscreen after it has been loaded|
 
-Information starting at 0x100 contains timings for each language. Each chunk is 76 bytes in size. Note that voice clip entries are dependent on the scene, so the "first" entry of `ME0001` isn't the same as the one found in `ME0007`, for example.
+Information starting at 0x100 contains timings for each language. Each chunk is 76 bytes in size. Note that voice clip entries are dependent on the cutscene's internal ID, so the "first" entry of `ME0001` isn't the same as the one found in `ME0007`, for example.
 
 There are a maximum of 64 entries of these settings per file.
 |Offset|Type|Description|
@@ -55,7 +55,7 @@ There are a maximum of 64 entries of these settings per file.
 |5|Byte|Sound effect ID that is to be loaded, if applicable. FF is considered a null value.|
 |6|Byte|Unknown|
 |7|Byte|Null (00)|
-|8|UINT16|Number of voice clip that is to be loaded, if applicable, in multiples of 10. Valid entries are written as 00 ??, while FF FF is a null value.|
+|8|UINT16|Number of the voice clip that's to be loaded if applicable. This number is added to a default value set by each cutscene and the result is compared against a master array to load the desired voice clip. Valid entries are written as 00 ??, while FF FF is a null value.|
 |A|Byte|BGM control. Setting this value to 2D (45) will cause the level's music to play at the frame specified.|
 |1A|Byte|Jingle control. No mini-events appear to use this feature by default.|
 |2C|Float|Rumble control. This determines the power of the rumble feature.|
