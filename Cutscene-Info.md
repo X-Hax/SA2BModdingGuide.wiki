@@ -59,7 +59,8 @@ This section of the cutscene entity data array controls which models and animati
 |8|Pointer|Shape Motion||
 |C|Pointer|GC Model|This section is primarily used for "Scene 0" whenever the scene geometry was updated.|
 |10|Pointer|Shadow Model|These models are usually texture-less versions of the character models and are used in cutscenes with GC models|
-|14|Float(3)|Position||
+|14|UINT32|Unknown||
+|18|Float(3)|Position||
 |24|UINT32|Flags||
 |28|UINT32|Display Layer|This is a value between 0 and 4, which is tied to the game's rendering system. The higher values are sometimes used with models that use transparency to improve visibility|
 
@@ -236,7 +237,7 @@ There are a maximum of 256 possible entries for subtitle timings.
 |0|UINT32|Frame in which the subtitle is set to appear.|
 |4|UINT32|Number of frames in which the subtitle is to remain onscreen.|
 
-Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip numbers are relative to each scene, so the "first" entry in `E0000` won't be the same entry as the one loaded in `E0102`, for example.
+Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip playback is determined by using the cutscene ID, so a value used by `E0000` will not be the same as a value used by `E0102`, for example.
 
 The maximum number of audio entries is 512.
 
@@ -244,6 +245,6 @@ The maximum number of audio entries is 512.
 |-|-|-|
 |0|UINT32|Frame in which the audio clip begins to play|
 |4|UINT16|Unknown|
-|6|UINT16|Number of the voice clip that's to be loaded if applicable, usually in multiples of 10. i.e, 0A 00 is 10, or the first clip applicable to the scene. FF FF denotes a null voice clip entry|
+|6|UINT16|Number of the voice clip that's to be loaded if applicable. This number is added to a default value set by each cutscene and the result is compared against a master array to load the desired voice clip. FF FF denotes a null entry|
 |8|Text|Name of audio track that's to be loaded, if applicable. Placing a hex value of 30 in this spot will stop the current audio track from playing|
 |18|Text|Name of the jingle that's to be loaded, if applicable. No cutscenes appear to use this feature.|
