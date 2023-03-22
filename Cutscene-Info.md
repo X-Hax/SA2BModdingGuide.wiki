@@ -89,23 +89,48 @@ The upgrade list is constant throughout the game. To work around a technical lim
 |18|Mech Eggman's cockpit window (SA2B only)|
 
 ## Mech Parts List
-The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. This is because the mech models in the cutscenes have all upgrades equipped, as opposed to the upgrade pieces being their own separate entities like with the other characters. The Tornado object in `E0004` references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.
+The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. 
 
-|Number|Description|
-|-|-|
-|6|Mech Tails' Booster (Left, Node 51)|
-|7|Mech Tails' Bazooka (Root, Node 11)|
-|8|Mech Tails' Laser Blaster (Root, Node 8)|
-|20|Mech Eggman's Jet Engine (Right, Node 6)|
-|21|Mech Eggman's Large Cannon (Root, Node 22)|
-|22|Mech Eggman's Laser Blaster (Root, Node 24)|
-|23|Mech Eggman's Protection Armor (Node 16)|
-|37|Mech Tails' Booster (Right, Node 40)|
-|51|Mech Eggman's Jet Engine (Left, Node 11)|
-|69|Mech Tails' Vulcan Cannon (Root, Node 3)|
-|70|Mech Tails' Missile Blaster (Root, Node 5)|
-|83|Mech Eggman's Vulcan Cannon (Root, Node 17)|
-|84|Mech Eggman's Missile Blaster (Root, Node 19)|
+The list is essentially split into three sections, with the first two including pointers to the upgrade models and the last section focusing on the regular models if they exist. The order of the upgrades in the list is identical to a set of flags that are found in the game's code, which is the basis for the descriptions found in the table. The Tornado object in E0004 references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.
+
+The original purpose of this section was to serve as the upgrade application list for cutscenes. As such, all visible upgrades are supported here, but due to the inclusion of a new upgrade list that more closely matches the in-game implementation, the mech characters are the only ones to utilize the feature at all.
+
+|ID|Description|ID|Description|ID|Description|
+|-|-|-|-|-|-|
+|0|Sonic's Light Shoes 1*|31|Sonic's Light Shoes 2*|62|Null|
+|1|Sonic's Ancient Light**|32|Null|63|Null|
+|2|Sonic's Magic Gloves*|33|Null|64|Null|
+|3|Sonic's Flame Ring*|34|Null|65|Null|
+|4|Sonic's Bounce Bracelet*|35|Null|66|Null|
+|5|Sonic's Mystic Melody**|36|Null|67|Null|
+|6|Mech Tails' Booster (Left, Node 51)|37|Mech Tails' Booster (Right, Node 40)|68|Null|
+|7|Mech Tails' Bazooka (Root, Node 11)|38|Null|69|Mech Tails' Vulcan Cannon (Root, Node 3)|
+|8|Mech Tails' Laser Blaster (Root, Node 8)|39|Null|70|Mech Tails' Missile Blaster (Root, Node 5)|
+|9|Mech Tails' Mystic Melody**|40|Null|71|Null|
+|10|Knuckles' Shovel Claw 1*|41|Knuckles' Shovel Claw 2*|72|Null|
+|11|Knuckles' Sunglasses*|42|Null|73|Null|
+|12|Knuckles' Hammer Gloves 1*|43|Knuckles' Hammer Gloves 2*|74|Null|
+|13|Knuckles' Air Necklace*|44|Null|75|Null|
+|14|Knuckles' Mystic Melody**|45|Null|76|Null|
+|15|Null|46|Null|77|Null|
+|16|Shadow's Air Shoes 1*|47|Shadow's Air Shoes 2*|78|Null|
+|17|Shadow's Ancient Light**|48|Null|79|Null|
+|18|Shadow's Flame Ring*|49|Null|80|Null|
+|19|Shadow's Mystic Melody**|50|Null|81|Null|
+|20|Mech Eggman's Jet Engine (Right, Node 6)|51|Mech Eggman's Jet Engine (Left, Node 11)|82|Null|
+|21|Mech Eggman's Large Cannon (Root, Node 22)|52|Null|83|Mech Eggman's Vulcan Cannon (Root, Node 17)|
+|22|Mech Eggman's Laser Blaster (Root, Node 24)|53|Null|84|Mech Eggman's Missile Blaster (Root, Node 19)|
+|23|Mech Eggman's Protection Armor (Node 16)|54|Null|85|Null|
+|24|Mech Eggman's Mystic Melody**|55|Null|86|Null|
+|25|Rouge's Pick Nails 1*|56|Rouge's Pick Nails 2*|87|Null|
+|26|Rouge's Treasure Scope*|57|Null|88|Null|
+|27|Rouge's Iron Boots 1*|58|Rouge's Iron Boots 2*|89|Null|
+|28|Rouge's Mystic Melody**|59|Null|90|Null|
+|29|Null|60|Null|91|Null|
+|30|Null|61|Null|92|Null|
+
+*Assumed upgrade/normal model<br />
+**Upgrade doesn't normally have a visual component
 
 # EXXXX_0 Information
 Originally, cutscene files that had a numbered suffix (e.g. `E0000_1`) would contain all the graphical features and subtitle/audio timings for each cutscene, all of which could change depending on the language. This was changed in the final release so that the languages would only alter audio/subtitle timings as necessary, as only that information would require tweaking.
