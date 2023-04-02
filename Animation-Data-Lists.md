@@ -145,7 +145,7 @@ These animations are stored in the `(Project Name)\figure\bin\sonicmtn` folder p
 |97|Somersault to forward flip||
 |98|Somersault punch begin||
 |99|Somersault punch||
-|100|Jump dash|Unused. Jump spin animation is used instead|
+|100|Jump dash|reuses jump spin (66)|
 |101|Homing Attack Trick 1||
 |102|Homing Attack Trick 2||
 |103|Homing Attack Trick 3|Also used for the somersault jump with stick input|
