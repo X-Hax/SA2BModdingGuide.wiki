@@ -22,7 +22,7 @@ In the Dreamcast version, Amy is the only multiplayer character to have an anima
 * [Dark Chao Walker](#dark-chao-walker-animation-list-data)
 
 # Animation Properties
-Each character's animation list denotes a property for each of their animations, which determines how they're supposed to play in-game. Below are the possible values that the game can recognize, as well as what they do.<br /> Any value above 13 will crash the game if the affected animation is called.
+Each character's animation list denotes a property for each of their animations, which determines how they're supposed to play in-game. Below are the possible values that the game can recognize, as well as what they do.<br /> Any value above 13 will crash the game if the affected animation is called. These can be changed through a DLL mod which includes the character animation lists that can be exported to C++ using SA Tools HUB.
 
 |ID|Description|
 |-|-|
