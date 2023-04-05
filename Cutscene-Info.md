@@ -15,7 +15,7 @@ The base pointer for SA2B is `0x8125FE60`
 |8|UINT32|Scene count|
 |C|Pointer|Texture sizes|
 |10|Pointer|ARK character reflection control|
-|14|Pointer|Spinning disc slices in ARK control room (Only used in `E0200`)|
+|14|Pointer|Blur model array|
 |18|Pointer|Mech character parts (Usually contains pointers to their upgrades and weapons)|
 |1C|Pointer|Tails' tails|
 |20|Pointer|Upgrade list|
@@ -145,7 +145,7 @@ The maximum number of screen effect entries per cutscene is 64.
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the screen information takes effect|
-|4|Byte|Fade control. 1 is a fade, while 2 is a hard cut|
+|4|Byte|Effect Type|
 |5|Char Array [3]|Null|
 |8|Char Array [4]|ASCII color (ARGB)|
 
@@ -159,12 +159,13 @@ The maximum number of simple particle effect entries per cutscene is 2048.
 |0|UINT32|Frame in which the particle information takes effect|
 |4|Byte|Particle ID|
 |5|Byte|Particle Motion ID*|
-|8|Float|Texture ID*|
-|C|Float|Pulse Control*|
-|10|Float|Unknown*|
+|8|Float|Texture ID**|
+|C|Float|Pulse Control**|
+|10|Float|Unknown**|
 |14|Float|Size*|
 
-*These values are only used in combination with the "pulsing texture" particle ID
+*These values are used in combination with the "pulsing texture" particle ID
+**Custom particles treat these values as depicted in the list, while preset particles treat these as position values
 
 ### Simple Particle IDs
 |ID|Description|
@@ -177,7 +178,9 @@ The maximum number of simple particle effect entries per cutscene is 2048.
 ## Object Lighting Information
 Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
 
-There are a maximum of 1084 possible lighting entries per cutscene.
+Lighting information is split into four sections of 256 entries each. The first set affects all models aside from "Scene 0" entities.
+
+There are a maximum of 1024 possible lighting entries per cutscene.
 
 |Offset|Type|Description|
 |-|-|-|
@@ -193,6 +196,19 @@ There are a maximum of 1084 possible lighting entries per cutscene.
 |24|Float|Ambient R|
 |28|Float|Ambient G|
 |2C|Float|Ambient B|
+
+## Blur Effect Information
+Information starting at 0x37800 denotes the controls for motion blur effects used by models in the blur array. Each chunk is 64 bytes in size.
+
+There are 64 total blur effect entries per cutscene.
+
+|Offset|Type|Description|
+|-|-|-|
+|0|UINT32|Frame Start|
+|4|UINT32|Effect Duration|
+|8|Char Array [6]|Blur Model ID|
+|E|UINT16|Null|
+|10|UINT32|Blur Entity Count|
 
 ## Animated Particle Effect Information
 Information starting at 0x38800 denotes any animated particle effects that are loaded in the scene, such as sparkles or smoke clouds. Each chunk of this information is 64 bytes long.
