@@ -164,7 +164,7 @@ The maximum number of simple particle effect entries per cutscene is 2048.
 |10|Float|Unknown**|
 |14|Float|Size*|
 
-*These values are used in combination with the "pulsing texture" particle ID
+*These values are used in combination with the "pulsing texture" particle ID<br />
 **Custom particles treat these values as depicted in the list, while preset particles treat these as position values
 
 ### Simple Particle IDs
