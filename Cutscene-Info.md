@@ -138,7 +138,7 @@ Originally, cutscene files that had a numbered suffix (e.g. `E0000_1`) would con
 The `EXXXX_0` files were meant to store subtitle data and audio timings for the Japanese language setting, but in all retail versions of SA2, they were repurposed to store graphical effects and features for each specific cutscene. The following is a list of what can be found in each segment of the file.
 
 ## Screen Effects
-Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 52 bytes acting as a buffer.
+Information starting at 0x9800 denotes any screen effects that occur within the scene, such as fades or color changes. Each chunk of this information is 64 bytes long, with the last 32 bytes acting as a buffer.
 
 The maximum number of screen effect entries per cutscene is 64.
 
@@ -148,37 +148,71 @@ The maximum number of screen effect entries per cutscene is 64.
 |4|Byte|Effect Type|
 |5|Char Array [3]|Null|
 |8|Char Array [4]|ASCII color (ARGB)|
+|C|Byte|Fadeout check|
+|D|Byte|Null|
+|E|UINT16|Screen texture ID*|
+|10|UINT32|Visible time*|
+|14|INT16|X Position*|
+|16|INT16|Y Position*|
+|18|Float|Width*|
+|1C|Float|Height*|
+
+*These values are used in combination with the texture screen effect IDs
+
+### Screen Effect Types
+|ID|Description|
+|-|-|
+|1|Screen fade-in|
+|2|Screen cut-in|
+|3|Texture fade-in|
+|4|Texture cut-in|
+|5|Background fade-in|
+|6|Background cut-in|
 
 ## Simple Particle Effects
 Information starting at 0xA800 denotes any simple particle effects that are loaded in the scene, such as flashing lights or the sun. Each chunk of this information is 56 bytes long, with the last 32 bytes acting as a buffer.
 
 The maximum number of simple particle effect entries per cutscene is 2048.
 
-|Offset|Type|Description|
-|-|-|-|
-|0|UINT32|Frame in which the particle information takes effect|
-|4|Byte|Particle ID|
-|5|Byte|Particle Motion ID*|
-|8|Float|Texture ID**|
-|C|Float|Pulse Control**|
-|10|Float|Unknown**|
-|14|Float|Size*|
+|Offset|Type|Description|Notes|
+|-|-|-|-|
+|0|UINT32|Frame in which the particle information takes effect||
+|4|Byte|Particle ID||
+|5|Byte|Particle Motion ID||
+|8|Float|Texture ID*||
+|C|Float|Pulse Control*|X displacement for normal particles|
+|10|Float|Unknown*|This is a constant used for the "Pulsing texture cancel" ID, otherwise it's Y displacement for normal particles|
+|14|Float|Size*||
 
-*These values are used in combination with the "pulsing texture" particle ID<br />
-**Custom particles treat these values as depicted in the list, while preset particles treat these as position values
+*Custom particles treat these values as depicted in the list, while normal particles treat these as displacement values
 
 ### Simple Particle IDs
 |ID|Description|
 |-|-|
-|7|Cloud|
+|0|Null|
+|1|Dust puff|
+|2|Sparkle|
+|3|Sparkle|
+|4|Dirt patch|
+|5|Fire blast|
+|6|Steam|
+|7|Snow blast|
 |8|Sun|
-|9|White flash|
+|9|Sun cancel|
+|A|Water splash|
+|B|Smoke cloud|
+|C|Steam puff|
+|D|Rocket steam puff|
+|E|Flame puff|
+|F|Null|
+|10|Invalid|
 |11|Pulsing texture|
+|12|Pulsing texture cancel|
 
 ## Object Lighting Information
 Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
 
-Lighting information is split into four sections of 256 entries each. The first set affects all models aside from "Scene 0" entities.
+Lighting information is split into four sections of 256 entries each and all four sets are combined at runtime.
 
 There are a maximum of 1024 possible lighting entries per cutscene.
 
@@ -233,13 +267,23 @@ The maximum number of animated particle effect entries per cutscene is 64.
 ### Animated Particle IDs
 |ID|Description|
 |-|-|
+|0|Invalid|
 |1|Dust cloud|
 |2|Sparkle|
 |3|Sparkle|
 |4|Dirt patches|
 |5|Fire blast|
-|6|Smoke cloud|
-|7|Big smoke cloud|
+|6|Steam|
+|7|Snow blast|
+|8|Invalid|
+|9|Invalid|
+|A|Water splash|
+|B|Smoke cloud|
+|C|Steam puff|
+|D|Rocket steam puff|
+|E|Flame puff|
+|F|Null|
+|10|Invalid|
 
 ## Video Overlay Information
 Information starting at 0x39800 determines whether or not an FMV overlay is meant to be loaded in a scene. Depending on the settings, the video can either be superimposed over the screen, or onto a mesh that's in the cutscene. The chunks are 48 bytes long, with the last 16 acting as a buffer.
@@ -254,10 +298,24 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |4|INT16|Video Type. 0 is m1v, and 1 is SFD|
 |6|INT16|Unknown|
 |8|Float|Depth value. A higher value means the video overlay will be pushed further away from the screen|
-|C|Byte|Overlay control. A value of 01 represents a screen overlay, while 02 places the video over a mesh in the scene|
-|D|Byte|Unknown|
+|C|Byte|Overlay type|
+|D|Byte|Overlay texture ID*. Any meshes that use the texture ID denoted here will have the specified texture replaced with the video.|
 |E|INT16|Null|
 |10|Text|Name of the video file that's to be loaded|
+
+*This is used in combination with the "Mesh overlay" type.
+
+### Video Overlay IDs
+|ID|Description|
+|-|-|
+|0|Null|
+|1|Screen overlay|
+|2|Mesh overlay|
+|3|Screen overlay|
+|4|Screen overlay|
+|5|Pause video|
+|6|Resume video|
+
 
 # EXXXX_1-J Information
 |Suffix|Language|
