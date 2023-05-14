@@ -295,8 +295,8 @@ In the Dreamcast and GameCube versions, .m1v files are loaded for these cases. T
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the video begins to play|
-|4|INT16|Video Type. 0 is m1v, and 1 is SFD|
-|6|INT16|Unknown|
+|4|INT16|X Position.|
+|6|INT16|Y Position.|
 |8|Float|Depth value. A higher value means the video overlay will be pushed further away from the screen|
 |C|Byte|Overlay type|
 |D|Byte|Overlay texture ID*. Any meshes that use the texture ID denoted here will have the specified texture replaced with the video.|
@@ -333,7 +333,7 @@ There are a maximum of 256 possible entries for subtitle timings.
 
 |Offset|Type|Description|
 |-|-|-|
-|0|UINT32|Frame in which the subtitle is set to appear.|
+|0|INT32|Frame in which the subtitle is set to appear. A value of -1 in this slot will set the mapped subtitle text as the opening text crawl for the cutscene.|
 |4|UINT32|Number of frames in which the subtitle is to remain onscreen.|
 
 Information starting at 0x800 and continuing until the end of the file contains audio timings for voices and BGM for each language. Each chunk is 72 bytes in size. Voice clip playback is determined by using the cutscene ID, so a value used by `E0000` will not be the same as a value used by `E0102`, for example.
@@ -343,7 +343,8 @@ The maximum number of audio entries is 512.
 |Offset|Type|Description|
 |-|-|-|
 |0|UINT32|Frame in which the audio clip begins to play|
-|4|UINT16|Unknown|
+|4|Byte|SFX initializer. Setting this value to 0 will start sound effect playback at the frame specified|
+|5|Byte|Credits control. FF is a null entry and the effect seems to only work with `E0210`. Higher values reduce the scrolling speed of the credits|
 |6|UINT16|Number of the voice clip that's to be loaded if applicable. This number is added to a default value set by each cutscene and the result is compared against a master array to load the desired voice clip. FF FF denotes a null entry|
 |8|Text|Name of audio track that's to be loaded, if applicable. Placing a hex value of 30 in this spot will stop the current audio track from playing|
 |18|Text|Name of the jingle that's to be loaded, if applicable. No cutscenes appear to use this feature.|
