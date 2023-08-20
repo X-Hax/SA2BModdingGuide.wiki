@@ -3,7 +3,7 @@ The following is a list of all the texture packs in Sonic Adventure 2.
 
 For the Dreamcast version, the texture packages are stored within the `SONIC2` folder on the disc, usually compressed into PRS files. Note that some texture packs - namely, those related to Kart Racing - are saved as PVM files.<br />
 For the GameCube version, the texture packages are stored in the root of the disc, but the textures are saved as GVR files within the PRS archives.<br />
-The PC version stores the textures in the `resource/gd_PC` path of the given installation directory. Some texture packs were converted to the PAK file system, which overrides the included GameCube texture packs when applicable. The PAK files are stored in either the `PRS` folder or the `SOC` folder within the Sonic Adventure 2 game files. Event textures that are using PAK files store those files in the event/prs folder path. The PAK files stored within the `SOC` folder can only be extracted and rebuilt with PAKTool. This program is included in SA Tools.
+The PC version stores the textures in the `resource/gd_PC` path of the given installation directory. Some texture packs were converted to the PAK file system, which overrides the included GameCube texture packs when applicable. The PAK files are stored in either the `PRS` folder or the `SOC` folder within the Sonic Adventure 2 game files. Event textures that are using PAK files store those files in the `event/prs` folder path. The PAK files stored within the `SOC` folder can only be extracted and rebuilt with PAKTool. This program is included in SA Tools.
 
 |Name|Description|Notes|
 |-|-|-|
@@ -499,8 +499,8 @@ The PC version stores the textures in the `resource/gd_PC` path of the given ins
 |OBJTEX_STG38|Cannon's Core (Knuckles) object textures||
 |OBJTEX_STG39|Mission Street 2P object textures||
 |OBJTEX_STG40|Final Chase object textures||
-|OBJTEX_STG42|Cosmic Wall object textures||
-|OBJTEX_STG43|Sonic vs. Shadow 2 object textures||
+|OBJTEX_STG42|Sonic vs. Shadow 2 object textures||
+|OBJTEX_STG43|Cosmic Wall object textures||
 |OBJTEX_STG44|Mad Space object textures||
 |OBJTEX_STG45|Sand Ocean 2P object textures||
 |OBJTEX_STG46|Dry Lagoon 2P object textures|SA2B Only|
