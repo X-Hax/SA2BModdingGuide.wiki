@@ -1,5 +1,5 @@
 # Cutscenes
-Depending on the version of SA2, the data for the event cutscenes can differ. `EXXXX.PRS` is the main file, while the `_0` to `_J` files contain miscellaneous resources, such as audio timings and lighting/screen fade information. In the Dreamcast version, the models and animation data for a scene are all contained within the main file, while in SA2B, the animation data was split off into an uncompressed file labeled exxxxmotion.bin. With two exceptions in the DC version - those being `E0203` and `E0210` - the event files can only be interpreted by the game if the main file is compressed.
+Depending on the version of SA2, the data for the event cutscenes can differ. `EXXXX.PRS` is the main file, while the `_0` to `_J` files contain miscellaneous resources, such as audio timings and lighting/screen fade information. In the Dreamcast version, the models and animation data for a scene are all contained within the main file, while in SA2B, the animation data was split off into an uncompressed file labeled `exxxxmotion.bin`. With two exceptions in the DC version - those being `E0203` and `E0210` - the event files can only be interpreted by the game if the main file is compressed.
 
 Files that are labeled as `evmes??.prs` contain the subtitle text and their assignments per cutscene. The first `?` wildcard starts with either `H`, `D`, or `L`, denoting the text used for the Hero Story, Dark Story, and Last Episode respectively. The second `?` wildcard contains a number from `0` to `5`, which represents the language. As an example, `evmesH1` contains all the English subtitle information for the Hero Story cutscenes. The contents of these files can be edited using _SA2CutsceneTextEditor_.
 
@@ -89,7 +89,7 @@ The upgrade list is constant throughout the game. To work around a technical lim
 |18|Mech Eggman's cockpit window (SA2B only)|
 
 ## Mech Parts List
-The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are rendered invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. 
+The list used to detect mech character parts is constant throughout the game. The way this list works is that each part of the mech is referenced via pointer to its OBJECT struct and pieces that are deemed redundant are given the "hide" object flag to render them invisible. For example, if the player has acquired Mech Tails' Bazooka upgrade, his Vulcan Cannon won't render on his model and vice versa. 
 
 The list is essentially split into three sections, with the first two including pointers to the upgrade models and the last section focusing on the regular models if they exist. The order of the upgrades in the list is identical to a set of flags that are found in the game's code, which is the basis for the descriptions found in the table. The Tornado object in E0004 references its Vulcan Cannon where the Bazooka upgrade would normally be referenced. The reasoning for this is unclear at the moment.
 
@@ -212,7 +212,7 @@ The maximum number of simple particle effect entries per cutscene is 2048.
 ## Object Lighting Information
 Starting at 0x26800 are 68-byte chunks that dictate the object lighting information for the corresponding cutscene. The last 20 bytes can be considered a buffer for now.
 
-Lighting information is split into four sections of 256 entries each and all four sets are combined at runtime.
+Lighting information is split into four sections of 256 entries each and all four sets are combined at runtime, depending on certain settings and game versions. Dreamcast uses the first set of instructions and a combination of the other three via enabling specific entity flags, while SA2B will always use the first two sets of lighting information while ignoring the other two sets. "Scene 0" models are always given a default lighting value unrelated to these parameters, with the Dreamcast version allowing for the usage of entity flags to apply certain lighting combinations.
 
 There are a maximum of 1024 possible lighting entries per cutscene.
 
