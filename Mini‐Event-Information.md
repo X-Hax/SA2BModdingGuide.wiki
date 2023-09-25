@@ -18,8 +18,7 @@ The contents of these files can be broken down as follows:
 |20|Pointer|Mech Tails' pointer array|
 |24|Pointer|Mech Eggman's pointer array|
 
-Any models that are referenced by specific model IDs in each character's model information will be rendered invisible for the duration of these scenes. The children 
-of these models will also be affected by this function, as it directly alters flags within the referenced model's data to achieve this effect. Please refer to each character's model ID lists found [here](https://github.com/X-Hax/SA2BModdingGuide/wiki/Character-Model-IDs#main-character-model-ids) for more information.
+Any models that are referenced by specific model IDs in each character's model information will be rendered invisible for the duration of these scenes. The way this works is that the game directly alters flags within the referenced model's data to achieve this effect, which can have adverse effects if the reference points to a joined mesh, i.e. an arm can be rendered invisible if the targeted model ID only points to the hand and the two parts are one continuous mesh. Please refer to each character's model ID lists found [here](https://github.com/X-Hax/SA2BModdingGuide/wiki/Character-Model-IDs#main-character-model-ids) for more information.
 
 The order for each character's pointer array always begins with the player model's animations, followed by the model -> animation -> shape motion data sets for each cutscene model. The head's data goes first, followed by the mouth, then the left hand, and finally the right hand.<br />
 
