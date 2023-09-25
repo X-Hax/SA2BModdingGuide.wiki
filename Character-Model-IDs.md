@@ -64,16 +64,16 @@ The following lists denote each character's model data as it appears within thei
 |0|Model Root||
 |1|Model Root 2||
 |2|Model Root 3||
-|3|Head (Complete)||
-|4|Right Eye||
-|5|Left Eye||
+|3|Head (Complete)|Reference used for head tracking feature|
+|4|Right Eye|Reference used for head tracking feature|
+|5|Left Eye|Reference used for head tracking feature|
 |6|Jumpball||
 |7|Head Modifier|DC Only|
 |8|Head (Complete)||
 |9|Right Foot Toe||
 |10|Left Foot Toe||
-|11|Right Foot Heel||
-|12|Left Foot Heel||
+|11|Right Foot Heel|Reference used for positioning Light Shoes (Right)|
+|12|Left Foot Heel|Reference used for positioning Light Shoes (Left)|
 |13|Light Shoes (Right)||
 |14|Light Shoes (Left)||
 |15|Right Hand Parent Node||
@@ -82,10 +82,10 @@ The following lists denote each character's model data as it appears within thei
 |18|Left Arm||
 |19|Ball Aura||
 |20|Dash Trail||
-|21|Head (Without Muzzle)||
-|22|Muzzle||
-|23|Right Hand Parent Node||
-|24|Left Hand Parent Node||
+|21|Head (Without Muzzle)|Reference used for the jiggle feature and mini-event model hiding code|
+|22|Muzzle|Reference used for mini-event model hiding code|
+|23|Right Hand Parent Node|Reference used for mini-event model hiding code and Bounce Bracelet/Magic Gloves positioning|
+|24|Left Hand Parent Node|Reference used for mini-event model hiding code and Flame Ring positioning|
 |25|Flame Ring||
 |26|Bounce Bracelet||
 |27|Magic Gloves||
@@ -126,9 +126,9 @@ The following lists denote each character's model data as it appears within thei
 |62|LoD2 Left Arm||
 |63|LoD2 Right Hand Parent Node||
 |64|LoD2 Left Hand Parent Node||
-|391|Head (Without Muzzle)|PSO/Holiday Sonic costumes only|
-|392|Head (Without Muzzle)|PSO/Holiday Sonic costumes only|
-|393|LoD2 Head (Without Muzzle)|PSO/Holiday Sonic costumes only|
+|391|Head (Without Muzzle)|Reference used for headset positioning, PSO/Holiday Sonic costumes only|
+|392|Head (Without Muzzle)|Reference used for headset positioning, PSO/Holiday Sonic costumes only|
+|393|LoD2 Head (Without Muzzle)|Reference used for headset positioning, PSO/Holiday Sonic costumes only|
 |394|Headset|PSO Sonic costume only|
 
 ## Shadow Model IDs
@@ -137,16 +137,16 @@ The following lists denote each character's model data as it appears within thei
 |65|Model Root||
 |66|Model Root 2||
 |67|Model Root 3||
-|68|Head (Complete)||
-|69|Right Eye||
-|70|Left Eye||
+|68|Head (Complete)|Reference used for the head tracking feature|
+|69|Right Eye|Reference used for the head tracking feature|
+|70|Left Eye|Reference used for the head tracking feature|
 |71|Jumpball||
 |72|Head Modifier|DC Only|
 |73|Head (Complete)||
-|74|Right Foot Toe||
-|75|Left Foot Toe||
-|76|Right Foot Heel||
-|77|Left Foot Heel||
+|74|Right Foot Toe|Reference used for positioning right foot skating thrust models|
+|75|Left Foot Toe|Reference used for positioning left foot skating thrust models|
+|76|Right Foot Heel|Reference used for positioning Air Shoes (Right)|
+|77|Left Foot Heel|Reference used for positioning Air Shoes (Left)|
 |78|Air Shoes (Right)||
 |79|Air Shoes (Left)||
 |80|Right Hand Parent Node||
@@ -155,12 +155,12 @@ The following lists denote each character's model data as it appears within thei
 |83|Left Arm||
 |84|Ball Aura||
 |85|Dash Trail||
-|86|Head (Without Muzzle)||
-|87|Muzzle||
-|88|Right Hand Parent Node||
-|89|Left Hand Parent Node||
-|90|Right Foot Heel||
-|91|Left Foot Heel||
+|86|Head (Without Muzzle)|Reference used for the jiggle feature and mini-event model hiding code|
+|87|Muzzle|Reference used for mini-event model hiding code|
+|88|Right Hand Parent Node|Reference used for mini-event model hiding code|
+|89|Left Hand Parent Node|Reference used for mini-event model hiding code and Flame Ring positioning|
+|90|Right Foot Heel|Reference used for positioning right heel skating thrust models|
+|91|Left Foot Heel|Reference used for positioning left heel skating thrust models|
 |92|Skating Thrust (Left Toe, Narrow)||
 |93|Skating Thrust (Left Toe, Wide)||
 |94|Skating Thrust (Left Heel, Wide)||
@@ -218,29 +218,29 @@ The following lists denote each character's model data as it appears within thei
 |142|Model Root||
 |143|Model Root 2||
 |144|Model Root 3||
-|145|Head (Complete)||
-|146|Right Eye||
-|147|Left Eye||
+|145|Head (Complete)|Reference used for the head tracking feature|
+|146|Right Eye|Reference used for the head tracking feature|
+|147|Left Eye|Reference used for the head tracking feature|
 |148|Head Modifier|DC Only|
 |149|Head (Complete)||
 |150|Right Foot Toe||
 |151|Left Foot Toe||
-|152|Right Hand||
-|153|Left Hand||
+|152|Right Hand|Reference used for positioning right hand upgrade models|
+|153|Left Hand|Reference used for positioning left hand upgrade models|
 |154|Right Arm||
 |155|Left Arm||
-|156|Head (Without Muzzle)||
-|157|Muzzle||
-|158|Right Hand Parent Node||
-|159|Left Hand Parent Node||
-|160|Head (Without Muzzle)||
+|156|Head (Without Muzzle)|Reference used for the jiggle feature and mini-event model hiding code|
+|157|Muzzle|Reference used for mini-event model hiding code|
+|158|Right Hand Parent Node|Reference used for mini-event model hiding code|
+|159|Left Hand Parent Node|Reference used for mini-event model hiding code|
+|160|Head (Without Muzzle)|Reference used for Sunglasses positioning|
 |161|Sunglasses||
 |162|Shovel Claw (Right)||
 |163|Shovel Claw (Left)||
 |164|Hammer Glove (Right)||
 |165|Hammer Glove (Left)||
 |166|Head (Gliding)||
-|167|Torso||
+|167|Torso|Reference used for Air Necklace positioning|
 |168|Air Necklace||
 |169|LoD Model||
 |170|Drill Claw Afterimage||
@@ -251,10 +251,10 @@ The following lists denote each character's model data as it appears within thei
 |171|Model Root||
 |172|Model Root 2||
 |173|Model Root 3||
-|174|Torso||
-|175|Head (Complete)||
-|176|Right Eye||
-|177|Left Eye||
+|174|Torso|Reference used for the jiggle feature|
+|175|Head (Complete)|Reference used for the head tracking feature|
+|176|Right Eye|Reference used for the head tracking feature|
+|177|Left Eye|Reference used for the head tracking feature|
 |178|Head Modifier|DC Only|
 |179|Head (Complete)||
 |180|Right Foot Toe||
@@ -263,25 +263,25 @@ The following lists denote each character's model data as it appears within thei
 |183|Left Hand Parent Node||
 |184|Right Arm||
 |185|Left Arm||
-|186|Head (Without Muzzle)||
-|187|Muzzle||
+|186|Head (Without Muzzle)|Reference used for the jiggle feature and mini-event model hiding code|
+|187|Muzzle|Reference used for mini-event model hiding code|
 |188|Right Hand Parent Node||
 |189|Left Hand Parent Node||
 |190|Wings||
-|191|Torso||
+|191|Torso|Reference used for positioning the wings|
 |192|Heart Plate (Right Foot)||
-|193|Right Foot Toe||
+|193|Right Foot Toe|Reference used for positioning the right Heart Plate and Pick Nails (Right)|
 |194|Right Foot Toe||
 |195|Pick Nails (Right)||
 |196|Heart Plate (Left Foot)||
-|197|Left Foot Toe||
+|197|Left Foot Toe|Reference used for positioning the left Heart Plate and Pick Nails (Left)|
 |198|Left Foot Toe||
 |199|Pick Nails (Left)||
-|200|Right Foot Heel||
+|200|Right Foot Heel|Reference used for positioning Iron Boots (Right)|
 |201|Iron Boots (Right)||
-|202|Left Foot Heel||
+|202|Left Foot Heel|Reference used for positioning Iron Boots (Left)|
 |203|Iron Boots (Left)||
-|204|Head (Without Muzzle)||
+|204|Head (Without Muzzle)|Reference used for Treasure Scope positioning|
 |205|Treasure Scope||
 |206|LoD Model||
 |207|Drill Dive Afterimage||
@@ -292,9 +292,9 @@ The following lists denote each character's model data as it appears within thei
 |208|Model Root||
 |209|Model Root 2||
 |210|Model Root 3||
-|211|Head (Complete)||
-|212|Right Eye||
-|213|Left Eye||
+|211|Head (Complete)|Reference used for the head tracking feature|
+|212|Right Eye|Reference used for the head tracking feature|
+|213|Left Eye|Reference used for the head tracking feature|
 |214|Head Modifier|DC Only|
 |215|Head (Complete)||
 |216|Right Foot Toe||
@@ -303,12 +303,12 @@ The following lists denote each character's model data as it appears within thei
 |219|Left Hand Parent Node||
 |220|Right Arm||
 |221|Left Arm||
-|222|Tails (Walking)||
+|222|Tails (Walking)|Reference used for the jiggle feature|
 |223|Tail Node|Positioning for Tails' tails|
-|224|Head (Without Muzzle)||
-|225|Muzzle||
-|226|Right Hand Parent Node||
-|227|Left Hand Parent Node||
+|224|Head (Without Muzzle)|Reference used for mini-event model hiding code|
+|225|Muzzle|Reference used for mini-event model hiding code|
+|226|Right Hand Parent Node|Reference used for mini-event model hiding code|
+|227|Left Hand Parent Node|Reference used for mini-event model hiding code|
 |228|Tails (Flying)||
 |229|Tails (Idle)||
 |528|Shadow Model|SA2B Only|
