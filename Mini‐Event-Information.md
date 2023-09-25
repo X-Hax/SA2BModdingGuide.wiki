@@ -1,7 +1,7 @@
 # Mini-Event Scenes
 Scenes that are labeled as `MEXXXX.PRS` in the event files are cutscenes that occur within a game state, such as before certain boss fights like Big Foot and Flying Dog. The contents of these files are not as robust as those of the main cutscenes, often only containing animation and shape motion data for the designated characters. As these scenes rely on the player models, specific parts of their body are omitted and replaced with cutscene-specific variants for the duration of the scene, with the exception of Mech Eggman as he only requires animation data. <br />
 <br />
-The assets found within the main mini-event files can be extracted with splitEvent. They can be repacked with buildEvent, but at the moment, only model replacements work properly if shape motion functionality is disabled for them. Animation changes **will crash the game**.<br />
+The assets found within the main mini-event files can be extracted with splitEvent. They can be repacked with buildEvent, but at the moment, there are file size limitations that prevent elaborate editing from being possible if not handled correctly. If the final file size exceeds roughly 550kb, **the game will crash**.<br />
 <br />
 The contents of these files can be broken down as follows:
 
@@ -18,7 +18,8 @@ The contents of these files can be broken down as follows:
 |20|Pointer|Mech Tails' pointer array|
 |24|Pointer|Mech Eggman's pointer array|
 
-For Sonic, Shadow, and Knuckles' player models, any models attached to nodes 42 (Left Hand), 47 (Mouth), 49 (Head), and 61 (Right Hand) will be omitted for the duration of the scene. Rouge only omits models attached to nodes 47 and 49.
+Any models that are referenced by specific model IDs in each character's model information will be rendered invisible for the duration of these scenes. The children 
+of these models will also be affected by this function, as it directly alters flags within the referenced model's data to achieve this effect. Please refer to each character's model ID lists found [here](https://github.com/X-Hax/SA2BModdingGuide/wiki/Character-Model-IDs#main-character-model-ids) for more information.
 
 The order for each character's pointer array always begins with the player model's animations, followed by the model -> animation -> shape motion data sets for each cutscene model. The head's data goes first, followed by the mouth, then the left hand, and finally the right hand.<br />
 
