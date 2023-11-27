@@ -55,6 +55,8 @@ Once the addon is installed, Blender can now import and export Sonic Adventure f
 
 If you would like to create a new level from scratch, you can begin modeling a level as you would normally in blender. If you're downloading a map from online, you can import it into blender by selecting "**File -> Import**." If you'd like to update or use an existing Sonic Adventure map, you can import it into blender by selecting "**File -> Import -> Sonic Adv. lvl (.*lvl)**." Importing Sonic Adventure levels also automatically completes a few steps, making it an easy option.
 
+If you would like to port over an existing map from another game, [models-resource](https://www.models-resource.com/) can be a great source for files. Maps will come in different formats you can import into Blender, and commonly come with texture packs. You can create a texture PAK following the "Creating a Custom Texture Pack" portion of this guide. Continue following the guide from here to import the Pak, and once that is done, you can assign textures using BlenderSASupport's "Auto Assign Textures" button in the "Scene Information" tab.
+
 > **Note:** Sonic Adventure and its modding capabilities are currently limited. Modern maps may not work in ways that you might expect, and depending on complexity, collision may not work correctly.
 
 ### Scaling
