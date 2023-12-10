@@ -1283,22 +1283,22 @@ This section contains voice entries from 1000-1999.
 |1243|Rouge|So cute.|Petting Chao|
 |1244|Knuckles|No time for games!|2P Ability Charge-up|
 |1245|Rouge|Here I come!|2P Ability Charge-up|
-|1246|Knuckles|Get down!|2P Use Ability|
-|1247|Rouge|Hip Drop!||
-|1248|Knuckles|Take this!||
+|1246|Knuckles|Get down!|Hammer Punch|
+|1247|Rouge|Hip Drop!|Hip Drop|
+|1248|Knuckles|Take this!|Thunder Arrow|
 |1249|Rouge|Black Wave!|2P Black Wave Ability|
 |1250|Knuckles|Take that!||
 |1251|Rouge|Charm Ray!||
 |1252|Knuckles|I am one with the Master Emerald.|2P Intro|
 |1253|Rouge|I won't lose to the likes of you!|2P Intro|
-|1254|Knuckles|Hm, not as strong as you thought you were!||
+|1254|Knuckles|Hm, not as strong as you thought you were!|2P Victory|
 |1255|Rouge|All the world's jewels will be mine!|2P Victory|
-|1256|Knuckles|You need more practice.||
-|1257|Rouge|Haha, I'm better than you are!||
-|1258|Knuckles|You have no chance against me!||
-|1259|Rouge|I won't give you a chance!||
-|1260|Knuckles|You won't be so lucky this time.||
-|1261|Rouge|This time, I'm serious!||
+|1256|Knuckles|You need more practice.|2P Victory (Best of 3)|
+|1257|Rouge|Haha, I'm better than you are!|2P Victory (Best of 3)|
+|1258|Knuckles|You have no chance against me!|2P Intro (Winning)|
+|1259|Rouge|I won't give you a chance!|2P Intro (Winning)|
+|1260|Knuckles|You won't be so lucky this time.|2P Intro (Losing)|
+|1261|Rouge|This time, I'm serious!|2P Intro (Losing)|
 |1262|Knuckles|My emerald, my destiny.|2P Get 1st Emerald|
 |1263|Rouge|Looks like I'm winning, as usual.|2P Get 1st Emerald|
 |1264|Knuckles|We're tied now.|2P tied|
@@ -1325,16 +1325,16 @@ This section contains voice entries from 1000-1999.
 |1285|Rouge|*gasp*|Coming up for air|
 |1286|Knuckles|It's closer!||
 |1287|Rouge|It's got to be close!||
-|1288|Knuckles|Here I come.||
-|1289|Rouge|Here I come!||
+|1288|Knuckles|Here I come.|Speed Shoes/Invincibility|
+|1289|Rouge|Here I come!|Speed Shoes/Invincibility|
 |1290|Knuckles|Ooo|Taking damage|
 |1291|Rouge|Ow!|Taking damage|
 |1292|Knuckles|Oof|Unused scared clip?|
 |1293|Rouge|Aaaah|Unused scared clip?|
 |1294|Knuckles|Shoot!|Knocked down|
 |1295|Rouge|Ouch!|Knocked down|
-|1296|Knuckles|...drats!|2P take damage from ability|
-|1297|Rouge|Quit it!|2P take damage from ability|
+|1296|Knuckles|...drats!|Captured/stunned from 2P Level 1 Special Attack|
+|1297|Rouge|Quit it!|Captured/stunned from 2P Level 1 Special Attack|
 |1298|Knuckles|Hey, get off me!|Unused|
 |1299|Rouge|Hands off me!|Unused|
 |1300|Knuckles|It's over...|Death Quote|
@@ -1347,8 +1347,8 @@ This section contains voice entries from 1000-1999.
 |1307|Rouge|AAAH|Scared|
 |1308|Knuckles|Hey!||
 |1309|Rouge|Yeah!||
-|1310|Knuckles|Here we go!||
-|1311|Rouge|Let's go!||
+|1310|Knuckles|Here we go!|Kart Race Boost/2P Alternate Costume Intro|
+|1311|Rouge|Let's go!|Kart Race Boost|
 |1312|Knuckles|Yeah!||
 |1313|Rouge|Go!||
 |1314|Knuckles|See you later!|Reaching 1st in Kart Race|
@@ -1379,10 +1379,10 @@ This section contains voice entries from 1000-1999.
 |1339|Rouge|I guess I took a little too much time.|Rank D|
 |1340|Knuckles|I have to try harder.|Rank E|
 |1341|Rouge|I'm ashamed to call myself a hunter!|Rank E|
-|1342|Knuckles|Huh. What a hassle!||
-|1343|Rouge|Not bad, huh? I'm pretty strong, all right!||
-|1344|Knuckles|Get away from my emerald!||
-|1345|Rouge|Now give me back those jewels!||
+|1342|Knuckles|Huh. What a hassle!|Defeat King Boom Boo|
+|1343|Rouge|Not bad, huh? I'm pretty strong, all right!|Defeat Flying Dog|
+|1344|Knuckles|Get away from my emerald!|Defeat Rouge|
+|1345|Rouge|Now give me back those jewels!|Defeat Knuckles|
 |1346|Knuckles|Here I come!||
 |1347|Rouge|Get ready for this!||
 |1348|Rouge|This is it!||
@@ -1438,26 +1438,26 @@ This section contains voice entries from 1000-1999.
 |1398|Omochao|Owie! Why do I have to go through this?||
 |1399|Omochao|They're not after me, are they? You're terrible!||
 |1400|Omochao|Ouch! Chao Doctor, help me!||
-|1401|Omochao|Phew! That big truck scared me.||
-|1402|Omochao|What are you thinking, trying to finish this stage with me?||
-|1403|Omochao|All I can see is water. Where is my home?||
-|1404|Omochao|I got to get out of here, before the island blows up!||
-|1405|Omochao|A pumpkin ghost! I'm afraid...||
-|1406|Omochao|Maybe it rusted because of the water.||
-|1407|Omochao|Wow, that was scary! I'm going home to watch TV.||
-|1408|Omochao|Where am I? Somebody help me!||
-|1409|Omochao|How'd I get into outer space? Oh well!||
-|1410|Omochao|Hm, this looks like a game I've seen before.||
-|1411|Omochao|I'll find my own way home. Bye-bye!||
-|1412|Omochao|I'm going to play with the turtle now.||
-|1413|Omochao|I feel dizzy.||
-|1414|Omochao|I'm out of here before the robot gets me!||
-|1415|Omochao|Let me out of this safe!||
-|1416|Omochao|This fog reminds me of San Francisco.||
-|1417|Omochao|Wow, it's getting late. I got to go to kindergarten.||
-|1418|Omochao|You should always tell the truth.||
-|1419|Omochao|I'll use my propeller to fly in space. Why is that?||
-|1420|Omochao|I've never been here before. I'm going sightseeing!||
+|1401|Omochao|Phew! That big truck scared me.|Clear City Escape while holding Omochao|
+|1402|Omochao|What are you thinking, trying to finish this stage with me?|Clear Wild Canyon while holding Omochao|
+|1403|Omochao|All I can see is water. Where is my home?|Clear Metal Harbor while holding Omochao|
+|1404|Omochao|I got to get out of here, before the island blows up!|Clear Green Forest while holding Omochao|
+|1405|Omochao|A pumpkin ghost! I'm afraid...|Clear Pumpkin Hill while holding Omochao|
+|1406|Omochao|Maybe it rusted because of the water.|Clear Aquatic Mine while holding Omochao|
+|1407|Omochao|Wow, that was scary! I'm going home to watch TV.|Clear Pyramid Cave while holding Omochao|
+|1408|Omochao|Where am I? Somebody help me!|Clear Death Chamber while holding Omochao|
+|1409|Omochao|How'd I get into outer space? Oh well!|Clear Meteor Herd while holding Omochao|
+|1410|Omochao|Hm, this looks like a game I've seen before.|Clear Crazy Gadget while holding Omochao|
+|1411|Omochao|I'll find my own way home. Bye-bye!|Clear Final Rush while holding Omochao|
+|1412|Omochao|I'm going to play with the turtle now.|Clear Dry Lagoon while holding Omochao|
+|1413|Omochao|I feel dizzy.|Clear Radical Highway while holding Omochao|
+|1414|Omochao|I'm out of here before the robot gets me!|Clear Egg Quarters while holding Omochao|
+|1415|Omochao|Let me out of this safe!|Clear Security Hall while holding Omochao|
+|1416|Omochao|This fog reminds me of San Francisco.|Clear White Jungle while holding Omochao|
+|1417|Omochao|Wow, it's getting late. I got to go to kindergarten.|Clear Sky Rail while holding Omochao|
+|1418|Omochao|You should always tell the truth.|Clear Mad Space while holding Omochao|
+|1419|Omochao|I'll use my propeller to fly in space. Why is that?|Clear Final Chase while holding Omochao|
+|1420|Omochao|I've never been here before. I'm going sightseeing!|Clear Cannon's Core while holding Omochao|
 |1421|Omochao|I'm almost out of energy. I need to be wound back up.||
 |1422|Omochao|All right. Whatever!||
 |1423|Omochao|If you don't stop that, I will tell the principal on you!||
@@ -1565,14 +1565,14 @@ This section contains voice entries from 1000-1999.
 |1525|Sonic|Time Stop!|2P Freeze Time|
 |1526|Shadow|Let me show you my real power!|2P Intro 1|
 |1527|Sonic|Let's do this!|2P Intro 1|
-|1528|Shadow|Hm. Faker! No chance to win against me!|2P Win|
+|1528|Shadow|Hm. Faker! No chance to win against me!|2P Win Against Sonic|
 |1529|Sonic|Hey guy, let's play again!|2P Win|
-|1530|Shadow|Hm. You disappoint me.|2P Win|
-|1531|Sonic|What's up, faker? Give up?|2P Win|
-|1532|Shadow|No matter what, you'll still lose.|2P Intro Round 2|
-|1533|Sonic|Okay, c'mon!|2P Intro Round 3|
-|1534|Shadow|Soon enough, I'll show you my true power.|2P Intro Round 3|
-|1535|Sonic|This time, I won't lose!|2P Intro Round 2|
+|1530|Shadow|Hm. You disappoint me.|2P Win (Best of 3)|
+|1531|Sonic|What's up, faker? Give up?|2P Win Against Shadow (Best of 3)|
+|1532|Shadow|No matter what, you'll still lose.|2P Intro Round 2 (Winning)|
+|1533|Sonic|Okay, c'mon!|2P Intro Round 2 (Winning)|
+|1534|Shadow|Soon enough, I'll show you my true power.|2P Intro Round 2 (Losing)|
+|1535|Sonic|This time, I won't lose!|2P Intro Round 2 (Losing)|
 |1536|Shadow|There's no time to play games!|Lightdash Chargeup|
 |1537|Sonic|Ready!|Lightdash Chargeup|
 |1538|Shadow|Vanish!|Lightdash Use|
@@ -1592,7 +1592,7 @@ This section contains voice entries from 1000-1999.
 |1552|Shadow|Here we go!|Round Clear, Speed Shoes & Invincible|
 |1553|Sonic|Yes!|Round Clear|
 |1554|Shadow|Oh!|Taking damage|
-|1555|Sonic|Here we go!||
+|1555|Sonic|Here we go!|Speed Shoes/Invincibility|
 |1556|Shadow|Ooo||
 |1557|Sonic|Ouch!|Taking damage|
 |1558|Shadow|Tch!|Slamming into wall|
@@ -1609,14 +1609,14 @@ This section contains voice entries from 1000-1999.
 |1569|Sonic|*gasp*|Drowning|
 |1570|Shadow|What?|Scared|
 |1571|Sonic|*yell*|Falling off stage|
-|1572|Shadow|Just a rookie!||
+|1572|Shadow|Just a rookie!|Reaching 1st in Kart Race|
 |1573|Sonic|Whoa!|Scared|
 |1574|Shadow|That's it!||
 |1575|Sonic|Yeah!||
 |1576|Shadow|I promise you... revenge!|2P Select|
 |1577|Sonic|Let's go!||
 |1578|Shadow|Wait for me, Maria!||
-|1579|Sonic|Later!||
+|1579|Sonic|Later!|Reaching 1st in Kart Race|
 |1580|Shadow|I'm out of time!||
 |1581|Sonic|Oops.||
 |1582|Shadow|Just a few more!||
@@ -1624,14 +1624,14 @@ This section contains voice entries from 1000-1999.
 |1584|Shadow|Ultimate victory!|Rank A|
 |1585|Sonic|Let's rock!|2P Select|
 |1586|Shadow|Hm. Too easy for me!|Rank B|
-|1587|Sonic|Bring it on!||
+|1587|Sonic|Bring it on!|2P Alternate Costume Intro|
 |1588|Shadow|That wasn't so hard.|Rank C|
 |1589|Sonic|I don't have much time!||
 |1590|Shadow|Maybe I didn't try hard enough.|Rank D|
 |1591|Sonic|Just a few more!||
 |1592|Shadow|I guess I'm not at full power here...|Rank E|
 |1593|Sonic|Yes!|Stage clear|
-|1594|Shadow|Hm. Pathetic humans!||
+|1594|Shadow|Hm. Pathetic humans!|Defeat Hot Shot|
 |1595|Sonic|*whistle* That was cool!|Rank A|
 |1596|Shadow|No time to hang out with the likes of you!|Defeat Sonic 1|
 |1597|Sonic|Too easy! Piece of cake!|Rank B|
@@ -1639,15 +1639,15 @@ This section contains voice entries from 1000-1999.
 |1599|Sonic|Just made it.|Rank C|
 |1600|Shadow|Get out, you ugly prototype!|Defeat Biolizard|
 |1601|Sonic|Huh. No problem.|Rank D|
-|1602|Shadow|I must destroy all the evil the professor has created!|Clear Last Story as Shadow|
+|1602|Shadow|I must destroy all the evil the professor has created!|Defeat FinalHazard|
 |1603|Sonic|Barely made it.|Rank E|
-|1604|Shadow|You're not as strong as I thought.|2P Win Round 1|
+|1604|Shadow|You're not as strong as I thought.|2P Win (Default)|
 |1605|Sonic|Hey guy, take care!|Defeat Big Foot|
 |1606|Sonic|Do you know who I am?|Defeat Shadow (1)|
 |1607|Sonic|Nice try, rocky!|Defeat the Egg Golem|
 |1608|Sonic|Game over, Shadow!|Defeat Shadow (2)|
 |1609|N/A|*beep*||
-|1610|Sonic|Did you really think you had a chance?||
+|1610|Sonic|Did you really think you had a chance?|Defeat FinalHazard|
 |1611|N/A|*beep*||
 |1612|Sonic|How's this?||
 |1613|Sonic|Nobody's faster than me!||
@@ -2183,15 +2183,15 @@ This section contains voice entries from 2000-2726.
 |2131|Sonic|Where does he get all that power? Is this the power of the Chaos Emeralds? Shadow, are you okay?||
 |2132|Shadow|The red swelling may be a weak spot. Sonic, aim for it!||
 |2133|Sonic|Shadow, how's your ring energy? Before you're depleted, make sure to change places with me to collect more rings!||
-|2134|Rouge|Can you hear me? Sonic, Shadow? Everyone here is rooting for you. Good luck, and give him trouble!||
+|2134|Rouge|Can you hear me? Sonic, Shadow? Everyone here is rooting for you. Good luck, and give him trouble!|Two minutes into FinalHazard (Shadow active)|
 |2135|N/A|*beep*||
-|2136|Amy|Can you both hear me? The ARK is close to the Earth! Please hurry up!||
+|2136|Amy|Can you both hear me? The ARK is close to the Earth! Please hurry up!|Two minutes into FinalHazard (Sonic active)|
 |2137|Shadow|*grunt* I don't have enough energy to change into my super form!||
 |2138|Sonic|Shadow, your power is getting weaker! Hey, are you okay?||
 |2139|Shadow|Maria, watch me! I will fulfill your wish!||
 |2140|Sonic|Shadow, at this rate, your super form won't last! Get back to the colony!||
-|2141|Knuckles|Sonic, we're in danger! The colony will enter the atmosphere in about 4 minutes!||
-|2142|Eggman|Can both of you hear me? Atmosphere entry in about 4 minutes! Hurry!||
+|2141|Knuckles|Sonic, we're in danger! The colony will enter the atmosphere in about 4 minutes!|One minute into FinalHazard (Sonic active)|
+|2142|Eggman|Can both of you hear me? Atmosphere entry in about 4 minutes! Hurry!|One minute into FinalHazard (Shadow active)|
 |2143|Shadow|*panting* Sonic... I can't keep this up... hurry!||
 |2144|Sonic|Shadow! Continuous use of your super form will cause you to disappear. Get back to the colony!||
 |2145|Shadow|*panting* Sonic, I think I've discovered what the Ultimate Life Form is. It might be you!||
@@ -2200,26 +2200,26 @@ This section contains voice entries from 2000-2726.
 |2148|Amy|There's no way to stop it now! You're out of time! Get out of there!!||
 |2149|Amy|You're out of time! Get out of there!||
 |2150|Rouge|There's no time left! Get out!||
-|2151|Sonic|Shadow, switch places with me. You're out of rings!||
-|2152|Sonic|Shadow, you're almost out of rings! You'll lose your super form!||
-|2153|Shadow|Sonic, what are you doing? You're almost out of rings. Switch places with me!||
-|2154|Shadow|Sonic, you're out of rings! You will lose your super form!||
-|2155|Sonic|Shadow, let me collect rings. Keep him busy for a while!||
-|2156|Sonic|It's up to you, Shadow.||
-|2157|Sonic|Yeah, take that, you creep! Shadow, are you okay?||
-|2158|Shadow|I'll collect the rings. Now it's up to you, Sonic!||
-|2159|Shadow|It's up to you, Sonic.||
-|2160|Shadow|All right. This is working! Sonic, how are you doing?||
-|2161|Sonic|Shadow, you need rest. Let me give it a try!||
-|2162|Sonic|We've almost got him!||
-|2163|Shadow|Sonic, leave it to me. I'll destroy him!||
-|2164|Shadow|Here I come, you creep!||
-|2165|Eggman|Can you hear me, Sonic? Shadow? He's very weak without his life-support system. Aim for the red swelling area to damage him. You're our last hope!||
-|2166|Amy|Sonic, Shadow? Can you hear me? You need rings to stay supercharged. Before your rings are depleted, remember to change places with each other.||
+|2151|Sonic|Shadow, switch places with me. You're out of rings!|15 rings left|
+|2152|Sonic|Shadow, you're almost out of rings! You'll lose your super form!|4 Rings left|
+|2153|Shadow|Sonic, what are you doing? You're almost out of rings. Switch places with me!|15 Rings left|
+|2154|Shadow|Sonic, you're out of rings! You will lose your super form!|4 Rings left|
+|2155|Sonic|Shadow, let me collect rings. Keep him busy for a while!|Switching to Shadow after damaging FinalHazard|
+|2156|Sonic|It's up to you, Shadow.|Manually switching to Shadow|
+|2157|Sonic|Yeah, take that, you creep! Shadow, are you okay?|Switching to Shadow after damaging FinalHazard (Below 2/3 health)|
+|2158|Shadow|I'll collect the rings. Now it's up to you, Sonic!|Switching to Sonic after damaging FinalHazard|
+|2159|Shadow|It's up to you, Sonic.|Manually switching to Sonic|
+|2160|Shadow|All right. This is working! Sonic, how are you doing?|Switching to Sonic after damaging FinalHazard (Below 2/3 health)|
+|2161|Sonic|Shadow, you need rest. Let me give it a try!|Super Sonic intro|
+|2162|Sonic|We've almost got him!|Super Sonic intro (FinalHazard below 2/3 health)|
+|2163|Shadow|Sonic, leave it to me. I'll destroy him!|Super Shadow intro|
+|2164|Shadow|Here I come, you creep!|Super Shadow intro (FinalHazard below 2/3 health)|
+|2165|Eggman|Can you hear me, Sonic? Shadow? He's very weak without his life-support system. Aim for the red swelling area to damage him. You're our last hope!|FinalHazard starting hint|
+|2166|Amy|Sonic, Shadow? Can you hear me? You need rings to stay supercharged. Before your rings are depleted, remember to change places with each other.|FinalHazard starting hint (Second attempt)|
 |2167|Tails|When you change places, make sure to fly in front of him to get to the other side. Good luck to both of you!||
-|2168|Knuckles|Sonic, can you hear me? When you take a hit, you won't be able to move. When you don't have many rings left, make sure to change places with Shadow as soon as you can.||
+|2168|Knuckles|Sonic, can you hear me? When you take a hit, you won't be able to move. When you don't have many rings left, make sure to change places with Shadow as soon as you can.|FinalHazard starting hint (Third attempt)|
 |2169|Rouge|Hang in there, the both of you!||
-|2170|Eggman|Sonic, Shadow! You two are the only ones who can stop him now!||
+|2170|Eggman|Sonic, Shadow! You two are the only ones who can stop him now!|FinalHazard start (Fourth+ attempt)|
 |2171|Rouge|Give it your best shot!||
 |2172|Tails|Sonic, Shadow!||
 |2173|Knuckles|You can do it!||
@@ -2531,7 +2531,7 @@ This section contains voice entries from 2000-2726.
 |2479|Shadow|Awakened from a deep sleep that lasted over 50 years...||
 |2480|Shadow|Dr. Eggman, the grandson of my creator, Professor Gerald, has freed me.||
 |2481|Shadow|The Doctor awakened me, and for that, I have granted him a wish.||
-|2482|Shadow|First, let me show you the true power I possess. In ten seconds, I was able to destroy the miltary hardware like it was a toy.||
+|2482|Shadow|First, let me show you the true power I possess. In ten seconds, I was able to destroy the military hardware like it was a toy.||
 |2483|Rouge|My name is Rouge the Bat, better known as the treasure hunter, Rouge.||
 |2484|Rouge|I just love jewels and cannot seem to get enough of them. I found this very valuable Master Emerald, but...||
 |2485|Rouge|This annoying echidna has been following me! He's so persistent!||
