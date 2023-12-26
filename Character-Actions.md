@@ -94,7 +94,7 @@ The following actions are exclusive to Sonic, Shadow, Amy and Metal Sonic, provi
 |74|Magic Hand||
 |75|Ramp trick||
 |76|Board||
-|77|Unknown||
+|77|Board Jump Charge|Seemingly unused; Sonic's code suggests the jump button would have been held to charge a jump, which is impossible|
 |78|Brake on board||
 |79|Fall with board||
 |80|Jump with board||
