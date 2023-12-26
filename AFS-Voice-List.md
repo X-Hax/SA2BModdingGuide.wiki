@@ -2331,12 +2331,12 @@ This section contains voice entries from 2000-2726.
 |2279|Omochao|Beware of Tails' homing missile! It scatters when it explodes, so stay as far away as possible.||
 |2280|Omochao|To avoid the missile, hide behind the wall!||
 |2281|Omochao|Watch how he moves and when he stops, then attack!||
-|2282|Eggman|You guys are funny-looking!||
-|2283|Knuckles|Aw, how cute.||
-|2284|Rouge|This isn't too bad.|2P Alternate Intro|
-|2285|Shadow|Hah.||
-|2286|Sonic|Hey kids, what's up?||
-|2287|Tails|Hey, everyone!||
+|2282|Eggman|You guys are funny-looking!|Chao World Idle Quote|
+|2283|Knuckles|Aw, how cute.|Chao World Idle Quote|
+|2284|Rouge|This isn't too bad.|2P Alternate Intro/Chao World Idle Quote|
+|2285|Shadow|Hah.|Chao World Idle Quote|
+|2286|Sonic|Hey kids, what's up?|Chao World Idle Quote|
+|2287|Tails|Hey, everyone!|Chao World Idle Quote|
 |2288|Omochao|It's a nice day.||
 |2289|Omochao|Chao are so cute!||
 |2290|Omochao|Hey, that hurt.||
@@ -2712,7 +2712,7 @@ This section contains voice entries from 2000-2726.
 |2660|Sonic|I'm Sonic.||
 |2661|Tails|My name is Miles "Tails" Prower.||
 |2662|Tails|I'm Tails.||
-|2663|Amy|Amy Rose is here!||
+|2663|Amy|Amy Rose is here!|2P Intro|
 |2664|Amy|Move aside, Knuckles!||
 |2665|Amy|Well, yeah.||
 |2666|Amy|WAAAAAA||
@@ -2734,8 +2734,8 @@ This section contains voice entries from 2000-2726.
 |2682|Amy|Hey, c'mon!|SA2B only|
 |2683|Amy|It's my turn now!|SA2B only|
 |2684|Amy|Here I come!|SA2B only|
-|2685|Amy|I'm getting excited!|SA2B only|
-|2686|Amy|I'm going to do my best, Sonic!|SA2B only|
+|2685|Amy|I'm getting excited!|SA2B only, Alternate 2P Intro|
+|2686|Amy|I'm going to do my best, Sonic!|SA2B only, used when Sonic is the opponent|
 |2687|Chaos Zero|*splash*|SA2B only|
 |2688|Chaos Zero|*splash*|SA2B only|
 |2689|Chaos Zero|*splash*|SA2B only|
@@ -2775,7 +2775,7 @@ This section contains voice entries from 2000-2726.
 |2723|Tikal|How can I make you understand?|SA2B only (Use Captive Light)|
 |2724|Tikal|I'm Tikal.|SA2B only (2P Battle Select)|
 |2725|Tikal|I must do something.|SA2B only (2P Intro 1)|
-|2726|Tikal|*copy of 2725*|SA2B only|
+|2726|Tikal|*copy of 2725*|SA2B only, the game can randomly select this voice for the 2P Intro|
 
 </p>
 </details>
