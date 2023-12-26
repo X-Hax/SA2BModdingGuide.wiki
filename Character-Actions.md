@@ -53,12 +53,12 @@ All characters pull their actions from the entries in this list, though some of 
 |38|Captured||
 |39|Grab onto ledge||
 |40|Ledge recover||
-|41|Unknown||
+|41|Fail to pick up large object||
 |42|Whistle||
 |43|Pet||
 |44|Throw Chao into machine||
-|45|Unknown||
-|46|Unknown||
+|45|Mystic Melody||
+|46|Mystic Melody||
 |47|Mystic Melody fail|This action is used when the Mystic Melody is played again after its effect has been activated|
 |48|Unknown||
 |49|Unknown||
@@ -100,10 +100,10 @@ The following actions are exclusive to Sonic, Shadow, Amy and Metal Sonic, provi
 |80|Jump with board||
 |81|Board trick||
 |82|Wall bump with board||
-|83|Unknown||
-|84|Unknown||
-|85|Unknown||
-|86|Unknown||
+|83|Activate Gravity Lever||
+|84|2P Speed Up||
+|85|2P Attack||
+|86|2P Stop Time||
 |87|Black Shield|SA2B only|
 
 # Hunting-Type Actions
@@ -133,10 +133,10 @@ The following actions are exclusive to Knuckles, Rouge, Tikal and Chaos Zero, pr
 |79|Float in water||
 |80|Swim||
 |81|Dive underwater||
-|82|Unknown||
-|83|Unknown||
-|84|Unknown||
-|85|Unknown||
+|82|Sunglasses||
+|83|2P Earthquake||
+|84|2P Attack||
+|85|2P Stop Opponent||
 |86|Turtle dive||
 |87|Hold underwater turtle||
 
@@ -147,8 +147,8 @@ The following actions are exclusive to Mech Tails, Mech Eggman, Chao Walker and 
 |59|Unknown||
 |60|Hover||
 |61|Boxing Glove||
-|62|Propeller Punch|
-|63|Unknown||
+|62|Propeller Punch||
+|63|2P Missile Special||
 |64|Rocket Launcher||
 |65|Power Laser||
 |66|Unknown||
