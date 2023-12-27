@@ -1669,24 +1669,24 @@ This section contains voice entries from 1000-1999.
 |1629|Tails|Hu.|Jump|
 |1630|Eggman|*gasp* That was a close one!|Balancing on edge|
 |1631|Tails|Oops.|Balancing on edge|
-|1632|Eggman|On guard, Tails!|2P Charged Up|
-|1633|Tails|Recharged!||
+|1632|Eggman|On guard, Tails!|2P Special Attack ready, Tails is the opponent|
+|1633|Tails|Recharged!|2P Special Attack ready|
 |1634|Eggman|Take this!|2P Fire Laser Missle|
 |1635|Tails|Fire laser!||
 |1636|Eggman|How's this?!|2P Fire Rocket Missles|
 |1637|Tails|Fire Rocket Launcher!||
 |1638|Eggman|You're no match for me!||
 |1639|Tails|Fire Power Laser!||
-|1640|Eggman|Do you think you can beat me?|2P Intro 1|
-|1641|Tails|I'll beat you!|2P Intro 1|
-|1642|Eggman|Better luck next time, fox boy!|2P Win 2|
-|1643|Tails|Yeah! I won!|2P Win 1|
-|1644|Eggman|Hahaha! How's that?|2P Win 1|
-|1645|Tails|Eggman, you're no challenge!|2p Intro 2|
-|1646|Eggman|At least make it challenging!|2P Intro 2|
-|1647|Tails|Let's do it one more time!|2P Intro 3|
-|1648|Eggman|This time, I will show you my power!|2P Intro 3|
-|1649|Tails|I'll win this time!||
+|1640|Eggman|Do you think you can beat me?|2P Intro|
+|1641|Tails|I'll beat you!|2P Intro|
+|1642|Eggman|Better luck next time, fox boy!|2P Win against Tails/Clear Tails vs. Eggman 1|
+|1643|Tails|Yeah! I won!|2P Win|
+|1644|Eggman|Hahaha! How's that?|2P Win|
+|1645|Tails|Eggman, you're no challenge!|2P Win against Eggman|
+|1646|Eggman|At least make it challenging!|2P Intro (Best of 3, winning)|
+|1647|Tails|Let's do it one more time!|2P Intro (Best of 3, winning)|
+|1648|Eggman|This time, I will show you my power!|2P Intro (Best of 3, losing)|
+|1649|Tails|I'll win this time!|2P Intro (Best of 3, losing)|
 |1650|Eggman|Yosh!|Good!-Jammin'! combo|
 |1651|Tails|Okay!|Good!-Jammin'! combo|
 |1652|Eggman|*chuckle*|Cool!-Awesome! combo|
@@ -1697,10 +1697,10 @@ This section contains voice entries from 1000-1999.
 |1657|Tails|Go go!||
 |1658|Eggman|HORAY|Boxing Glove|
 |1659|Tails|Go!|Propeller Punch|
-|1660|Eggman|You! I'll make you pay for this!||
-|1661|Tails|My power's failing!||
-|1662|Eggman|Oh no! My power is going down!||
-|1663|Tails|My machine has reached its limit...!||
+|1660|Eggman|You! I'll make you pay for this!|Major damage|
+|1661|Tails|My power's failing!|Major damage|
+|1662|Eggman|Oh no! My power is going down!|Critical damage|
+|1663|Tails|My machine has reached its limit...!|Critical damage|
 |1664|Eggman|I got it!|Acquired shield|
 |1665|Tails|I did it!|Acquired shield|
 |1666|Eggman|Power-up!|Acquired Speed Shoes/Invincibility|
@@ -1729,10 +1729,10 @@ This section contains voice entries from 1000-1999.
 |1689|Tails|Wait up!|Last place in Kart Racing|
 |1690|Eggman|Doh!||
 |1691|Tails|Not fair!||
-|1692|Eggman|The world is mine!||
+|1692|Eggman|The world is mine!|2P Battle screen selection|
 |1693|Tails|Oh no!||
 |1694|Eggman|This time, I'll make you pay for this!||
-|1695|Tails|Cyclone engage!||
+|1695|Tails|Cyclone engage!|2P Battle screen selection|
 |1696|Eggman|I got to go!||
 |1697|Tails|Here we go again!||
 |1698|Eggman|Where are the rest of the rings?||
@@ -1752,11 +1752,11 @@ This section contains voice entries from 1000-1999.
 |1712|Eggman|Now no one stands in my way!||
 |1713|Tails|I got to do better next time.|E Rank|
 |1714|Eggman|Anytime you're ready to battle!||
-|1715|Tails|Hey, how's that?!||
-|1716|Eggman|Oto!||
+|1715|Tails|Hey, how's that?!|Clear Tails vs. Eggman 1|
+|1716|Eggman|Oto!|Ledge grab, which is normally impossible|
 |1717|Tails|Like Sonic, I won't give up!||
 |1718|Eggman|YUSHO|Pick up item|
-|1719|Tails|Yo.||
+|1719|Tails|Yo.|Ledge grab|
 |1720|Eggman|Horey.|Putting object down|
 |1721|Tails|Isho|Picking up object|
 |1722|Eggman|Horey.|Throwing object in midair|
@@ -1769,14 +1769,14 @@ This section contains voice entries from 1000-1999.
 |1729|Tails|Everything will be okay.|Petting Chao|
 |1730|Eggman|YU|Slap/kick|
 |1731|Tails|Yusho.|Shaking object|
-|1732|Eggman|Yes! Recharged!||
+|1732|Eggman|Yes! Recharged!|2P Special Attack ready|
 |1733|Tails|*grunt*|Tail attack|
 |1734|Tails|Go!||
-|1735|Eggman|Hahaha! Sonic! Come here if you want to save her life!||
-|1736|Eggman|What are you doing?! Sonic! There's no time for games!||
-|1737|Eggman|You're too slow! Sonic, if you don't come here, she will die!||
-|1738|Announcer|Emergency! Emergency!||
-|1739|Eggman|Well done, Sonic, but you'll never leave this room alive! Haha!||
+|1735|Eggman|Hahaha! Sonic! Come here if you want to save her life!|Crazy Gadget intro (Story Mode)|
+|1736|Eggman|What are you doing?! Sonic! There's no time for games!|Plays 2 minutes into Crazy Gadget if the player hasn't reached the gravity maze (Story Mode)|
+|1737|Eggman|You're too slow! Sonic, if you don't come here, she will die!|Plays 4 minutes into Crazy Gadget and every 2 minutes afterwards until the player reaches the gravity maze (Story Mode)|
+|1738|Announcer|Emergency! Emergency!|Reaching the hallway before the gravity maze in Crazy Gadget (Story Mode)|
+|1739|Eggman|Well done, Sonic, but you'll never leave this room alive! Haha!|Entering the gravity maze in Crazy Gadget (Story Mode)|
 |1740|Omochao|Tails and Amy are in danger! Hurry, Sonic!||
 |1741|Omochao|The gravity control switch has messed up the forces of gravity! Use the switch to get out.||
 |1742|Omochao|You can change the gravitational force using the gravity control switch.||
@@ -1829,21 +1829,21 @@ This section contains voice entries from 1000-1999.
 |1789|Rouge|Where is that switch?|Cannon's Core Idle Quote 2|
 |1790|Sonic|The Cannon's Core is over there.|Cannon's Core Idle Quote 2|
 |1791|Tails|I should get over there, now!|Cannon's Core Idle Quote 2|
-|1792|Tails|The President must be over there! Let's go!||
+|1792|Tails|The President must be over there! Let's go!|Route 101 intro|
 |1793|Tails|Yeah, I found the President!|Clear Route 101|
 |1794|Tails|I'm getting closer!|Route 101 Checkpoint 1|
 |1795|Sonic|Tails! Did you find the President?|Route 101 half-way|
 |1796|Tails|Almost, Sonic! Just a few more minutes.|Route 101 half-way|
 |1797|Tails|Something's on the radar. We are very close!|Route 101 (unused)|
-|1798|Tails|Oh no! I lost him!|Route 101 (unused)|
-|1799|Rouge|I'm picking up the signal from the emerald. Fox boy, wait for me!||
-|1800|Rouge|I found it, fox boy!||
-|1801|Rouge|I must be getting closer!||
-|1802|Eggman|Rouge! Did you find Tails?||
-|1803|Rouge|Wait a minute. Be quiet! Just leave it to me!||
+|1798|Tails|Oh no! I lost him!|Route 101 failure by time out|
+|1799|Rouge|I'm picking up the signal from the emerald. Fox boy, wait for me!|Route 280 intro|
+|1800|Rouge|I found it, fox boy!|Clear Route 280|
+|1801|Rouge|I must be getting closer!|Route 280 first checkpoint|
+|1802|Eggman|Rouge! Did you find Tails?|Route 280 second checkpoint|
+|1803|Rouge|Wait a minute. Be quiet! Just leave it to me!|Route 280 second checkpoint|
 |1804|Rouge|The signal is strong; the emerald's close. Yes, I've got it!||
-|1805|Rouge|What a time to run out of gas...||
-|1806|Radio|Attention all units! Suspect seen heading south. Block all major roads and capture the suspect.||
+|1805|Rouge|What a time to run out of gas...|Route 280 failure by time out|
+|1806|Radio|Attention all units! Suspect seen heading south. Block all major roads and capture the suspect.|City Escape intro|
 |1807|Omochao|Hi! I'm Omochao! I'm here to help you!|City Escape Hint|
 |1808|Omochao|There are a lot of military robots around here. Be careful!|City Escape Hint|
 |1809|Omochao|Press A button on the ramp and you'll be able to do a trick!|City Escape Hint|
@@ -2115,7 +2115,7 @@ This section contains voice entries from 2000-2726.
 |2063|Eggman|Boy! This walker design is perfectly suited for space.|Cosmic Wall Idle Quote 2|
 |2064|Omochao|Did you find the cannon? Use it on the steel containers.||
 |2065|Eggman|Let's see if I can have some fun now!|Weapons Bed Idle Quote 1|
-|2066|Eggman|Those fools are no match for me!|Weapons Bed Idle Quote 2|
+|2066|Eggman|Those fools are no match for me!|Weapons Bed Idle Quote 2/2P Alternate Costume Intro|
 |2067|Eggman|Hahaha! You're just a kid! You couldn't beat me in a hundred years! Stupid little fox.|vs Tails 1 Intro|
 |2068|Eggman|What?|vs Tails 1 Hurt 1|
 |2069|Eggman|Ouch! That's it! I'm going to destroy you!|vs Tails 1 Hurt 2|
@@ -2179,10 +2179,10 @@ This section contains voice entries from 2000-2726.
 |2127|Omochao|Remember to use the Jump Dash when approaching the pipe coming out of his mouth.||
 |2128|Omochao|Did you see the egg-like attack? You might want to ascend!||
 |2129|Omochao|You can't attack when you get blown upwards. Attack when you land.||
-|2130|Shadow|He's still very powerful. What kind of monster is this? How are you doing, Sonic?||
-|2131|Sonic|Where does he get all that power? Is this the power of the Chaos Emeralds? Shadow, are you okay?||
-|2132|Shadow|The red swelling may be a weak spot. Sonic, aim for it!||
-|2133|Sonic|Shadow, how's your ring energy? Before you're depleted, make sure to change places with me to collect more rings!||
+|2130|Shadow|He's still very powerful. What kind of monster is this? How are you doing, Sonic?|30 seconds into FinalHazard (Sonic active)|
+|2131|Sonic|Where does he get all that power? Is this the power of the Chaos Emeralds? Shadow, are you okay?|30 seconds into FinalHazard (Shadow active)|
+|2132|Shadow|The red swelling may be a weak spot. Sonic, aim for it!|1 minute 30 seconds into FinalHazard (Sonic active)|
+|2133|Sonic|Shadow, how's your ring energy? Before you're depleted, make sure to change places with me to collect more rings!|1 minute 30 seconds into FinalHazard (Shadow active)|
 |2134|Rouge|Can you hear me? Sonic, Shadow? Everyone here is rooting for you. Good luck, and give him trouble!|Two minutes into FinalHazard (Shadow active)|
 |2135|N/A|*beep*||
 |2136|Amy|Can you both hear me? The ARK is close to the Earth! Please hurry up!|Two minutes into FinalHazard (Sonic active)|
@@ -2204,16 +2204,16 @@ This section contains voice entries from 2000-2726.
 |2152|Sonic|Shadow, you're almost out of rings! You'll lose your super form!|4 Rings left|
 |2153|Shadow|Sonic, what are you doing? You're almost out of rings. Switch places with me!|15 Rings left|
 |2154|Shadow|Sonic, you're out of rings! You will lose your super form!|4 Rings left|
-|2155|Sonic|Shadow, let me collect rings. Keep him busy for a while!|Switching to Shadow after damaging FinalHazard|
-|2156|Sonic|It's up to you, Shadow.|Manually switching to Shadow|
-|2157|Sonic|Yeah, take that, you creep! Shadow, are you okay?|Switching to Shadow after damaging FinalHazard (Below 2/3 health)|
-|2158|Shadow|I'll collect the rings. Now it's up to you, Sonic!|Switching to Sonic after damaging FinalHazard|
-|2159|Shadow|It's up to you, Sonic.|Manually switching to Sonic|
-|2160|Shadow|All right. This is working! Sonic, how are you doing?|Switching to Sonic after damaging FinalHazard (Below 2/3 health)|
-|2161|Sonic|Shadow, you need rest. Let me give it a try!|Super Sonic intro|
-|2162|Sonic|We've almost got him!|Super Sonic intro (FinalHazard below 2/3 health)|
-|2163|Shadow|Sonic, leave it to me. I'll destroy him!|Super Shadow intro|
-|2164|Shadow|Here I come, you creep!|Super Shadow intro (FinalHazard below 2/3 health)|
+|2155|Sonic|Shadow, let me collect rings. Keep him busy for a while!|Switching to Shadow for the first time|
+|2156|Sonic|It's up to you, Shadow.|Manually switching to Shadow, plays if the player has previously switched to Shadow|
+|2157|Sonic|Yeah, take that, you creep! Shadow, are you okay?|Switching to Shadow after damaging FinalHazard, plays if the player previously switched to Shadow in any way|
+|2158|Shadow|I'll collect the rings. Now it's up to you, Sonic!|Switching to Sonic for the first time|
+|2159|Shadow|It's up to you, Sonic.|Manually switching to Sonic, plays if the player has previously switched to Sonic|
+|2160|Shadow|All right. This is working! Sonic, how are you doing?|Switching to Sonic after damaging FinalHazard, plays if the player previously switched to Sonic in any way|
+|2161|Sonic|Shadow, you need rest. Let me give it a try!|Super Sonic intro, player switches to Sonic for the first time|
+|2162|Sonic|We've almost got him!|Super Sonic intro, all subsequent instances|
+|2163|Shadow|Sonic, leave it to me. I'll destroy him!|Super Shadow intro, player switches to Shadow for the first time|
+|2164|Shadow|Here I come, you creep!|Super Shadow intro, all subsequent instances|
 |2165|Eggman|Can you hear me, Sonic? Shadow? He's very weak without his life-support system. Aim for the red swelling area to damage him. You're our last hope!|FinalHazard starting hint|
 |2166|Amy|Sonic, Shadow? Can you hear me? You need rings to stay supercharged. Before your rings are depleted, remember to change places with each other.|FinalHazard starting hint (Second attempt)|
 |2167|Tails|When you change places, make sure to fly in front of him to get to the other side. Good luck to both of you!||
@@ -2308,22 +2308,22 @@ This section contains voice entries from 2000-2726.
 |2256|Omochao|Beware of Sonic's special attack! To avoid the Sonic Wind, use the Somersault.||
 |2257|Omochao|Be careful of the traps that are around here!||
 |2258|Omochao|Attack Sonic when he is trapped and weakened.||
-|2259|Tails|Eggman! You won't get away with this!||
+|2259|Tails|Eggman! You won't get away with this!|Tails vs. Eggman 1 intro|
 |2260|Tails|Ow.||
 |2261|Tails|Owie! Darn it, Eggman!||
 |2262|Tails|YA||
 |2263|Tails|Vulcan Cannon, fire!||
 |2264|Tails|Ow! I'm mad now!||
-|2265|Tails|Shoot! I was so close...||
+|2265|Tails|Shoot! I was so close...|Defeated (Tails vs. Eggman 1)|
 |2266|Tails|Take that, Eggman! You ready to give up!||
 |2267|Omochao|Beware of Tails' Vulcan Cannon. Use lock-on to defeat him!||
 |2268|Omochao|Get ready to lock-on when Tails comes close or when you're behind him.||
 |2269|Omochao|Collecting the rings will help you slowly recover health.||
-|2270|Tails|What have you done to Sonic? I'll never forgive you for this!||
+|2270|Tails|What have you done to Sonic? I'll never forgive you for this!|Tails vs. Eggman 2 intro|
 |2271|Tails|Ow! Now I'm serious!||
 |2272|Tails|Oo! There's no way I'm going to lose!||
-|2273|Tails|Forgive me, Sonic...||
-|2274|Tails|I'll show you how powerful my Cyclone is!||
+|2273|Tails|Forgive me, Sonic...|Defeated (Tails vs. Eggman 2)|
+|2274|Tails|I'll show you how powerful my Cyclone is!|Preparing special attack (Tails vs. Eggman 2)/2P Alternate Costume Intro|
 |2275|Tails|Fire!||
 |2276|Tails|It's not over yet, Eggman!||
 |2277|Omochao|Tails' homing missile. It scatters when it explodes! Try attacking it from afar.||
