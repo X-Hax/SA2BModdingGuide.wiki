@@ -230,8 +230,8 @@ This section contains voice entries from 0000-0999.
 |0202|Tails|I'll find the power supply and destroy it! Sonic, you find the control room, okay?||
 |0203|Sonic|So the plan is, we'll switch the Chaos Emeralds when the machine has stopped, right?||
 |0204|Amy|I hate you! You guys always leave me behind and have all the fun!||
-|0205|Sonic|Tails! I found the control room!||
-|0206|Tails|Got it! I'll destroy the power supply!||
+|0205|Sonic|Tails! I found the control room!|Approaching the bottom of the power generator tower in Eternal Engine (Story Mode)|
+|0206|Tails|Got it! I'll destroy the power supply!|Reaching the bottom of the power generator tower in Eternal Engine (Story Mode)|
 |0207|Tails|Okay, Sonic! Now put that Emerald...||
 |0208|Eggman|Ahem! Tails, tell Sonic to meet you back at the research facility. Now!||
 |0209|Tails|Sonic! Amy is...||
@@ -1412,18 +1412,18 @@ This section contains voice entries from 1000-1999.
 |1372|Omochao|WAAA||
 |1373|Omochao|Help me!||
 |1374|Omochao|Bye-bye!||
-|1375|Sonic|Looks like some old ruins...||
-|1376|Tails|There may be a secret spot around here...||
-|1377|Knuckles|This place looks familiar...||
-|1378|Eggman|It's just a piece of junk!||
-|1379|Shadow|Heh, no thanks!||
-|1380|Rouge|It looks like there's no treasure here...||
-|1381|Sonic|Nothing's happening.||
-|1382|Tails|There's nothing more to do here.||
-|1383|Knuckles|I think it's finished.||
-|1384|Eggman|It may be finished.||
-|1385|Shadow|I think it's a waste of time!||
-|1386|Rouge|What? Is that all?||
+|1375|Sonic|Looks like some old ruins...|Attempting to activate a Mystic Melody shrine without the upgrade|
+|1376|Tails|There may be a secret spot around here...|Attempting to activate a Mystic Melody shrine without the upgrade|
+|1377|Knuckles|This place looks familiar...|Attempting to activate a Mystic Melody shrine without the upgrade|
+|1378|Eggman|It's just a piece of junk!|Attempting to activate a Mystic Melody shrine without the upgrade|
+|1379|Shadow|Heh, no thanks!|Attempting to activate a Mystic Melody shrine without the upgrade|
+|1380|Rouge|It looks like there's no treasure here...|Attempting to activate a Mystic Melody shrine without the upgrade|
+|1381|Sonic|Nothing's happening.|Attempting to activate a Mystic Melody shrine again after it has been activated|
+|1382|Tails|There's nothing more to do here.|Attempting to activate a Mystic Melody shrine again after it has been activated|
+|1383|Knuckles|I think it's finished.|Attempting to activate a Mystic Melody shrine again after it has been activated|
+|1384|Eggman|It may be finished.|Attempting to activate a Mystic Melody shrine again after it has been activated|
+|1385|Shadow|I think it's a waste of time!|Attempting to activate a Mystic Melody shrine again after it has been activated|
+|1386|Rouge|What? Is that all?|Attempting to activate a Mystic Melody shrine again after it has been activated|
 |1387|Omochao|Hey there... what are you doing?||
 |1388|Omochao|I'm not bad. You got the wrong idea!||
 |1389|Omochao|It's too high here. I'm scared of heights!||
@@ -1498,7 +1498,7 @@ This section contains voice entries from 1000-1999.
 |1458|Eggman|*grumble* How irritating. Nothing but wimps!|Neutral Idle Quote 1|
 |1459|Knuckles|Hu, hu, hu! (Punching in place)|Neutral Idle Quote 1|
 |1460|Rouge|*sigh* Shall we get going?|Neutral Idle Quote 1|
-|1461|Shadow|So who's next?|Neutral Idle Quote 1|
+|1461|Shadow|So who's next?|Neutral Idle Quote 1/2P Alternate Costume Intro|
 |1462|Sonic|Well, better get going.|Neutral Idle Quote 1|
 |1463|Tails|Hm, which way should I go?|Neutral Idle Quote 1|
 |1464|Eggman|*sigh* I'm really getting tired of operating this machine.|Neutral Idle Quote 2|
@@ -1794,14 +1794,14 @@ This section contains voice entries from 1000-1999.
 |1754|Eggman|Rouge! There should be an emergency switch in the dome to drain the liquid out of the core. See if you can find it!|Cannon's Core Coms|
 |1755|Eggman|Knuckles, can you hear me? The last security door to the core should be in front of you. Find the switch that opens the door.|Cannon's Core Coms|
 |1756|Eggman|Sonic! Get past the energy field to get to the core! You're our last chance. We're depending on you!|Cannon's Core Coms|
-|1757|Announcer|System alert. System alert. The intruder has breached the system area. Initiate debug program.||
-|1758|Announcer|System alert. System alert. Energy core safe program terminated. Self-repair program initializing.||
-|1759|Announcer|System alert. System alert. Primary security lock system terminated. Initiate final defense systems.||
+|1757|Announcer|System alert. System alert. The intruder has breached the system area. Initiate debug program.|Cannon's Core (Tails) intro|
+|1758|Announcer|System alert. System alert. Energy core safe program terminated. Self-repair program initializing.|Pressing the emergency switch in Cannon's Core (Rouge)|
+|1759|Announcer|System alert. System alert. Primary security lock system terminated. Initiate final defense systems.|Opening the main security door in Cannon's Core (Knuckles)|
 |1760|Eggman|Okay, Tails. There should be a security door somewhere in the room. You need to destroy it!|Cannon's Core Coms|
 |1761|Tails|Great, Eggman! There should be a security door somewhere in this room.|Cannon's Core Coms|
 |1762|Eggman|Good job, Rouge! Hurry! Throw the switch and drain the liquid!|Cannon's Core Coms|
 |1763|Eggman|Knuckles, I found the switch on radar. The security door control switch is accessible from the waterway... over there!|Cannon's Core Coms|
-|1764|Eggman|Sonic! You should have cleared the electrical disturbance. It's all up to you now!||
+|1764|Eggman|Sonic! You should have cleared the electrical disturbance. It's all up to you now!|Approaching the fluid slide in Cannon's Core (Sonic)|
 |1765|Omochao|This machine suspends time. Use the switch to stop time for a while.||
 |1766|Omochao|You should be able to stop the laser using that switch.||
 |1767|Omochao|Activate the time control switch by using the lock-on.||
@@ -1819,7 +1819,7 @@ This section contains voice entries from 1000-1999.
 |1779|Omochao|The walls in the storage area are too slippery to scale.||
 |1780|Omochao|Find the Sunglasses and use them to find hidden items.||
 |1781|Omochao|The area below the enemies has no floor. Be careful not to fall!||
-|1782|Eggman|Once you get out of here, it will be up to them!||
+|1782|Eggman|Once you get out of here, it will be up to them!|Cannon's Core Idle Quote 1|
 |1783|Knuckles|There's no way I can leave without that emerald over there...|Cannon's Core Idle Quote 1|
 |1784|Rouge|Are we cutting it kind of close? No time!|Cannon's Core Idle Quote 1|
 |1785|Sonic|I'm unstoppable now!|Cannon's Core Idle Quote 1|
@@ -1946,12 +1946,12 @@ This section contains voice entries from 1000-1999.
 |1906|Sonic|There's no time to waste. It's about to fire!|Final Rush Idle Quote 1|
 |1907|N/A|*beep*||
 |1908|Sonic|There's nothing that can stop me, even when I'm in outer space.|Final Rush Idle Quote 2|
-|1909|Announcer|Intruder alert! Assume Level 1 defense formation.||
-|1910|Announcer|Level 1 security door breach. Emergency formation. Intercept intruder!||
-|1911|Announcer|Level 2 security door breach! Level 2 security door breach!||
-|1912|Announcer|Level 3 security door breach! Intruder has breached section 3-8. Get him!||
-|1913|Announcer|Level 4 security door breach!||
-|1914|Announcer|Level 5 security door breach! Switch to emergency defense mode! Lock down final security door!||
+|1909|Announcer|Intruder alert! Assume Level 1 defense formation.|Iron Gate intro|
+|1910|Announcer|Level 1 security door breach. Emergency formation. Intercept intruder!|Destroying the first security door in Iron Gate|
+|1911|Announcer|Level 2 security door breach! Level 2 security door breach!|Destroying the first Level 2 security door in Iron Gate|
+|1912|Announcer|Level 3 security door breach! Intruder has breached section 3-8. Get him!|Destroying the first Level 3 security door in Iron Gate|
+|1913|Announcer|Level 4 security door breach!|Destroying the first Level 4 security door in Iron Gate|
+|1914|Announcer|Level 5 security door breach! Switch to emergency defense mode! Lock down final security door!|Destroying the first Level 5 security door in Iron Gate|
 |1915|Omochao|Use Eggman's weapon the destroy the security door.||
 |1916|Omochao|The door is locked in four places! Lock-on to all four to destroy it.||
 |1917|Omochao|This security door cannot be destroyed with your weapon. Look for the missile!||
@@ -2068,12 +2068,12 @@ This section contains voice entries from 2000-2726.
 |2016|Omochao|The prison door is shut because there are some enemies to defeat. Find them all!|Prison Lane Hint|
 |2017|Tails|I've got to find Sonic. He's in jail!|Prison Lane Idle Quote 1|
 |2018|Tails|This place is huge.|Prison Lane Idle Quote 2|
-|2019|Eggman|Rouge! Get the Chaos Emeralds before the military finds you!|Security Hall Coms|
-|2020|Eggman|Hurry up, Rouge! The island is set to blow up!|Security Hall Coms|
-|2021|Eggman|What are you doing? Get going! Bring me the Chaos Emeralds NOW.|Security Hall Coms|
-|2022|Eggman|What in the world are you doing? You took longer than you were supposed to!|Security Hall Coms|
-|2023|Eggman|Rouge! It's going to explode! Hurry up! Get going!|Security Hall Coms|
-|2024|Eggman|No! That's no good! You've spoiled my plans!|Security Hall Coms|
+|2019|Eggman|Rouge! Get the Chaos Emeralds before the military finds you!|Security Hall intro (Mission 1)|
+|2020|Eggman|Hurry up, Rouge! The island is set to blow up!|One minute into Security Hall (Mission 1)|
+|2021|Eggman|What are you doing? Get going! Bring me the Chaos Emeralds NOW.|Two minutes into Security Hall (Mission 1)|
+|2022|Eggman|What in the world are you doing? You took longer than you were supposed to!|Three minutes into Security Hall (Mission 1)|
+|2023|Eggman|Rouge! It's going to explode! Hurry up! Get going!|Four minutes into Security Hall (Mission 1)|
+|2024|Eggman|No! That's no good! You've spoiled my plans!|Five seconds from failing Security Hall (Mission 1)|
 |2025|Omochao|Look out for the red laser! It's really hot, so don't touch it!|Security Hall Hint|
 |2026|Omochao|To open the safe, grab hold of the wall and dig into the center.|Security Hall Hint|
 |2027|Omochao|All safes are locked! There may be a switch to unlock them in the room upstairs.|Security Hall Hint|
@@ -2183,23 +2183,23 @@ This section contains voice entries from 2000-2726.
 |2131|Sonic|Where does he get all that power? Is this the power of the Chaos Emeralds? Shadow, are you okay?|30 seconds into FinalHazard (Shadow active)|
 |2132|Shadow|The red swelling may be a weak spot. Sonic, aim for it!|1 minute 30 seconds into FinalHazard (Sonic active)|
 |2133|Sonic|Shadow, how's your ring energy? Before you're depleted, make sure to change places with me to collect more rings!|1 minute 30 seconds into FinalHazard (Shadow active)|
-|2134|Rouge|Can you hear me? Sonic, Shadow? Everyone here is rooting for you. Good luck, and give him trouble!|Two minutes into FinalHazard (Shadow active)|
+|2134|Rouge|Can you hear me? Sonic, Shadow? Everyone here is rooting for you. Good luck, and give him trouble!|Two minutes into FinalHazard (Sonic active)|
 |2135|N/A|*beep*||
-|2136|Amy|Can you both hear me? The ARK is close to the Earth! Please hurry up!|Two minutes into FinalHazard (Sonic active)|
-|2137|Shadow|*grunt* I don't have enough energy to change into my super form!||
-|2138|Sonic|Shadow, your power is getting weaker! Hey, are you okay?||
-|2139|Shadow|Maria, watch me! I will fulfill your wish!||
-|2140|Sonic|Shadow, at this rate, your super form won't last! Get back to the colony!||
+|2136|Amy|Can you both hear me? The ARK is close to the Earth! Please hurry up!|Two minutes into FinalHazard (Shadow active)|
+|2137|Shadow|*grunt* I don't have enough energy to change into my super form!|2 minutes 30 seconds into FinalHazard (Sonic active)|
+|2138|Sonic|Shadow, your power is getting weaker! Hey, are you okay?|2 minutes 30 seconds into FinalHazard (Shadow active)|
+|2139|Shadow|Maria, watch me! I will fulfill your wish!|Three minutes into FinalHazard (Sonic active)|
+|2140|Sonic|Shadow, at this rate, your super form won't last! Get back to the colony!|Three minutes into FinalHazard (Shadow active)|
 |2141|Knuckles|Sonic, we're in danger! The colony will enter the atmosphere in about 4 minutes!|One minute into FinalHazard (Sonic active)|
 |2142|Eggman|Can both of you hear me? Atmosphere entry in about 4 minutes! Hurry!|One minute into FinalHazard (Shadow active)|
-|2143|Shadow|*panting* Sonic... I can't keep this up... hurry!||
-|2144|Sonic|Shadow! Continuous use of your super form will cause you to disappear. Get back to the colony!||
-|2145|Shadow|*panting* Sonic, I think I've discovered what the Ultimate Life Form is. It might be you!||
-|2146|Sonic|Shadow, I understand. You're unstoppable! Let's destroy this creature now! Everyone is waiting for us back on Earth!||
-|2147|Tails|Sonic, watch out! The colony is entering the atmosphere! Get out of there!!||
-|2148|Amy|There's no way to stop it now! You're out of time! Get out of there!!||
-|2149|Amy|You're out of time! Get out of there!||
-|2150|Rouge|There's no time left! Get out!||
+|2143|Shadow|*panting* Sonic... I can't keep this up... hurry!|3 minutes 30 seconds into FinalHazard (Sonic active)|
+|2144|Sonic|Shadow! Continuous use of your super form will cause you to disappear. Get back to the colony!|3 minutes 30 seconds into FinalHazard (Shadow active)|
+|2145|Shadow|*panting* Sonic, I think I've discovered what the Ultimate Life Form is. It might be you!|Four minutes into FinalHazard (Sonic active)|
+|2146|Sonic|Shadow, I understand. You're unstoppable! Let's destroy this creature now! Everyone is waiting for us back on Earth!|Four minutes into FinalHazard (Shadow active)|
+|2147|Tails|Sonic, watch out! The colony is entering the atmosphere! Get out of there!!|4 minutes 30 seconds into FinalHazard (Sonic active)|
+|2148|Amy|There's no way to stop it now! You're out of time! Get out of there!!|4 minutes 30 seconds into FinalHazard (Shadow active)|
+|2149|Amy|You're out of time! Get out of there!|10 seconds from failing FinalHazard (Sonic active)|
+|2150|Rouge|There's no time left! Get out!|10 seconds from failing FinalHazard (Shadow active)|
 |2151|Sonic|Shadow, switch places with me. You're out of rings!|15 rings left|
 |2152|Sonic|Shadow, you're almost out of rings! You'll lose your super form!|4 Rings left|
 |2153|Shadow|Sonic, what are you doing? You're almost out of rings. Switch places with me!|15 Rings left|
