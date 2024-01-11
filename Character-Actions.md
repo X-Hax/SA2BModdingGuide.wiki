@@ -36,7 +36,7 @@ All characters pull their actions from the entries in this list, though some of 
 |21|Stand with object||
 |22|Begin to grab large object||
 |23|Grab tree|This is also used after pushing/pulling a large object|
-|24|Unknown||
+|24|Release object||
 |25|Move with object||
 |26|Throw object||
 |27|Brake with object||
@@ -58,11 +58,11 @@ All characters pull their actions from the entries in this list, though some of 
 |43|Pet||
 |44|Throw Chao into machine||
 |45|Mystic Melody||
-|46|Mystic Melody||
+|46|Mystic Melody fail|This action is used on the first frame when the Mystic Melody is played again after a successful activation|
 |47|Mystic Melody fail|This action is used when the Mystic Melody is played again after its effect has been activated|
-|48|Unknown||
-|49|Unknown||
-|50|Unknown||
+|48|Look at Mystic Melody Shrine|This action is used when examining the Mystic Melody Shrine without the upgrade|
+|49|Uproot||
+|50|Look at Hint Monitor||
 |51|Pulley||
 |52|Sliding on water current||
 |53|Disable controls|Some examples of this action are interacting with the Mystic Melody shrines, being scared by Boos, putting on the Sunglasses upgrade, and breathing air bubbles|
