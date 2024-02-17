@@ -17,7 +17,7 @@ Please download and install these tools before you start:
  - [Blender](https://www.blender.org/download/) - A 3D editor (BLENDER 3+ REQUIRED)
  - [SA2ModLoader](https://gamebanana.com/tools/6333) - Mod loader that will run our mod
  - [My Level Mod](https://gamebanana.com/tools/10041) - A custom level template mod that makes importing levels easy
- - [BlenderSASupport](https://github.com/Justin113D/BlenderSASupport/archive/master.zip) - A Blender addon to add Sonic Adventure support. (install guide in tutorial)
+ - [SonicAdventureBlenderIO](https://github.com/X-Hax/SonicAdventureBlenderIO/releases) - A Blender addon to add Sonic Adventure support. (install guide in tutorial)
 
 ## Preparation
 Before you start creating your level, its important that you prepare the textures that you would like to use in your level. To do this, we will be using the "Texture Editor" included in the SA Tools Hub. In this tutorial, you have two options: if you would like to save time, you can use an existing texture pack that's in the game, or you create your own from scratch. 
@@ -49,7 +49,7 @@ Once finished, store textures for blender by selecting "**File -> Export Texture
 ## Creating / Editing a Level
 Now that you have your textures prepared, you can begin creating a level by opening Blender. If you haven't already, install the SABlenderSupport addon by selecting "**Edit -> Preferences**," then clicking "**Add-ons**" on the left. Then, click "**install**," and select the SABlenderSupport ZIP file that you downloaded. In the addon preferences, you can also add the path to your SATools installation for easy access to SATools, which you can input in the SABlenderSupport addon info in that same tab. 
 
-![Blender, Addon info](https://user-images.githubusercontent.com/80438344/181170719-2bbf1ba3-2ce8-4bde-8504-c8668c124cc7.png)
+![Blender, Addon info](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/4f0e0f56-d78a-4fc8-bdf1-a13aba4c6b8a)
 
 Once the addon is installed, Blender can now import and export Sonic Adventure files. These files will start with either **.sa1**, **.sa2**, or .**sa2b**, and end with either **mdl** or **lvl**. "**mdl**" stands for model, and is used for characters, enemies, and objects. "**lvl**" stands for level, and stores information about level geometry, textures, and much more.
 
@@ -69,34 +69,34 @@ Once you've created or imported a level, its time to scale it! Compared to Sonic
 > **Note:** To give you a better sense of scale, the roads in City Escape are about 40m wide, and with a full jump, Sonic can just barely get on top of a cube that's 25m high.
 
 ### Texturing
-To texture our level, we're going to use the "SA Tools" blender side menu. To open it up, press "N" on your keyboard, and click on the "SA Tools" tab.
+To texture our level, we're going to use the "SAIO Scene" blender side menu. To open it up, press "N" on your keyboard, and click on the "SAIO Scene" tab. Then, to enable level tools, swap the scene type to "Landtable."
 
 > **Optional:** You can increase your blender render distance in the "View" tab, by changing "End" to a higher value. Helpful for big levels!
 
-![Blender, SA Addon tab](https://user-images.githubusercontent.com/80438344/203245382-d9ef2d3a-d772-4c26-8a0d-735a0f15839e.png)
+![Blender, SAIO Scene tab](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/f3d655e3-b33a-49b3-8927-51d69da1dc75)
 
-With the SA Scene Information Tab open, you can import a texture pack by opening "**Texture List Info**," clicking the arrow on the bottom right, and selecting "**Import SA Tex file**." Once there, find and open the texture pack folder you created, and open "**index.txt**." (Also, click "Enable Level Tools" to help us set collisions later!)
+With the "SAIO Scene" Tab open, scroll down to the "Textures" tab, and there, you can import a texture pack by creating a new texture, then clicking the arrow on the bottom right, and selecting "**Import texture pack**." Once there, find and open the texture pack folder you created, and open "**index.txt**." (Also, click "Enable Level Tools" to help us set collisions later!)
 
-![Blender,  Import texture pack](https://user-images.githubusercontent.com/80438344/181170825-094f42e1-15a3-48d7-aa4a-15ce7c4d3d78.png)
+![Blender, create texture](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/4a3fc9aa-0e84-43ec-8698-19e700c4f0d8)
+
+![Blender, Import texture pack](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/df3cf593-04ce-45e8-82f1-50607348b994)
 
 Then, if everything worked, you should see that a list of textures was created. Note, textures will be set based on their ID in the texture pack index, rather than on the texture name- so **it'll be important that you look back at the texture list to find the ID** of the texture you want, or by looking back at the index.txt file in your texture pack.
 
-To apply a texture to a part of your level, select the mesh(es) you would like to texture. Then, find and open the Quick Edit Menu tab, and enable "Material Quick Edit." From there, expand the "Material Quick Edit" menu, and enable "Texture ID." Then, in the texture id box, input the texture ID you would like to use from your index.txt, and hit "SET." To see your now SET textures, all you need to do is find and open the "Scene Information" tab, and hit "Update Materials."
+To apply a texture to a part of your level, select the mesh(es) you would like to texture. Then, enter the Blender Material menu on the bottom right. If you don't have one already, create a material, then scroll down until you find the "SAIO Material Properties" section. From there, enable "Use texture," and set a texture by entering the index of the texture you would like. Then, to view it in blender, click the "Update properties" button.
 
-![Blender Addon, Material Quick Edit Menu](https://user-images.githubusercontent.com/80438344/203243053-25351d7e-4a31-4f3e-bdb8-b7c8adbd502a.png)
+![image](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/aab110b1-d661-4366-bee6-d6b9c4987862)
 
 If you still can't see textures, you may need to enable texture view, which can be done through the mini menu on the top right of your view.
 
 ![Blender,  Render textures](https://user-images.githubusercontent.com/80438344/181170885-5233b094-d88b-4370-99f1-db370bd140b7.png)
 
 ### Setting Collision
-Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Tools addon. To do that, press "**N**" to access the sidebar, and once there, find and open the Quick Edit menu tab. Then, enable the "**LandEntry Quick Edit**" tab, and hit "**SET**." By default, the flags "visible" and "solid" are enabled in the menu, so by hitting "**SET**," you are making your mesh both solid and visible.
+Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Blender IO addon. To do that, press "**N**" to access the sidebar, and once there, find and open the "SAIO Object" tab. Then, find the "Land Entry" section, open it, and then open the "Surface Attributes" subsection. Then, to set collision, enable "Visible" and "Solid."
 
-> **Note**: You can SET multiple things at once! This means that while you are setting textures, you can also set collision, and vice versa.
+> **Note:** You can set collision for multiple objects by holding "Alt" when you enable surface attributes. If you are having trouble with selecting multiple meshes at a time, you can always use the mesh selector on the right side of the page, which makes selecting entire maps much easier.
 
-![Blender, LandEntry Quick Edit](https://user-images.githubusercontent.com/80438344/203244542-07b5a442-e9c6-4789-afd6-3d65e98c6bc5.png)
-
-The Quick Edit menu can work with one or many meshes at a time. If you are having trouble with selecting multiple meshes at a time, you can always use the mesh selector on the right side of the page, which makes selecting entire maps much easier.
+![Blender, Land Entry tab](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/cd257f37-32e2-44d7-8744-4a45b5607301)
 
 ***NOTE IF YOU DOWNLOADED A MAP FROM ONLINE:** Some online maps can come as one big mesh, but SA collision works better given separate pieces. So, you should split your map into more pieces. You can do this by selecting the meshes you would like to split, and going into the "edit" mode in blender, and pressing "P" on the keyboard. Then, in the menu, you can split your pieces by material, selection, or loose parts. Material split can work well if you've already assigned textures, but if not the other methods should work fine too. Then, make sure you re-set your meshes' collisions using the steps above. You can see if a given mesh has collision or not by checking the "LandEntry Properties" tab in the SA Tools addon, and opening either SA1 or SA2 Landtable flags.*
 
@@ -111,9 +111,9 @@ Then, with all meshes still selected, **right click** anywhere to open the "**Ob
 
 ![Blender, Object context menu](https://user-images.githubusercontent.com/80438344/181681110-8354ae67-f226-4266-a96f-2006d71212e1.png)
 
-Finally, you're ready to export! So, select "**File -> Export -> SA Formats -> SA2B level (.sa2blvl)**." This level file will store all the meshes, texture indexes, and collisions of your level, but won't store things such as what texture pack the level will use, Sonic's start or end positions, as well as enemies. These will be added in a more advanced tutorial later, but just know through our mod you will be able to set a spawn location for sonic anyway.
+Finally, you're ready to export! So, select "**File -> Export -> SAIO Formats -> SA2B Land Table (.sa2blvl)**." This level file will store all the meshes, texture indexes, and collisions of your level, but won't store things such as what texture pack the level will use, Sonic's start or end positions, as well as enemies. These will be added in a more advanced tutorial later, but just know through our mod you will be able to set a spawn location for sonic anyway.
 
-![Blender,  Exporting your map](https://user-images.githubusercontent.com/80438344/181170947-6b1dea73-efeb-4ddf-be5c-bc0aaf706447.png)
+![Blender, Exporting your map](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/477ba609-4d60-45d1-9bee-3603108e2950)
 
 ## Making Your Level Playable
 Now that all the hard work is done, its time to play! To add your level into the game, you have two options: either 1, code your own mod, which you can learn how to do [here](https://github.com/X-Hax/SA2BModdingGuide/wiki/Create-a-DLL-Mod) with code examples [here](https://github.com/X-Hax/SA2BModdingGuide/tree/master/Level%20Editing), or two, you can use "My Level Mod," a tool I built specifically for this tutorial that makes importing levels into Sonic Adventure 2 easy and code-free. 
