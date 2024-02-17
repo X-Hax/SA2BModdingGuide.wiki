@@ -47,7 +47,7 @@ To create your own custom texture pack, select "**File -> New -> PAK**." This wi
 Once finished, store textures for blender by selecting "**File -> Export Texture Pack**." Then, to store for use in Sonic Adventure 2, select "**File -> Save As -> PAK.**" Feel free to use whatever names you like.
 
 ## Creating / Editing a Level
-Now that you have your textures prepared, you can begin creating a level by opening Blender. If you haven't already, install the SABlenderSupport addon by selecting "**Edit -> Preferences**," then clicking "**Add-ons**" on the left. Then, click "**install**," and select the SABlenderSupport ZIP file that you downloaded. In the addon preferences, you can also add the path to your SATools installation for easy access to SATools, which you can input in the SABlenderSupport addon info in that same tab. 
+Now that you have your textures prepared, you can begin creating a level by opening Blender. If you haven't already, install the SonicAdventureBlenderIO addon by selecting "**Edit -> Preferences**," then clicking "**Add-ons**" on the left. Then, click "**install**," and select the SonicAdventureBlenderIO ZIP file that you downloaded.
 
 ![Blender, Addon info](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/6dc62b62-f102-4d24-8b6e-43f5bd6fddc9)
 
