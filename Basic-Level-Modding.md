@@ -75,7 +75,7 @@ To texture our level, we're going to use the "SAIO Scene" blender side menu. To 
 
 ![Blender, SAIO Scene tab](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/f3d655e3-b33a-49b3-8927-51d69da1dc75)
 
-With the "SAIO Scene" Tab open, scroll down to the "Textures" tab, and there, you can import a texture pack by creating a new texture, then clicking the arrow on the bottom right, and selecting "**Import texture pack**." Once there, find and open the texture pack folder you created, and open "**index.txt**." (Also, click "Enable Level Tools" to help us set collisions later!)
+With the "SAIO Scene" Tab open, scroll down to the "Textures" tab, and there, you can import a texture pack by creating a new texture, then clicking the arrow on the bottom right, and selecting "**Import texture pack**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
 
 ![Blender, create texture](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/4a3fc9aa-0e84-43ec-8698-19e700c4f0d8)
 
