@@ -69,13 +69,13 @@ Once you've created or imported a level, its time to scale it! Compared to Sonic
 > **Note:** To give you a better sense of scale, the roads in City Escape are about 40m wide, and with a full jump, Sonic can just barely get on top of a cube that's 25m high.
 
 ### Texturing
-To texture our level, we're going to use the "SAIO Scene" blender side menu. To open it up, press "N" on your keyboard, and click on the "SAIO Scene" tab. Then, to enable level tools, swap the scene type to "Landtable."
+To texture our level, we're going to use the "**SAIO Scene**" blender side menu. To open it up, press "**N**" on your keyboard, and click on the "**SAIO Scene**" tab. Then, to enable level tools, swap the scene type to "**Landtable**."
 
-> **Optional:** You can increase your blender render distance in the "View" tab, by changing "End" to a higher value. Helpful for big levels!
+> **Optional:** You can increase your blender render distance in the "**View**" tab, by changing "**End**" to a higher value. Helpful for big levels!
 
 ![Blender, SAIO Scene tab](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/f3d655e3-b33a-49b3-8927-51d69da1dc75)
 
-With the "SAIO Scene" Tab open, scroll down to the "Textures" tab, and there, you can import a texture pack by creating a new texture, then clicking the arrow on the bottom right, and selecting "**Import texture pack**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
+With the "**SAIO Scene**" Tab open, scroll down to the "**Textures**" tab, and there, you can import a texture pack by creating a new texture, then clicking the arrow on the bottom right, and selecting "**Import texture pack**." Once there, find and open the texture pack folder you created, and open "**index.txt**."
 
 ![Blender, create texture](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/4a3fc9aa-0e84-43ec-8698-19e700c4f0d8)
 
@@ -83,18 +83,18 @@ With the "SAIO Scene" Tab open, scroll down to the "Textures" tab, and there, yo
 
 Then, if everything worked, you should see that a list of textures was created. Note, textures will be set based on their ID in the texture pack index, rather than on the texture name- so **it'll be important that you look back at the texture list to find the ID** of the texture you want, or by looking back at the index.txt file in your texture pack.
 
-To apply a texture to a part of your level, select the mesh(es) you would like to texture. Then, enter the Blender Material menu on the bottom right. If you don't have one already, create a material, then scroll down until you find the "SAIO Material Properties" section. From there, enable "Use texture," and set a texture by entering the index of the texture you would like. Then, to view it in blender, click the "Update properties" button.
+To apply a texture to a part of your level, select the mesh(es) you would like to texture. Then, enter the Blender Material menu on the bottom right. If you don't have one already, create a material, then scroll down until you find the "**SAIO Material Properties**" section. From there, enable "**Use texture**," and set a texture by entering the index of the texture you would like. Then, to view it in blender, click the "**Update properties**" button.
 
-![image](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/aab110b1-d661-4366-bee6-d6b9c4987862)
+![Blender, Material properties section](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/aab110b1-d661-4366-bee6-d6b9c4987862)
 
 If you still can't see textures, you may need to enable texture view, which can be done through the mini menu on the top right of your view.
 
 ![Blender,  Render textures](https://user-images.githubusercontent.com/80438344/181170885-5233b094-d88b-4370-99f1-db370bd140b7.png)
 
 ### Setting Collision
-Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Blender IO addon. To do that, press "**N**" to access the sidebar, and once there, find and open the "SAIO Object" tab. Then, find the "Land Entry" section, open it, and then open the "Surface Attributes" subsection. Then, to set collision, enable "Visible" and "Solid."
+Now, to make your level work in game and let sonic move and jump on your level, you need to set collisions through the SA Blender IO addon. To do that, press "**N**" to access the sidebar, and once there, find and open the "**SAIO Object**" tab. Then, find the "**Land Entry**" section, open it, and then open the "**Surface Attributes**" subsection. Then, to set collision, enable "**Visible**" and "**Solid**."
 
-> **Note:** You can set collision for multiple objects by holding "Alt" when you enable surface attributes. If you are having trouble with selecting multiple meshes at a time, you can always use the mesh selector on the right side of the page, which makes selecting entire maps much easier.
+> **Note:** You can set collision for multiple objects by holding "**Alt**" when you enable surface attributes. If you are having trouble with selecting multiple meshes at a time, you can always use the mesh selector on the right side of the page, which makes selecting entire maps much easier.
 
 ![Blender, Land Entry tab](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/cd257f37-32e2-44d7-8744-4a45b5607301)
 
@@ -111,7 +111,7 @@ Then, with all meshes still selected, **right click** anywhere to open the "**Ob
 
 ![Blender, Object context menu](https://user-images.githubusercontent.com/80438344/181681110-8354ae67-f226-4266-a96f-2006d71212e1.png)
 
-Finally, you're ready to export! So, select "**File -> Export -> SAIO Formats -> SA2B Land Table (.sa2blvl)**." This level file will store all the meshes, texture indexes, and collisions of your level, but won't store things such as what texture pack the level will use, Sonic's start or end positions, as well as enemies. These will be added in a more advanced tutorial later, but just know through our mod you will be able to set a spawn location for sonic anyway.
+Finally, you're ready to export! So, select "**File** -> **Export** -> **SAIO Formats** -> **SA2B Land Table (.sa2blvl)**." This level file will store all the meshes, texture indexes, and collisions of your level, but won't store things such as what texture pack the level will use, Sonic's start or end positions, as well as enemies. These will be added in a more advanced tutorial later, but just know through our mod you will be able to set a spawn location for sonic anyway.
 
 ![Blender, Exporting your map](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/477ba609-4d60-45d1-9bee-3603108e2950)
 
