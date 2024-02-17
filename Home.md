@@ -10,7 +10,7 @@ Feel free to join and ask questions any time!
 If you would like to join a server dedicated to Sonic Adventure 2, join the [Sonic Adventure 2 GameBanana Discord](https://discord.gg/bfM4UFmB33)!
 
 ## Tools
-* [SA2 Mod Loader](https://github.com/X-Hax/sa2-mod-loader/releases)
+* [SA2 Mod Loader](https://mm.reimuhakurei.net/sa2mods/SA2ModLoader.7z)
 * [SA Tools](https://github.com/X-Hax/sa_tools/releases)
 * [BlenderSASupport](https://github.com/Justin113D/BlenderSASupport/releases)
 
