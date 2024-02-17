@@ -49,7 +49,7 @@ Once finished, store textures for blender by selecting "**File -> Export Texture
 ## Creating / Editing a Level
 Now that you have your textures prepared, you can begin creating a level by opening Blender. If you haven't already, install the SABlenderSupport addon by selecting "**Edit -> Preferences**," then clicking "**Add-ons**" on the left. Then, click "**install**," and select the SABlenderSupport ZIP file that you downloaded. In the addon preferences, you can also add the path to your SATools installation for easy access to SATools, which you can input in the SABlenderSupport addon info in that same tab. 
 
-![Blender, Addon info](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/4f0e0f56-d78a-4fc8-bdf1-a13aba4c6b8a)
+![Blender, Addon info](https://github.com/X-Hax/SA2BModdingGuide/assets/80438344/6dc62b62-f102-4d24-8b6e-43f5bd6fddc9)
 
 Once the addon is installed, Blender can now import and export Sonic Adventure files. These files will start with either **.sa1**, **.sa2**, or .**sa2b**, and end with either **mdl** or **lvl**. "**mdl**" stands for model, and is used for characters, enemies, and objects. "**lvl**" stands for level, and stores information about level geometry, textures, and much more.
 
