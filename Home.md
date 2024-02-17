@@ -11,7 +11,7 @@ If you would like to join a server dedicated to Sonic Adventure 2, join the [Son
 
 ## Tools
 * [SA2 Mod Loader](https://mm.reimuhakurei.net/sa2mods/SA2ModLoader.7z)
-* [SA Tools](https://github.com/X-Hax/sa_tools/releases)
+* [SA Tools](https://mm.reimuhakurei.net/SA%20Tools%20x64.7z)
 * [BlenderSASupport](https://github.com/Justin113D/BlenderSASupport/releases)
 
 ## Table of contents
