@@ -8,7 +8,7 @@ In this tutorial, you will learn how to create a level for Sonic Adventure 2 eit
 If you need help at any point in the tutorial, feel free to visit the [X-Hax Discord](https://discord.gg/gqJCF47) and leave questions there.
 
 ## Youtube Links
-* [How to Create a Basic Level for Sonic Adventure 2](https://www.youtube.com/watch?v=eVPPCSMSWr4)
+* [How to Create a Basic Level for Sonic Adventure 2](https://www.youtube.com/watch?v=JIRPwcgTLw4)
 * [Sonic Adventure 2 Level Modding Video Series](https://youtube.com/playlist?list=PLjLHUnxroict_8mOXWpa5Mifoc-xluVXE)
 
 ## Requirements
