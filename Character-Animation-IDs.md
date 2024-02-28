@@ -14,8 +14,8 @@ As the length of every list is quite large, they have been split into categories
 # Multiplayer Character Animation List Data
 In the Dreamcast version, Amy is the only multiplayer character to have an animation list of her own. All other multiplayer characters copy the same lists used by their main game counterparts in that version.
 
-* [Amy](#amy-animation-list-data)
-* [Metal Sonic](#metal-sonic-animation-list-data)
+* [Amy](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Speed%E2%80%90Type-Animation-IDs#amy)
+* [Metal Sonic](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Speed%E2%80%90Type-Animation-IDs#metal-sonic)
 * [Tikal](#tikal-animation-list-data)
 * [Chaos Zero](#chaos-animation-list-data)
 * [Chao Walker](#chao-walker-animation-list-data)
