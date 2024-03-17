@@ -16,8 +16,8 @@ In the Dreamcast version, Amy is the only multiplayer character to have an anima
 
 * [Amy](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Speed%E2%80%90Type-Animation-IDs#amy)
 * [Metal Sonic](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Speed%E2%80%90Type-Animation-IDs#metal-sonic)
-* [Tikal](#tikal-animation-list-data)
-* [Chaos Zero](#chaos-animation-list-data)
+* [Tikal](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Hunting%E2%80%90Type-Animation-IDs#tikal)
+* [Chaos Zero](https://github.com/X-Hax/SA2BModdingGuide/wiki/List-of-Hunting%E2%80%90Type-Animation-IDs#chaos)
 * [Chao Walker](#chao-walker-animation-list-data)
 * [Dark Chao Walker](#dark-chao-walker-animation-list-data)
 
