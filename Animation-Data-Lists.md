@@ -90,9 +90,9 @@ These animations are stored in the `(Project Name)\figure\bin\plcommtn` folder p
 |66|Jump spin||
 |67|Begin falling from jump|Copy of 14|
 |68|Falling from jump|Copy of 15|
-|69|Begin failing to pick up a heavy object|only used for the test object SAMPLE L|
-|70|Failing to pick up a heavy object|only used for the test object SAMPLE L|
-|71|End failing to pick up a heavy object|only used for the test object SAMPLE L|
+|69|Begin failing to pick up a heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
+|70|Failing to pick up a heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
+|71|End failing to pick up a heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
 |72|Whistle||
 |73|Throwing Chao into machine||
 |74|Dash Ramp launch||
@@ -336,7 +336,7 @@ These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder p
 |169|Pick up object||
 |170|Pick up object|Copy of 169|
 |171|Hold object||
-|172|Begin failing to pick up heavy object|Only used for the test object SAMPLE L|
+|172|Begin failing to pick up heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
 |173|Land on ground (high altitude)||
 |174|Victory pose||
 |175|Losing pose||
@@ -571,9 +571,9 @@ These animations are stored in the `(Project Name)\figure\bin\eggmtn` folder pat
 |96|Standing|Copy of 89, used for victory pose|
 |97|Pick up object||
 |98|Hold object||
-|99|Begin failing to pick up heavy object|Only used for the test object SAMPLE L|
-|100|Failing to pick up heavy object|Only used for the test object SAMPLE L|
-|101|End failing to pick up heavy object|Only used for the test object SAMPLE L|
+|99|Begin failing to pick up heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
+|100|Failing to pick up heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
+|101|End failing to pick up heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs|
 |102|Shake object||
 |103|Petting||
 |104|Jump||
@@ -957,7 +957,7 @@ These animations are stored in the `(Project Name)\figure\bin\chaos0mtn` folder 
 |169|268|Pick up object||
 |170|270|Pick up object|Copy of 169(DC)/268(SA2B)|
 |171|269|Hold object||
-|172|N/A|Begin failing to pick up heavy object|Only used for the test object SAMPLE L, DC Only|
+|172|N/A|Begin failing to pick up heavy object|Used for the test object SAMPLE L and attempting to pick up giant bombs, DC Only|
 |173|132|Land on ground (high altitude)||
 |174|253|Victory pose|Altered in SA2B|
 |175|254|Losing pose|Altered in SA2B|
