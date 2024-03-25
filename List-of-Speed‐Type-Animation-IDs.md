@@ -81,9 +81,9 @@
 |66|Jump spin|66|0|3|66|0.25|1||
 |67|Begin falling from jump|67|0|4|68|0.125|0.4||
 |68|Fall from jump|68|0|3|68|0.125|0.4||
-|69|Begin picking up heavy object|69|0|4|70|0.25|0.1|Only used with the SAMPLE L debug object|
-|70|Fail to pick up heavy object|70|0|3|70|1|0.2|Only used with the SAMPLE L debug object|
-|71|End picking up heavy object|71|0|9|0|0.125|0.2|Only used with the SAMPLE L debug object|
+|69|Begin picking up heavy object|69|0|4|70|0.25|0.1|Used with the SAMPLE L debug object and giant bombs|
+|70|Fail to pick up heavy object|70|0|3|70|1|0.2|Used with the SAMPLE L debug object and giant bombs|
+|71|End picking up heavy object|71|0|9|0|0.125|0.2|Used with the SAMPLE L debug object and giant bombs|
 |72|Whistle|72|0|6|72|0.25|0.2||
 |73|Throw Chao into machine|73|0|4|0|0.25|0.3||
 |74|Launch from dash panel|74|0|3|74|0.25|0.4||
