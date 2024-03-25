@@ -151,7 +151,7 @@ The following actions are exclusive to Mech Tails, Mech Eggman, Chao Walker and 
 |63|2P Missile Special||
 |64|Rocket Launcher||
 |65|Power Laser||
-|66|Unknown||
+|66|Fire Homing Missile||
 |67|Melee attack knockback||
 
 # Tails Actions
