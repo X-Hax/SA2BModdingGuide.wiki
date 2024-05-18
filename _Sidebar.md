@@ -2,6 +2,7 @@
 
 ## **Getting Started**
 * **[[Create a Mod Folder|Setting-up-Your-Mod-Folder]]**
+* **[[Create a Mod Config]**
 * **[[Program a DLL Mod|Create a DLL Mod]]**
 * **[[Add Mod Dependencies|Mod Dependencies]]**
 * **[[Command Line Tool|Command Lines]]**
