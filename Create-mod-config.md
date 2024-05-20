@@ -58,7 +58,7 @@ In the root of your mod's folder (were `mod.ini` is), create a new file called `
 				<HelpText>Select Current Music.</HelpText>
 			</Property>	
 			
-			<Property name="IncludeDir1" display="Tails Skin" type="skin" defaultvalue="Cream">
+			<Property name="IncludeDir1" display="Tails Skin" type="skin" defaultvalue="1">
 				<HelpText>Select Tails Skin.</HelpText>
 			</Property>	
 	</Group>
