@@ -54,11 +54,11 @@ In the root of your mod's folder (were `mod.ini` is), create a new file called `
 <ConfigSchema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonicretro.org">
 	<Groups>
 		<Group name="Gameplay" display="1. Gameplay">
-			<Property name="IncludeDir0" display="Music Style" type="Music" defaultvalue="1">
+			<Property name="IncludeDir0" display="Music Style" type="Music" defaultvalue="SuperstarsMusic">
 				<HelpText>Select Current Music.</HelpText>
 			</Property>	
 			
-			<Property name="IncludeDir1" display="Tails Skin" type="skin" defaultvalue="1">
+			<Property name="IncludeDir1" display="Tails Skin" type="skin" defaultvalue="Cream">
 				<HelpText>Select Tails Skin.</HelpText>
 			</Property>	
 	</Group>
