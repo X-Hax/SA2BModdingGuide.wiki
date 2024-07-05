@@ -4,8 +4,6 @@ The **SAModManager**, as of version **1.2.9**, now supports codeless config crea
 
 In this guide, we will go over how to create a [Codeless Configuration](#Codeless-Configuration) and a [Coded Configuration](#Coded-Configuration). These tutorials do assume you already have a mod created and some basic understanding on how a mod is created.
 
-NB: The screenshots used are from a SADX mod, but the same apply for SA2.
-
 ---
 
 # Codeless Configuration
