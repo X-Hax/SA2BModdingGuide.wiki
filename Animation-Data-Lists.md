@@ -369,12 +369,12 @@ These animations are stored in the `(Project Name)\figure\bin\rougemtn` folder p
 |202|Jump with object||
 |203|Begin falling with object||
 |204|Falling with object||
-|205|Wing movements while gliding|Wing animation, uses shape motions|
-|206|Wings (No motion)|Wing animation, uses shape motions|
-|207|Wing movements while falling|Wing animation, uses shape motions|
-|208|Wing|Wing animation, uses shape motions|
-|209|Wing|Copy of 208|
-|210|Wing|Copy of 208|
+|205|Wing movements while gliding|Wing animation|
+|206|Wings opening|This is a shape motion for the wings, used while gliding|
+|207|Wing movements (Default)|Wing animation|
+|208|Wings closing|This is a shape motion used for the wings|
+|209|Wing movements (Default)|This animation is used with Rouge's alternate costume, copy of 207 in SA2B|
+|210|Wings closing|This shape motion is used with Rouge's alternate costume, copy of 208 in SA2B|
 
 </p>
 </details>
@@ -529,7 +529,7 @@ These animations are stored in the `(Project Name)\figure\bin\milesmtn` folder p
 |98|Standing|Copy of 89, used for victory pose|
 |99|Pick up object||
 |100|Hold object||
-|101|Begin picking up heavy object|Only used for the test object SAMPLE L|
+|101|Begin picking up heavy object|Used for the test object SAMPLE L and the large enemy bombs|
 |102|Begin picking up heavy object|Copy of 101|
 |103|Shaking object||
 |104|Petting||
