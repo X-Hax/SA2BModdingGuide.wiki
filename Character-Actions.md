@@ -111,7 +111,7 @@ The following actions are exclusive to Knuckles, Rouge, Tikal and Chaos Zero, pr
 |ID|Description|Notes|
 |-|-|-|
 |59|Glide||
-|60|Unknown||
+|60|Bounds glide|Used when hitting the death zone boundaries while gliding, causing an automatic U-turn to occur|
 |61|Dig into ground||
 |62|Jump out of dig||
 |63|Unknown||
