@@ -432,8 +432,8 @@ These animations are stored in the `(Project Name)\figure\bin\ewalkmtn` folder p
 |128|Activate Boxing Glove||
 |129|Boxing Glove punch|Boxing Glove mechanism animation|
 |130|Open front hatch|Power Laser Cannon animation, used when Power Laser is ready to be activated|
-|131|Activate Boxing Glove|Copy of 128|
-|132|Activate Boxing Glove|Copy of 128|
+|131|Activate Laser Missile Attack|Copy of 128, used at the start of the Level 1 Special Attack sequence|
+|132|Activate Rocket Launcher|Copy of 128, used at the start of the Level 2 Special Attack sequence|
 |133|Firing Power Laser||
 |134|Losing animation||
 |135|2P Special Attack||
@@ -495,8 +495,8 @@ These animations are stored in the `(Project Name)\figure\bin\twalkmtn` folder p
 |179|Hovering||
 |180|Activate Propeller Punch||
 |181|Propeller Punch|Propeller Punch mechanism animation|
-|182|Activate Propeller Punch|Copy of 180|
-|183|Activate Propeller Punch|Copy of 180|
+|182|Activate Laser Missile Attack|Copy of 180, used at the start of the Level 1 Special Attack sequence|
+|183|Activate Rocket Launcher|Copy of 180, used at the start of the Level 2 Special Attack sequence|
 |184|Firing Power Laser||
 |185|Losing animation||
 |186|2P Special Attack||
@@ -1048,8 +1048,8 @@ These animations are stored in the `(Project Name)\figure\bin\cwalkmtn` folder p
 |179|127|Hovering||
 |180|192|Activate Omochao||
 |181|193|Omochao Attack|Omochao mechanism animation|
-|182|194|Activate Omochao|Copy of 180(DC)/192(SA2B)|
-|183|195|Activate Omochao|Copy of 180(DC)/192(SA2B)|
+|182|194|Activate Booming Missile Attack|Copy of 180(DC)/192(SA2B), used at the start of the Level 1 Special Attack sequence|
+|183|195|Activate Rumble Launcher|Copy of 180(DC)/192(SA2B), used at the start of the Level 2 Special Attack sequence|
 |184|133|Firing Power Laser||
 |185|134|Losing animation||
 |186|135|2P Special Attack||
@@ -1110,8 +1110,8 @@ These animations are stored in the `(Project Name)\figure\bin\dwalkmtn` folder p
 |190|Idle 1||
 |191|Standing|Copy of 89, used by default and for standing on slopes as well|
 |192|Activate Dark Omochao||
-|194|Activate Dark Omochao|Copy of 192|
-|195|Activate Dark Omochao|Copy of 192|
+|194|Activate Crazy Rush Attack|Copy of 192, used at the start of the Level 1 Special Attack sequence|
+|195|Activate Hell Bomber|Copy of 192, used at the start of the Level 2 Special Attack sequence|
 |196|2P Intro 2||
 |197|2P Intro 1||
 |198|Dark Omochao Attack|Dark Omochao mechanism animation|
