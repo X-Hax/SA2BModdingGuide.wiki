@@ -89,7 +89,7 @@ The following lists denote each character's model data as it appears within thei
 |25|Flame Ring||
 |26|Bounce Bracelet||
 |27|Magic Gloves||
-|28|Chaos Control Warp Effect (Ring)|Only used in Sonic vs. Shadow 2|
+|28|Chaos Control Warp Effect (Ring)|Used when activating Time Stop and when Sonic warps in Sonic vs. Shadow 2|
 |29|Sonic Wind||
 |30|Light Dash Afterimage||
 |31|LoD Model Root||
@@ -171,7 +171,7 @@ The following lists denote each character's model data as it appears within thei
 |99|Skating Thrust (Right Heel, Narrow)||
 |100|Flame Ring||
 |101|Chaos Spear||
-|102|Chaos Control Warp Effect (Ring)|Only used in Sonic vs. Shadow 2|
+|102|Chaos Control Warp Effect (Ring)|Used when activating the Chaos Control special attack and when Shadow warps in Sonic vs. Shadow 2|
 |103|Light Dash Afterimage|Unused|
 |104|LoD Model Root||
 |105|LoD Model Root 2||
